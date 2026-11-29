@@ -1,4 +1,4 @@
-# Tablas casa/fuera — sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — domingo 29-nov-2026 (bloque SAB28 al final) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -798,6 +798,47 @@ L['POR']=dict(casa={k:c for k,c,f in _POR},fuera={k:f for k,c,f in _POR})
 for _a,_ga,_gb,_b in [('Maritimo',1,2,'Nacional')]:  # vie 27-nov · https://observador.pt/2026/11/27/nacional-vence-em-casa-do-rival-maritimo-mais-de-14-anos-depois/
     _c=L['POR']['casa'][_a]; L['POR']['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L['POR']['fuera'][_b]; L['POR']['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+
+# SAB28 (rutina 29-nov-2026): partidos de liga del sábado 28-nov (auditoría del 28), con dos fuentes en data/2026-11-28/auditoria.json.
+# USA (playoffs), MEX (liguilla) y ARG (eliminatorias del Clausura): no se suman (tabla de fase regular). CHI: se mantiene la tabla con corte 2-nov (mismo criterio que rutinas previas).
+SAB28=[
+ ('ESP','Real Betis',0,1,'Rayo Vallecano'),  # https://www.foxsports.com/soccer/la-liga-betis-vs-rayo-vallecano-nov-29-2026-game-boxscore-909081
+ ('ITA','Frosinone',3,0,'Parma'),  # https://www.fantacalcio.it/serie-a/calendario/13/2026-27/frosinone-parma/18077
+ ('GER','Mainz',2,1,'Union Berlin'),  # https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11
+ ('GER','Hamburger SV',0,0,'Bayern Munich'),  # https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11
+ ('GER','FC Koln',5,0,'Elversberg'),  # https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11
+ ('GER','Paderborn',8,1,'Schalke 04'),  # https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11
+ ('ENG','Manchester United',0,4,'Brentford'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153499/manchester-united_brentford-fc/blitztabelle
+ ('ENG','Leeds United',3,0,'Coventry City'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153496/leeds-united_coventry-city/blitztabelle
+ ('ESP','Málaga',3,4,'Athletic Club'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188194/elche-cf_atletico-madrid/spiel-spiele-und-ergebnisse
+ ('NED','Excelsior',1,0,'Telstar'),  # https://sporza.be/nl/sport/voetbal/~3338834/
+ ('POR','Arouca',0,0,'Rio Ave'),  # https://www.ojogo.pt/futebol/artigo/rio-ave-empata-em-arouca-e-prolonga-serie-sem-vitorias-na-i-liga/18153350
+ ('POR','Moreirense',0,2,'Santa Clara'),  # https://www.ojogo.pt/futebol/artigo/petit-para-o-santa-clara-sair-desta-posicao-tem-de-haver-muito-merito-dos-adversarios/18153374
+ ('FRA','Angers',2,5,'Lens'),  # https://sports.orange.fr/football/ligue-1/calendrier-resultats-12eme-journee.html
+ ('ITA','Torino',1,2,'Lazio'),  # https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57546/turin-lazio-serie-a-im-liveticker.html
+ ('ENG','Ipswich Town',2,2,'Aston Villa'),  # https://www.thescore.com/epl/event/98378
+ ('ESP','Elche',2,3,'Atlético de Madrid'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188194/elche-cf_atletico-madrid/spiel-spiele-und-ergebnisse
+ ('GER','VfB Stuttgart',2,2,'Eintracht Frankfurt'),  # https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11
+ ('NED','PSV',4,0,'Go Ahead Eagles'),  # https://sporza.be/nl/sport/voetbal/~3338834/
+ ('POR','Academico Viseu',1,2,'Alverca'),  # https://www.thescore.com/ptpl/event/100600
+ ('ITA','Inter',4,0,'Genoa'),  # https://www.fantacalcio.it/serie-a/calendario/13/2026-27/inter-genoa/18078
+ ('FRA','Paris Saint-Germain',2,0,'Lorient'),  # https://sports.orange.fr/football/ligue-1/calendrier-resultats-12eme-journee.html
+ ('FRA','Le Mans',2,1,'Lille'),  # https://www.t-online.de/sport/live-ticker/fussball/french-ligue-1/sdc_fm-58243/le-mans-lille-french-ligue-1-im-liveticker.html
+ ('FRA','Le Havre',1,3,'Strasbourg'),  # https://sports.orange.fr/football/ligue-1/calendrier-resultats-12eme-journee.html
+ ('FRA','Nice',4,1,'Troyes'),  # https://sports.orange.fr/football/ligue-1/calendrier-resultats-12eme-journee.html
+ ('ESP','Real Madrid',1,2,'Alavés'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188194/elche-cf_atletico-madrid/spiel-spiele-und-ergebnisse
+ ('NED','Cambuur',2,2,'Sparta Rotterdam'),  # https://sporza.be/nl/sport/voetbal/~3338834/
+ ('POR','Guimaraes',1,1,'Estrela Amadora'),  # https://www.thescore.com/ptpl/event/100592
+ ('ECU','Universidad Católica',1,1,'Independiente del Valle'),  # https://www.ecuavisa.com/futbol-nacional/universidad-catolica-no-pudo-independiente-del-valle-empato-1-1-ligapro-20261128-0021.html
+ ('ECU','Macará',0,2,'LDU Quito'),  # https://www.eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-derrota-a-domicilio-a-macara-y-sigue-de-cerca-el-cupo-a-la-copa-libertadores-nota/
+ ('ECU','Barcelona SC',1,3,'Aucas'),  # https://www.elcomercio.com/deportes/futbol/barcelona-aucas-derrota-copa-libertadores-sudamericana/
+ ('BRA','Botafogo',1,2,'Bahia'),  # https://www.vavel.com/br/futebol/2026/11/28/1281159-botafogo-x-bahia-ao-vivo-onde-assistir-escalacoes-e-tempo-real-pelo-brasileirao-serie-a.html
+ ('COL','Santa Fe',1,1,'Atlético Nacional'),  # https://www.infobae.com/colombia/deportes/2026/11/28/santa-fe-vs-atletico-nacional-en-vivo-cuadrangulares-liga-betplay-siga-aqui-el-minuto-a-minuto-del-partido-en-el-campin/
+]
+for _lg,_a,_ga,_gb,_b in SAB28:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():

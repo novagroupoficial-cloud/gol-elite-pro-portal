@@ -1,0 +1,133 @@
+{
+ "fecha": "2026-11-29",
+ "nota": "Sellado 29-nov 10:40 ECU con los últimos 5 que la rutina guardó antes del primer partido (commit c352ce4, 05:58).",
+ "orden": "por promedio de goles",
+ "partidos": {
+  "Valencia|Osasuna": {
+   "o15": 7,
+   "o25": 5,
+   "prom": 2.8,
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/valencia-vs-osasuna-prediction-lineups-odds-2026-11-29/"
+  },
+  "Brighton|Newcastle": {
+   "o15": 7,
+   "o25": 3,
+   "prom": 2.3,
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-newcastle-prediction-lineups-odds-2026-11-29/"
+  },
+  "Fulham|Bournemouth": {
+   "o15": 8,
+   "o25": 3,
+   "prom": 2.2,
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-bournemouth-prediction-lineups-odds-2026-11-29/"
+  },
+  "Toulouse|Rennes": {
+   "o15": 8,
+   "o25": 5,
+   "prom": 2.7,
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/toulouse-vs-rennes-prediction-lineups-odds-2026-11-29/"
+  },
+  "Real Sociedad|Sevilla": {
+   "o15": 8,
+   "o25": 5,
+   "prom": 2.5,
+   "fuente": "https://www.sportsmole.co.uk/football/real-sociedad/ ; https://www.sportsmole.co.uk/football/sevilla/"
+  },
+  "Hoffenheim|Augsburg": {
+   "o15": 9,
+   "o25": 6,
+   "prom": 3.4,
+   "fuente": "https://www.sportsmole.co.uk/football/hoffenheim/preview/hoffenheim-vs-augsburg-prediction-team-news-lineups_610054.html ; https://www.fotmob.com/matches/hoffenheim-vs-augsburg/2acuwi"
+  },
+  "ADO Den Haag|FC Utrecht": {
+   "o15": 8,
+   "o25": 6,
+   "prom": 3.4,
+   "fuente": "https://www.sportsmole.co.uk/football/ado-den-haag/preview/ado-den-haag-vs-utrecht-prediction-team-news-lineups_610052.html"
+  },
+  "Udinese|Fiorentina": {
+   "o15": 9,
+   "o25": 7,
+   "prom": 3.4,
+   "fuente": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-fiorentina-prediction-team-news-lineups_609951.html (solo Serie A; la fuente no da otras competiciones)"
+  },
+  "Feyenoord|Ajax": {
+   "o15": 8,
+   "o25": 7,
+   "prom": 3.8,
+   "fuente": "https://www.sportsmole.co.uk/football/feyenoord/de-klassieker/preview/feyenoord-vs-ajax-prediction-team-news-lineups_609985.html ; https://www.fotmob.com/teams/10235/fixtures/feyenoord ; https://www.fotmob.com/teams/8593/fixtures/ajax"
+  },
+  "Fortuna Sittard|Heerenveen": {
+   "o15": 7,
+   "o25": 5,
+   "prom": 3.2,
+   "fuente": "https://www.sportsmole.co.uk/football/fortuna-sittard/preview/sittard-vs-heerenveen-prediction-team-news-lineups_610058.html"
+  },
+  "Sassuolo|Napoli": {
+   "o15": 9,
+   "o25": 5,
+   "prom": 3.5,
+   "fuente": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html (Sassuolo: solo Serie A en la fuente)"
+  },
+  "Freiburg|RB Leipzig": {
+   "o15": 8,
+   "o25": 6,
+   "prom": 3.4,
+   "fuente": "https://www.sportsmole.co.uk/football/freiburg/preview/freiburg-vs-rb-leipzig-prediction-team-news-lineups_610062.html (orden entre liga y copas europeas aproximado; la fuente no da fechas)"
+  },
+  "PEC Zwolle|AZ": {
+   "o15": 8,
+   "o25": 6,
+   "prom": 3.5,
+   "fuente": "https://www.sportsmole.co.uk/football/az/preview/pec-zwolle-vs-az-prediction-team-news-lineups_609994.html ; https://www.fotmob.com/teams/8593/fixtures/ajax (fecha Ajax-AZ)"
+  },
+  "Roma|Monza": {
+   "o15": 9,
+   "o25": 9,
+   "prom": 4.2,
+   "fuente": "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-monza-prediction-team-news-lineups_610014.html (Monza: solo Serie A en la fuente)"
+  },
+  "Borussia Dortmund|Bayer Leverkusen": {
+   "o15": 8,
+   "o25": 6,
+   "prom": 2.9,
+   "fuente": "https://www.sportsmole.co.uk/football/borussia-dortmund/preview/dortmund-vs-b-leverkusen-prediction-team-news-lineups_610060.html"
+  },
+  "NEC|Twente": {
+   "o15": 9,
+   "o25": 9,
+   "prom": 4.2,
+   "fuente": "https://www.sportsmole.co.uk/football/nec/preview/nijmegen-vs-fc-twente-prediction-team-news-lineups_610018.html ; https://www.fotmob.com/teams/8593/fixtures/ajax (fecha Twente-Ajax)"
+  },
+  "Sport Huancayo|Universitario": {
+   "o15": 10,
+   "o25": 8,
+   "prom": 3.7,
+   "fuente": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401886136/universitario-sport-huancayo (forma previa al 22-11) + resultado del 22-11 de Infobae"
+  },
+  "U. Catolica|Huachipato": {
+   "o15": 6,
+   "o25": 3,
+   "prom": 1.8,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401850702"
+  },
+  "Everton|OHiggins": {
+   "o15": 8,
+   "o25": 5,
+   "prom": 3.0,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401850703/ohiggins-everton-cd"
+  },
+  "Nublense|Cobresal": {
+   "o15": 9,
+   "o25": 7,
+   "prom": 3.4,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401850707/cobresal-nublense"
+  },
+  "Cruz Azul|León": {
+   "o15": 9,
+   "o25": 7,
+   "prom": 3.1,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401932000/leon-cruz-azul"
+  }
+ }
+}

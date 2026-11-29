@@ -1,0 +1,157 @@
+{
+ "fecha": "2026-11-28",
+ "nota": "Calculado el 29-nov 10:40 con los últimos 5 que la rutina guardó ANTES de los partidos (commit a2f4896, 28-nov 06:15). Retrospectivo, no sellado en vivo.",
+ "orden": "por promedio de goles",
+ "partidos": {
+  "Cambuur|Sparta Rotterdam": {
+   "o15": 10,
+   "o25": 9,
+   "prom": 4.7,
+   "fuente": "https://futboltotal.futbol/partido/cambuur-vs-sparta-rotterdam-eredivisie-2026-11-28 · https://www.sportsmole.co.uk/football/cambuur/preview/cambuur-vs-sparta-prediction-team-news-lineups_609937.html · https://sporza.be/nl/2026/10/26/dankzij-een-heerlijke-omhaal-willem-ii-met-twee-belgen-overleeft-spektakelduel-in-eerste-ronde-knvb-beker~1793005430592/"
+  },
+  "PSV|Go Ahead Eagles": {
+   "o15": 8,
+   "o25": 8,
+   "prom": 4.4,
+   "fuente": "https://gidstats.com/football/eredivisie/2026-11-28-1552240-psv-eindhoven-vs-go-ahead-eagles/ · https://sporza.be/nl/2026/10/26/dankzij-een-heerlijke-omhaal-willem-ii-met-twee-belgen-overleeft-spektakelduel-in-eerste-ronde-knvb-beker~1793005430592/ · https://www.voetbalwedden.net/wedstrijden/go-ahead-eagles-psv/voorbeschouwing"
+  },
+  "Portland Timbers|FC Dallas": {
+   "o15": 10,
+   "o25": 7,
+   "prom": 3.3,
+   "fuente": "https://www.sportsmole.co.uk/football/portland-timbers/preview/portland-vs-dallas-prediction-team-news-lineups_609851.html · https://www.sportsmole.co.uk/football/dallas/preview/dallas-vs-portland-prediction-team-news-lineups_609349.html"
+  },
+  "VfB Stuttgart|Eintracht Frankfurt": {
+   "o15": 6,
+   "o25": 4,
+   "prom": 2.5,
+   "fuente": "https://www.sportsmole.co.uk/football/stuttgart/fixtures-and-results.html · https://www.sportsmole.co.uk/football/eintracht-frankfurt/ · https://www.sportsmole.co.uk/football/paderborn/ · https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/10/eintracht-frankfurt-vs-tsg-hoffenheim/liveticker"
+  },
+  "Mainz|Union Berlin": {
+   "o15": 10,
+   "o25": 6,
+   "prom": 3.6,
+   "fuente": "https://www.sportsmole.co.uk/football/mainz-05/fixtures-and-results.html · https://www.sportsmole.co.uk/football/union-berlin/"
+  },
+  "Excelsior|Telstar": {
+   "o15": 8,
+   "o25": 7,
+   "prom": 4.0,
+   "fuente": "https://futboltotal.futbol/partido/excelsior-vs-telstar-eredivisie-2026-11-28 · https://sporza.be/nl/2026/10/26/dankzij-een-heerlijke-omhaal-willem-ii-met-twee-belgen-overleeft-spektakelduel-in-eerste-ronde-knvb-beker~1793005430592/ · https://www.sportsmole.co.uk/football/sbv-excelsior/preview/excelsior-vs-telstar-prediction-team-news-lineups_609968.html"
+  },
+  "Charlotte FC|Chicago Fire": {
+   "o15": 10,
+   "o25": 10,
+   "prom": 4.7,
+   "fuente": "https://www.sportsmole.co.uk/football/charlotte-fc/preview/charlotte-fc-vs-chicago-fire-prediction-team-news-lineups_609855.html · https://www.meninred97.com/do-over-chicago-fire-at-charlotte-fc-game-2-playoff-preview/"
+  },
+  "Colo-Colo|La Serena": {
+   "o15": 8,
+   "o25": 7,
+   "prom": 3.1,
+   "fuente": "https://www.alairelibre.cl/futbol/campeonato-nacional/colo-colo-vs-la-serena-horario-donde-ver-liga-de-primera-2026/ · https://espndeportes.espn.com/futbol/equipo/resultados/_/id/2688/colo-colo · https://espndeportes.espn.com/futbol/equipo/resultados/_/id/4137/la-serena"
+  },
+  "Hamburger SV|Bayern Munich": {
+   "o15": 9,
+   "o25": 7,
+   "prom": 3.1,
+   "fuente": "https://www.sportsmole.co.uk/football/hamburger-sv/ · https://www.sportsmole.co.uk/football/bayern-munich/2026-27/fixtures-and-results.html"
+  },
+  "Frosinone|Parma": {
+   "o15": 8,
+   "o25": 7,
+   "prom": 3.8,
+   "fuente": "https://www.sportsmole.co.uk/football/frosinone/fixtures-and-results.html · https://www.sportsmole.co.uk/football/parma/fixtures-and-results.html"
+  },
+  "Atlas|Toluca": {
+   "o15": 9,
+   "o25": 5,
+   "prom": 3.5,
+   "fuente": "https://www.si.com/es-us/atlas-vs-toluca-previa-predicciones-y-alineaciones-28-11-2026 · https://lasillarota.com/deportes/2026/11/25/toluca-2-0-atlas-helinho-brilla-en-la-ida-de-cuartos-de-liga-mx-539047.html"
+  },
+  "Manchester United|Brentford": {
+   "o15": 10,
+   "o25": 6,
+   "prom": 3.8,
+   "fuente": "https://futboltotal.futbol/partido/manchester-united-vs-brentford-premier-league-2026-11-28 · https://www.rotowire.com/betting/soccer/game/manchester-united-vs-brentford-odds-2026-11-28-2645312"
+  },
+  "Inter|Genoa": {
+   "o15": 9,
+   "o25": 5,
+   "prom": 3.0,
+   "fuente": "https://www.sportsmole.co.uk/football/inter-milan/fixtures-and-results.html · https://www.sportsmole.co.uk/football/serie-a/ac-milan-vs-inter-milan_game_260863.html · https://www.sportsmole.co.uk/football/genoa/fixtures-and-results.html"
+  },
+  "Real Betis|Rayo Vallecano": {
+   "o15": 8,
+   "o25": 5,
+   "prom": 2.7,
+   "fuente": "https://futboltotal.futbol/partido/real-betis-vs-rayo-vallecano-la-liga-2026-11-29"
+  },
+  "Torino|Lazio": {
+   "o15": 9,
+   "o25": 6,
+   "prom": 3.3,
+   "fuente": "https://www.sportsmole.co.uk/football/torino/ · https://www.sportsmole.co.uk/football/lazio/fixtures-and-results.html"
+  },
+  "FC Cincinnati|Nashville SC": {
+   "o15": 6,
+   "o25": 3,
+   "prom": 2.2,
+   "fuente": "https://www.sportsmole.co.uk/football/fc-cincinnati/preview/cincinnati-vs-nashville-prediction-team-news-lineups_609894.html · https://www.oddschecker.com/us/soccer/cng202-20261107-fc-cincinnati-vs-nashville-sc-confirmed-lineups-game-prediction"
+  },
+  "Le Havre|Strasbourg": {
+   "o15": 9,
+   "o25": 8,
+   "prom": 4.1,
+   "fuente": "https://futboltotal.futbol/partido/le-havre-vs-strasbourg-ligue-1-2026-11-28 · https://gidstats.com/football/ligue-1/2026-11-28-1552831-le-havre-vs-strasbourg/"
+  },
+  "FC Koln|Elversberg": {
+   "o15": 8,
+   "o25": 5,
+   "prom": 2.7,
+   "fuente": "https://www.sportsmole.co.uk/football/fc-koln/ · https://www.sportsmole.co.uk/football/elversberg/ · https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/10/sv-elversberg-vs-sport-club-freiburg · https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/9/borussia-dortmund-vs-sv-elversberg/liveticker"
+  },
+  "Philadelphia Union|New England Revolution": {
+   "o15": 7,
+   "o25": 5,
+   "prom": 2.5,
+   "fuente": "https://www.sportsmole.co.uk/football/philadelphia-union/preview/philadelphia-vs-new-england-prediction-team-news-lineups_609853.html"
+  },
+  "Real Madrid|Alavés": {
+   "o15": 9,
+   "o25": 8,
+   "prom": 4.0,
+   "fuente": "https://futboltotal.futbol/partido/real-madrid-vs-alaves-la-liga-2026-11-29"
+  },
+  "Ipswich Town|Aston Villa": {
+   "o15": 8,
+   "o25": 5,
+   "prom": 3.0,
+   "fuente": "https://futboltotal.futbol/partido/ipswich-vs-aston-villa-premier-league-2026-11-28 · https://oddslot.com/football/match/premier-league/ipswich/aston-villa/28-nov-2026/"
+  },
+  "Coquimbo Unido|D. Limache": {
+   "o15": 7,
+   "o25": 4,
+   "prom": 2.2,
+   "fuente": "https://www.alairelibre.cl/futbol/clubes/coquimbo-unido/fixture/ · https://www.alairelibre.cl/futbol/campeonato-nacional/limache-coquimbo-previa-sudamericana-fecha-29/ · https://espndeportes.espn.com/futbol/equipo/resultados/_/id/19195/deportes_limache · https://www.encancha.cl/futbol-chileno/primera/2026/11/22/en-vivo-deportes-limache-vs-d-la-serena-por-liga-de-primera-minuto-a-minuto-326025.html"
+  },
+  "Los Angeles FC|St Louis City": {
+   "o15": 8,
+   "o25": 7,
+   "prom": 3.3,
+   "fuente": "https://www.sportsmole.co.uk/football/los-angeles-fc/preview/los-angeles-vs-st-louis-city-prediction-team-news-lineups_609852.html · https://www.lafc.com/news/preview-st-louis-city-vs-lafc-game-2-audi-2026-mls-cup-playoffs-round-one-best-of-3-series-november-28"
+  },
+  "América|Monterrey": {
+   "o15": 6,
+   "o25": 4,
+   "prom": 2.4,
+   "fuente": "https://www.si.com/es-us/monterrey-vs-america-previa-predicciones-y-alineaciones-25-11-2026 · https://www.cronica.com.mx/deportes/2026/11/27/america-vs-monterrey-analisis-pronostico-y-alineaciones-de-la-vuelta-de-cuartos-de-final/"
+  },
+  "Paderborn|Schalke 04": {
+   "o15": 5,
+   "o25": 3,
+   "prom": 1.7,
+   "fuente": "https://www.sportsmole.co.uk/football/paderborn/ · https://www.sportsmole.co.uk/football/schalke-04/fixtures-and-results.html"
+  }
+ }
+}

@@ -1,32 +1,48 @@
 {
- "local": "Cambuur",
- "fecha_larga": "Sábado 28 de noviembre de 2026",
- "desde": "05:45",
+ "local": "Hoffenheim",
+ "fecha_larga": "Domingo 29 de noviembre de 2026",
+ "desde": "06:30",
  "contexto": [
-  "Cambuur en casa: 4,9 goles por partido (14 a favor y 20 en contra en 7).",
-  "Sparta fuera: 4,5 goles por partido (12 a favor y 15 en contra en 6).",
-  "Sparta encajó 2 o más goles en 11 partidos seguidos (Sports Mole)."
+  "Hoffenheim en casa: 3,8 goles por partido (11 a favor y 8 en contra en 5).",
+  "Augsburg fuera: 6,0 goles por partido (11 a favor y 13 en contra en 4).",
+  "Hoffenheim ganó sus últimos 4 partidos en casa; Augsburg perdió sus 3 últimas salidas de liga (Sports Mole)."
  ],
  "auditoria": {
   "encabezado": "Así nos fue ayer",
-  "titulo": "Viernes 27 · 11 ligas · 14 partidos con fuente",
+  "titulo": "Sábado 28 · 14 ligas · 44 partidos con fuente",
   "tiles": [
-   ["6/11", "Over 1.5 de 70 % o más", "dor"],
-   ["1/1", "Partido del día (Groningen 1-1 Willem II)", "verde"],
-   ["2/3", "Señales de Over 2.5", "verde"],
-   ["1/14", "Marcadores exactos (Cali 1-1)", "dor"]
+   [
+    "33/39",
+    "Over 1.5 de 70 % o más",
+    "verde"
+   ],
+   [
+    "1/1",
+    "Partido del día (Cambuur 2-2 Sparta)",
+    "verde"
+   ],
+   [
+    "5/6",
+    "Señales de Over 2.5",
+    "verde"
+   ],
+   [
+    "5/44",
+    "Marcadores exactos (Cambuur 2-2)",
+    "dor"
+   ]
   ],
-  "nota": "Acertamos Groningen 1-1 Willem II (93 % · 2 goles), Levante 1-3 Racing (89 % · 4) y Werder 3-3 Gladbach (89 % · 6). Fallaron Columbus 1-0 Miami (84 % · 1 gol), RSL 0-1 Vancouver (81 % · 1), Fluminense 0-1 Cruzeiro (79 % · 1), Venezia 0-0 Bolonia (79 % · 0) y Brest 1-0 Paris FC (77 % · 1). Fuentes: ESPN, ABC News, OOG TV, VAVEL, Tuttosport."
+  "nota": "Acertamos Cambuur 2-2 Sparta (94 % · 4 goles), PSV 4-0 Go Ahead (92 % · 4) y Portland 2-2 Dallas (87 % · 4). Fallaron Excelsior 1-0 Telstar (86 %), Hamburgo 0-0 Bayern (84 %), Betis 0-1 Rayo (83 %), Cincinnati 1-0 Nashville (83 %), Philadelphia 1-0 N. England (82 %) y Arouca 0-0 Rio Ave (71 %). Fuentes: Sporza, Bundesliga.com, ABC News."
  },
  "acierto": {
   "encabezado": "Partido del día de ayer",
-  "fecha": "Viernes 27 de noviembre",
-  "local": "Groningen",
-  "visita": "Willem II",
+  "fecha": "Sábado 28 de noviembre",
+  "local": "Cambuur",
+  "visita": "Sparta Rotterdam",
   "liga": "Eredivisie · jornada 14",
-  "resultado": "1-1",
-  "over15": 92.5,
-  "goles": "2",
-  "sellado": "06:04 ECU del 27-nov"
+  "resultado": "2-2",
+  "over15": 93.6,
+  "goles": "4",
+  "sellado": "05:45 ECU del 28-nov"
  }
 }

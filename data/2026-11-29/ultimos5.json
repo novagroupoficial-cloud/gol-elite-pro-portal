@@ -1,0 +1,449 @@
+{
+ "fecha": "2026-11-29",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Últimos 5 resultados oficiales de cada equipo tomados de la ficha o previa citada; 'fecha sin dato' = la fuente no da la fecha. Cuotas Over/Under 2.5 solo si la misma fuente abierta las muestra; si no, 'sin dato'. Cuotas americanas convertidas a decimal con el original entre paréntesis.",
+ "partidos": {
+  "Valencia|Osasuna": {
+   "local": [
+    "Rayo Vallecano 0-1 Valencia (F, 21-11, LaLiga)",
+    "Tavernes de la Valldigna 0-6 Valencia (F, 10-11, Copa del Rey)",
+    "Valencia 0-3 Real Madrid (C, 07-11, LaLiga)",
+    "Elche 0-1 Valencia (F, 01-11, LaLiga)",
+    "Valencia 1-2 Villarreal (C, 24-10, LaLiga)"
+   ],
+   "visita": [
+    "Osasuna 1-0 Málaga (C, 22-11, LaLiga)",
+    "Osasuna 1-1 Athletic Club (C, 07-11, LaLiga)",
+    "Deportivo 2-1 Osasuna (F, 02-11, LaLiga)",
+    "Atlético Calatayud 0-6 Osasuna (F, 29-10, Copa del Rey)",
+    "Sevilla 2-0 Osasuna (F, 26-10, LaLiga)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/valencia-vs-osasuna-prediction-lineups-odds-2026-11-29/",
+   "cuota_over25": "2.14 (+114)",
+   "cuota_under25": "1.68 (-147)",
+   "casa": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/valencia-vs-osasuna-prediction-lineups-odds-2026-11-29/"
+  },
+  "Brighton|Newcastle": {
+   "local": [
+    "Brighton 4-0 Universitatea Craiova (C, 26-11, Conference League)",
+    "Hull City 2-0 Brighton (F, 22-11, Premier League)",
+    "Brighton 2-0 Brentford (C, 08-11, Premier League)",
+    "Getafe 0-1 Brighton (F, 05-11, Conference League)",
+    "Manchester City 0-1 Brighton (F, 31-10, Premier League)"
+   ],
+   "visita": [
+    "Newcastle 2-2 Arsenal (C, 21-11, Premier League)",
+    "Fulham 1-1 Newcastle (F, 07-11, Premier League)",
+    "Newcastle 0-1 Everton (C, 02-11, Premier League)",
+    "Everton 3-1 Newcastle (F, 29-10, EFL Cup)",
+    "Crystal Palace 0-2 Newcastle (F, 25-10, Premier League)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-newcastle-prediction-lineups-odds-2026-11-29/",
+   "cuota_over25": "1.53 (-189)",
+   "cuota_under25": "2.45 (+145)",
+   "casa": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/brighton-vs-newcastle-prediction-lineups-odds-2026-11-29/"
+  },
+  "Fulham|Bournemouth": {
+   "local": [
+    "Manchester City 1-1 Fulham (F, 21-11, Premier League)",
+    "Fulham 1-1 Newcastle (C, 07-11, Premier League)",
+    "Aston Villa 1-1 Fulham (F, 31-10, Premier League)",
+    "Fulham 0-1 Crystal Palace (C, 28-10, EFL Cup)",
+    "Coventry 0-1 Fulham (F, 24-10, Premier League)"
+   ],
+   "visita": [
+    "Celta de Vigo 1-2 Bournemouth (F, 26-11, Europa League)",
+    "Bournemouth 2-0 Nottingham Forest (C, 21-11, Premier League)",
+    "Ipswich 1-2 Bournemouth (F, 08-11, Premier League)",
+    "Sparta Praga 1-3 Bournemouth (F, 05-11, Europa League)",
+    "Bournemouth 2-0 Leeds (C, 31-10, Premier League)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-bournemouth-prediction-lineups-odds-2026-11-29/",
+   "cuota_over25": "1.78 (-128)",
+   "cuota_under25": "2.00 (-100)",
+   "casa": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-bournemouth-prediction-lineups-odds-2026-11-29/"
+  },
+  "Toulouse|Rennes": {
+   "local": [
+    "Lens 1-1 Toulouse (F, 21-11, Ligue 1)",
+    "Toulouse 3-1 Strasbourg (C, 06-11, Ligue 1)",
+    "Marseille 2-0 Toulouse (F, 01-11, Ligue 1)",
+    "Toulouse 0-0 Troyes (C, 25-10, Ligue 1)",
+    "Le Mans 0-3 Toulouse (F, 16-10, Ligue 1)"
+   ],
+   "visita": [
+    "NEC Nijmegen 3-1 Rennes (F, 26-11, Europa League)",
+    "Lorient 1-1 Rennes (F, 22-11, Ligue 1)",
+    "Rennes 1-2 Lille (C, 08-11, Ligue 1)",
+    "Rennes 0-0 Olympiacos (C, 04-11, Europa League)",
+    "Nice 5-2 Rennes (F, 30-10, Ligue 1)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/toulouse-vs-rennes-prediction-lineups-odds-2026-11-29/",
+   "cuota_over25": "1.55 (-182)",
+   "cuota_under25": "2.38 (+138)",
+   "casa": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/toulouse-vs-rennes-prediction-lineups-odds-2026-11-29/"
+  },
+  "Real Sociedad|Sevilla": {
+   "local": [
+    "Crystal Palace 2-1 Real Sociedad (F, 26-11, Europa League)",
+    "Racing de Santander 3-2 Real Sociedad (F, 22-11, LaLiga)",
+    "Real Sociedad 1-0 Rayo Vallecano (C, 08-11, LaLiga)",
+    "Real Sociedad 1-1 Lyon (C, 05-11, Europa League)",
+    "Athletic Club 2-1 Real Sociedad (F, 01-11, LaLiga)"
+   ],
+   "visita": [
+    "Sevilla 1-1 Real Betis (C, 21-11, LaLiga)",
+    "Sevilla 0-0 Alavés (C, 06-11, LaLiga)",
+    "Getafe 3-1 Sevilla (F, 01-11, LaLiga)",
+    "Sporting Hortaleza 0-3 Sevilla (F, 29-10, Copa del Rey)",
+    "Sevilla 2-0 Osasuna (C, 26-10, LaLiga)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/real-sociedad/ ; https://www.sportsmole.co.uk/football/sevilla/",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Hoffenheim|Augsburg": {
+   "local": [
+    "Hoffenheim 3-1 Sturm Graz (C, fecha sin dato, Europa League)",
+    "Eintracht Frankfurt 1-0 Hoffenheim (F, fecha sin dato, Bundesliga)",
+    "Hoffenheim 2-1 Schalke 04 (C, fecha sin dato, Bundesliga)",
+    "Crystal Palace 1-1 Hoffenheim (F, fecha sin dato, competición europea sin dato)",
+    "Werder Bremen 2-0 Hoffenheim (F, fecha sin dato, Bundesliga)"
+   ],
+   "visita": [
+    "Augsburg 3-1 Mainz 05 (C, fecha sin dato, Bundesliga)",
+    "RB Leipzig 5-2 Augsburg (F, fecha sin dato, Bundesliga)",
+    "Augsburg 1-2 Freiburg (C, fecha sin dato, Bundesliga)",
+    "Sonnenhof Großaspach 2-4 Augsburg (F, fecha sin dato, copa sin dato)",
+    "Augsburg 1-1 Union Berlin (C según Sports Mole; FotMob lo enlaza como Union-Augsburg, fecha sin dato, Bundesliga)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/hoffenheim/preview/hoffenheim-vs-augsburg-prediction-team-news-lineups_610054.html ; https://www.fotmob.com/matches/hoffenheim-vs-augsburg/2acuwi",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "ADO Den Haag|FC Utrecht": {
+   "local": [
+    "Ajax 3-0 ADO Den Haag (F, 22-11, Eredivisie)",
+    "ADO Den Haag 3-1 Sparta Rotterdam (C, 07-11, Eredivisie)",
+    "PEC Zwolle 1-0 ADO Den Haag (F, fecha sin dato, Eredivisie)",
+    "Excelsior '31 1-1 ADO Den Haag (F, fecha sin dato, copa sin dato; Sports Mole lo cuenta como derrota)",
+    "ADO Den Haag 2-3 Heerenveen (C, 24-10, Eredivisie)"
+   ],
+   "visita": [
+    "FC Utrecht 2-3 Cambuur (C, 21-11, Eredivisie)",
+    "FC Utrecht 2-3 NEC (C, fecha sin dato, Eredivisie)",
+    "Telstar 4-2 FC Utrecht (F, fecha sin dato, Eredivisie)",
+    "Kozakken Boys 0-1 FC Utrecht (F, fecha sin dato, copa sin dato)",
+    "FC Utrecht 1-1 PEC Zwolle (C, fecha sin dato, Eredivisie)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/ado-den-haag/preview/ado-den-haag-vs-utrecht-prediction-team-news-lineups_610052.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Udinese|Fiorentina": {
+   "local": [
+    "Bologna 1-1 Udinese (F, fecha sin dato, Serie A)",
+    "Venezia 2-1 Udinese (F, fecha sin dato, Serie A)",
+    "Udinese 2-5 Roma (C, fecha sin dato, Serie A)",
+    "Parma 0-0 Udinese (F, fecha sin dato, Serie A)",
+    "Udinese 0-2 AC Milan (C, fecha sin dato, Serie A)"
+   ],
+   "visita": [
+    "Monza 3-0 Fiorentina (F, fecha sin dato, Serie A)",
+    "Fiorentina 2-2 Juventus (C, fecha sin dato, Serie A)",
+    "Sassuolo 2-4 Fiorentina (F, fecha sin dato, Serie A)",
+    "Fiorentina 2-2 Atalanta (C, fecha sin dato, Serie A)",
+    "Inter 2-1 Fiorentina (F, fecha sin dato, Serie A)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-fiorentina-prediction-team-news-lineups_609951.html (solo Serie A; la fuente no da otras competiciones)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Feyenoord|Ajax": {
+   "local": [
+    "Feyenoord 0-1 FC Porto (C, 24-11, Champions League)",
+    "Feyenoord 2-3 Excelsior (C, 21-11, Eredivisie)",
+    "Heerenveen 5-3 Feyenoord (F, 08-11, Eredivisie)",
+    "Feyenoord 0-3 Inter (C, 03-11, Champions League)",
+    "Feyenoord 1-1 Fortuna Sittard (C, 31-10, Eredivisie)"
+   ],
+   "visita": [
+    "Ajax 4-0 Thun (C, fecha sin dato, competición europea sin dato)",
+    "Ajax 3-0 ADO Den Haag (C, 22-11, Eredivisie)",
+    "FC Twente 2-2 Ajax (F, 08-11, Eredivisie)",
+    "FC Midtjylland 1-6 Ajax (F, 05-11, Conference League)",
+    "Ajax 1-0 AZ (C, 31-10, Eredivisie)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/feyenoord/de-klassieker/preview/feyenoord-vs-ajax-prediction-team-news-lineups_609985.html ; https://www.fotmob.com/teams/10235/fixtures/feyenoord ; https://www.fotmob.com/teams/8593/fixtures/ajax",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Fortuna Sittard|Heerenveen": {
+   "local": [
+    "Go Ahead Eagles 0-1 Fortuna Sittard (F, 22-11, Eredivisie)",
+    "Fortuna Sittard 2-2 Telstar (C, 07-11, Eredivisie)",
+    "Feyenoord 1-1 Fortuna Sittard (F, 31-10, Eredivisie)",
+    "Sparta Rotterdam 2-2 Fortuna Sittard (F, fecha sin dato, copa sin dato; Sports Mole lo cuenta como victoria)",
+    "Fortuna Sittard 1-0 Excelsior (C, 25-10, Eredivisie)"
+   ],
+   "visita": [
+    "Groningen 1-3 Heerenveen (F, 21-11, Eredivisie)",
+    "Heerenveen 5-3 Feyenoord (C, 08-11, Eredivisie)",
+    "Heerenveen 1-0 NEC (C, fecha sin dato, Eredivisie)",
+    "Excelsior Maassluis 0-2 Heerenveen (F, fecha sin dato, copa sin dato)",
+    "ADO Den Haag 2-3 Heerenveen (F, 24-10, Eredivisie)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/fortuna-sittard/preview/sittard-vs-heerenveen-prediction-team-news-lineups_610058.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Sassuolo|Napoli": {
+   "local": [
+    "Sassuolo 0-2 Genoa (C, fecha sin dato, Serie A)",
+    "Roma 3-0 Sassuolo (F, fecha sin dato, Serie A)",
+    "Sassuolo 2-4 Fiorentina (C, fecha sin dato, Serie A)",
+    "Sassuolo 2-6 Lazio (C, fecha sin dato, Serie A)",
+    "Como 2-0 Sassuolo (F, fecha sin dato, Serie A)"
+   ],
+   "visita": [
+    "Manchester City 2-2 Napoli (F, fecha sin dato, Champions League)",
+    "Napoli 1-0 Torino (C, fecha sin dato, Serie A)",
+    "Napoli 1-1 Lazio (C, fecha sin dato, Serie A)",
+    "Porto 4-1 Napoli (F, fecha sin dato, competición europea sin dato)",
+    "Juventus 2-0 Napoli (F, fecha sin dato, Serie A)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-napoli-prediction-team-news-lineups_610038.html (Sassuolo: solo Serie A en la fuente)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Freiburg|RB Leipzig": {
+   "local": [
+    "Freiburg 2-1 FC Twente (C, fecha sin dato, Conference League)",
+    "Elversberg 0-1 Freiburg (F, fecha sin dato, Bundesliga)",
+    "Freiburg 2-0 Union Berlin (C, fecha sin dato, Bundesliga)",
+    "Trabzonspor 0-1 Freiburg (F, fecha sin dato, Conference League)",
+    "Augsburg 1-2 Freiburg (F, fecha sin dato, Bundesliga)"
+   ],
+   "visita": [
+    "RB Leipzig 3-1 Lens (C, fecha sin dato, Champions League)",
+    "Union Berlin 1-5 RB Leipzig (F, fecha sin dato, Bundesliga)",
+    "RB Leipzig 5-2 Augsburg (C, fecha sin dato, Bundesliga)",
+    "RB Leipzig 2-3 Manchester City (C, fecha sin dato, Champions League)",
+    "Schalke 04 0-2 RB Leipzig (F, fecha sin dato, Bundesliga)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/freiburg/preview/freiburg-vs-rb-leipzig-prediction-team-news-lineups_610062.html (orden entre liga y copas europeas aproximado; la fuente no da fechas)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "PEC Zwolle|AZ": {
+   "local": [
+    "Telstar 1-3 PEC Zwolle (F, fecha sin dato, Eredivisie)",
+    "Willem II 1-1 PEC Zwolle (F, fecha sin dato, Eredivisie)",
+    "PEC Zwolle 1-0 ADO Den Haag (C, fecha sin dato, Eredivisie)",
+    "PEC Zwolle 1-2 TOP Oss (C, fecha sin dato, copa sin dato)",
+    "FC Utrecht 1-1 PEC Zwolle (F, fecha sin dato, Eredivisie)"
+   ],
+   "visita": [
+    "Sparta Praga 2-4 AZ (F, fecha sin dato, Europa League según el texto de Sports Mole)",
+    "Sparta Rotterdam 1-5 AZ (F, fecha sin dato, Eredivisie)",
+    "AZ 4-3 Groningen (C, fecha sin dato, Eredivisie)",
+    "Ajax 1-0 AZ (F, 31-10, Eredivisie)",
+    "AZ 1-2 Juventus (C, fecha sin dato, competición europea sin dato)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/az/preview/pec-zwolle-vs-az-prediction-team-news-lineups_609994.html ; https://www.fotmob.com/teams/8593/fixtures/ajax (fecha Ajax-AZ)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Roma|Monza": {
+   "local": [
+    "Paris Saint-Germain 2-2 Roma (F, fecha sin dato, Champions League)",
+    "Parma 1-5 Roma (F, fecha sin dato, Serie A)",
+    "Roma 3-0 Sassuolo (C, fecha sin dato, Serie A)",
+    "Manchester United 3-2 Roma (F, fecha sin dato, Champions League)",
+    "Udinese 2-5 Roma (F, fecha sin dato, Serie A)"
+   ],
+   "visita": [
+    "Monza 3-0 Fiorentina (C, fecha sin dato, Serie A)",
+    "Monza 0-1 Atalanta (C, fecha sin dato, Serie A)",
+    "Bologna 2-1 Monza (F, fecha sin dato, Serie A)",
+    "Monza 1-4 Napoli (C, fecha sin dato, Serie A)",
+    "Torino 3-2 Monza (F, fecha sin dato, Serie A)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-monza-prediction-team-news-lineups_610014.html (Monza: solo Serie A en la fuente)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Borussia Dortmund|Bayer Leverkusen": {
+   "local": [
+    "Arsenal 1-1 Borussia Dortmund (F, fecha sin dato, Champions League)",
+    "Borussia Mönchengladbach 0-1 Borussia Dortmund (F, fecha sin dato, Bundesliga)",
+    "Borussia Dortmund 2-1 Elversberg (C, fecha sin dato, Bundesliga)",
+    "Borussia Dortmund 2-1 Real Betis (C según la fuente, fecha sin dato, competición europea sin dato)",
+    "Bayern Múnich 2-2 Borussia Dortmund (F, 31-10, Bundesliga)"
+   ],
+   "visita": [
+    "Dinamo Zagreb 0-2 Bayer Leverkusen (F, fecha sin dato, Europa League)",
+    "Bayer Leverkusen 4-0 Paderborn (C, fecha sin dato, Bundesliga)",
+    "FC Köln 1-2 Bayer Leverkusen (F, fecha sin dato, Bundesliga)",
+    "Bayer Leverkusen 0-1 Marseille (C|F sin dato, fecha sin dato, competición europea sin dato)",
+    "Bayer Leverkusen 2-4 Stuttgart (C, fecha sin dato, Bundesliga)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/borussia-dortmund/preview/dortmund-vs-b-leverkusen-prediction-team-news-lineups_610060.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "NEC|Twente": {
+   "local": [
+    "NEC 3-1 Rennes (C, fecha sin dato, competición europea sin dato)",
+    "NEC 1-4 PSV (C, fecha sin dato, Eredivisie)",
+    "FC Utrecht 2-3 NEC (F, fecha sin dato, Eredivisie)",
+    "NEC 3-1 Omonia (C, fecha sin dato, competición europea sin dato)",
+    "Heerenveen 1-0 NEC (F, fecha sin dato, Eredivisie)"
+   ],
+   "visita": [
+    "Freiburg 2-1 FC Twente (F, fecha sin dato, Conference League)",
+    "FC Twente 2-1 Willem II (C, fecha sin dato, Eredivisie)",
+    "FC Twente 2-2 Ajax (C, 08-11, Eredivisie)",
+    "FC Twente 3-1 Pafos (C, fecha sin dato, competición europea sin dato)",
+    "Excelsior 0-9 FC Twente (F, 01-11, Eredivisie)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/nec/preview/nijmegen-vs-fc-twente-prediction-team-news-lineups_610018.html ; https://www.fotmob.com/teams/8593/fixtures/ajax (fecha Twente-Ajax)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Sport Huancayo|Universitario": {
+   "local": [
+    "Sport Huancayo 4-1 Universitario (C, 22-11, Liga 1 Clausura)",
+    "Cienciano 1-2 Sport Huancayo (F, 07-11, Liga 1 Clausura)",
+    "Sport Huancayo 2-0 Melgar (C, 02-11, Liga 1 Clausura)",
+    "Juan Pablo II 2-0 Sport Huancayo (F, 27-10, Liga 1 Clausura)",
+    "Sport Huancayo 4-1 Alianza Atlético (C, 24-10, Liga 1 Clausura)"
+   ],
+   "visita": [
+    "Sport Huancayo 4-1 Universitario (F, 22-11, Liga 1 Clausura)",
+    "Universitario 2-2 Deportivo Moquegua (C, 08-11, Liga 1 Clausura)",
+    "Universitario 2-2 Sport Boys (C, 04-11, Liga 1 Clausura)",
+    "Atlético Grau 1-3 Universitario (F, 01-11, Liga 1 Clausura)",
+    "Universitario 3-0 Juan Pablo II (C, 24-10, Liga 1 Clausura)"
+   ],
+   "fuente": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401886136/universitario-sport-huancayo (forma previa al 22-11) + resultado del 22-11 de Infobae",
+   "nota": "La ficha de ESPN no mostraba aún el 4-1 del 22-11; se añadió desde Infobae. La derrota 2-0 ante Juan Pablo II se confirmó con Trome.",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "U. Catolica|Huachipato": {
+   "local": [
+    "Colo Colo 3-0 U. Católica (F, 22-11, Liga de Primera)",
+    "U. Católica 3-0 Deportes Limache (C, 08-11, Liga de Primera)",
+    "U. Católica 1-0 U. de Chile (C, 01-11, Liga de Primera)",
+    "U. Católica 1-1 Audax Italiano (C, 28-10, Liga de Primera)",
+    "Unión La Calera 3-1 U. Católica (F, 25-10, Liga de Primera)"
+   ],
+   "visita": [
+    "Huachipato 0-0 Deportes Concepción (C, 22-11, Liga de Primera)",
+    "Unión La Calera 1-0 Huachipato (F, 08-11, Liga de Primera)",
+    "Huachipato 0-0 La Serena (C, 01-11, Liga de Primera)",
+    "Audax Italiano 1-1 Huachipato (F, 23-10, Liga de Primera)",
+    "Huachipato 2-0 O'Higgins (C, 10-10, Liga de Primera)"
+   ],
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401850702",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "DraftKings (solo línea 3.5: Over +130 / Under -175)",
+   "url_cuotas": "https://www.espn.com/soccer/match/_/gameId/401850702"
+  },
+  "Everton|OHiggins": {
+   "local": [
+    "Coquimbo Unido 2-1 Everton (F, 21-11, Liga de Primera)",
+    "Everton 0-2 Deportes Concepción (C, 07-11, Liga de Primera)",
+    "Cobresal 2-2 Everton (F, 01-11, Liga de Primera)",
+    "U. de Chile 4-1 Everton (F, 26-10, Liga de Primera)",
+    "Everton 3-2 La Serena (C, 11-10, Liga de Primera)"
+   ],
+   "visita": [
+    "O'Higgins 0-1 U. de Chile (C, 21-11, Liga de Primera)",
+    "U. de Concepción 3-2 O'Higgins (F, 08-11, Liga de Primera)",
+    "O'Higgins 1-0 Ñublense (C, 31-10, Liga de Primera)",
+    "O'Higgins 1-1 Cobresal (C, 24-10, Liga de Primera)",
+    "Huachipato 2-0 O'Higgins (F, 10-10, Liga de Primera)"
+   ],
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401850703/ohiggins-everton-cd",
+   "cuota_over25": "-135 (americana, ≈1.74)",
+   "cuota_under25": "+105 (americana, ≈2.05)",
+   "casa": "DraftKings",
+   "url_cuotas": "https://www.espn.com/soccer/match/_/gameId/401850703/ohiggins-everton-cd"
+  },
+  "Nublense|Cobresal": {
+   "local": [
+    "U. de Concepción 2-3 Ñublense (F, 21-11, Liga de Primera)",
+    "Ñublense 1-2 Colo-Colo (C, 08-11, Liga de Primera)",
+    "O'Higgins 1-0 Ñublense (F, 31-10, Liga de Primera)",
+    "Ñublense 2-1 Coquimbo Unido (C, 25-10, Liga de Primera)",
+    "U. de Chile 6-0 Ñublense (F, 12-10, Liga de Primera)"
+   ],
+   "visita": [
+    "Cobresal 3-2 Audax Italiano (C, 20-11, Liga de Primera)",
+    "U. de Chile 2-1 Cobresal (F, 08-11, Liga de Primera)",
+    "Cobresal 2-2 Everton (C, 01-11, Liga de Primera)",
+    "O'Higgins 1-1 Cobresal (F, 24-10, Liga de Primera)",
+    "Cobresal 1-1 U. de Concepción (C, 10-10, Liga de Primera)"
+   ],
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401850707/cobresal-nublense",
+   "cuota_over25": "-160 (americana, ≈1.63)",
+   "cuota_under25": "+120 (americana, 2.20)",
+   "casa": "DraftKings",
+   "url_cuotas": "https://www.espn.com/soccer/match/_/gameId/401850707/cobresal-nublense"
+  },
+  "Cruz Azul|León": {
+   "local": [
+    "León 0-4 Cruz Azul (F, 26-11, Liga MX Apertura cuartos ida)",
+    "Guadalajara 1-0 Cruz Azul (F, 22-11, Liga MX Apertura)",
+    "Tigres 2-3 Cruz Azul (F, 07-11, Liga MX Apertura)",
+    "Cruz Azul 2-1 León (C, 01-11, Liga MX Apertura)",
+    "Querétaro 1-3 Cruz Azul (F, 25-10, Liga MX Apertura)"
+   ],
+   "visita": [
+    "León 0-4 Cruz Azul (C, 26-11, Liga MX Apertura cuartos ida)",
+    "Santos 1-2 León (F, 21-11, Liga MX Apertura)",
+    "León 1-1 Guadalajara (C, 08-11, Liga MX Apertura)",
+    "Cruz Azul 2-1 León (F, 01-11, Liga MX Apertura)",
+    "León 1-1 Toluca (C, 24-10, Liga MX Apertura)"
+   ],
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401932000/leon-cruz-azul",
+   "nota": "Las fechas y la competición del 22-11 (Guadalajara-Cruz Azul) y del 21-11 (Santos-León) se tomaron tal cual de ESPN; conviene revisarlas.",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "Caliente (solo 1X2: Cruz Azul -118, empate +295, León +270)",
+   "url_cuotas": "https://www.clarosports.com/futbol/liga-mx/cruz-azul-vs-leon-liguilla-del-apertura-2026-horario-alineaciones-y-donde-ver-los-cuartos-de-final-de-la-liga-mx/"
+  }
+ }
+}

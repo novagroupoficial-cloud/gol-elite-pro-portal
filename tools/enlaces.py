@@ -1644,3 +1644,27 @@ LLEGAN={
  'NEC|Twente':['El Twente promedia 3 goles por partido en sus 6 salidas de liga (Sports Mole)', 'El NEC no ha dejado su portería a cero en 2026-27 (Sports Mole)', 'Ambos equipos marcaron en 4 de los últimos 5 NEC-Twente (Sports Mole)'],
  'Freiburg|RB Leipzig':['El Freiburg ganó sus últimos 6 partidos en todas las competiciones (Sports Mole)', 'El RB Leipzig lleva 32 goles en 10 jornadas, la mejor cifra de la Bundesliga (Sports Mole)', 'El Leipzig ganó 6 de sus últimos 7 partidos; su única derrota fue ante el Manchester City (Sports Mole)'],
 }
+
+
+# titular (en español), medio, url — lunes 30-nov-2026 (rutina diaria). Previas abiertas recopiladas el 30-nov; titulares redactados en español a partir de cada medio.
+LINK={
+ 'Lecce|Atalanta':('Atalanta, ahora hace falta el paso adelante: a Lecce para ganar y convencer', 'BergamoNews', 'https://www.bergamonews.it/2026/11/30/prepartita-probabili-formazioni-lecce-atalanta-giornata-13-serie-a-2026-27/941140'),
+ 'Cagliari|AC Milan':('Cagliari-Milan: alineaciones probables, horario y dónde verlo', 'Tuttosport', 'https://www.tuttosport.com/news/calcio/serie-a/2026/11/30-152892269/cagliari-milan_probabili_formazioni_aggiornate_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a'),
+ 'Espanyol|Getafe':('Espanyol vs Getafe: pronóstico, bajas y alineaciones de la jornada 14 de LaLiga', 'Sports Mole', 'https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-getafe-prediction-team-news-lineups_610087.html'),
+ 'Benfica|Famalicao':('Marco Silva anticipa el Benfica-Famalicão: porteros y problemas musculares', 'A Bola', 'https://www.abola.pt/noticias/marco-silva-anteve-o-famalicao-apos-derrota-pesada-2026112914063177479'),
+ 'Casa Pia|Sporting Braga':('Casa Pia vs Sporting de Braga: previa del cierre de la jornada en Portugal', 'The Football Faithful', 'https://thefootballfaithful.com/casa-pia-vs-sporting-braga-prediction-betting-tips-30-11-2026/'),
+ 'Mushuc Runa|Técnico Universitario':('Duelo de ambateños por la permanencia en la A', 'El Heraldo', 'https://www.elheraldo.com.ec/duelo-de-ambatenos-por-la-permanencia-en-la-a/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Cagliari|AC Milan','Espanyol|Getafe','Benfica|Famalicao','Mushuc Runa|Técnico Universitario']
+COL.update({'Lecce':'#f6d11b','Atalanta':'#1e3c8c','Cagliari':'#9b1b30','AC Milan':'#c8102e','Espanyol':'#0057b8','Getafe':'#1d4fa0','Benfica':'#e30613','Famalicao':'#1d4fa0','Casa Pia':'#111111','Sporting Braga':'#c8102e','Mushuc Runa':'#c8102e','Técnico Universitario':'#f2f2f2'})
+ACIERTOS=[
+ ('Hoffenheim vs Augsburg', '0-4', '92,4 % · partido del día del domingo 29', 'Bundesliga.com', 'https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218'),
+ ('ADO Den Haag vs FC Utrecht', '3-4', '91,6 % · dom 29', 'FC Utrecht', 'https://fcutrecht.nl/nieuws/2026/november/fc-utrecht-wint-spektakelstuk-in-den-haag'),
+ ('Freiburg vs RB Leipzig', '2-2', '89,3 % · dom 29', 'RB Leipzig', 'https://rbleipzig.com/en/match-news/match-report-sc-freiburg-vs-rb-leipzig-bundesliga-29-november-2026'),
+ ('Roma vs Monza', '4-0', '87,5 % · dom 29', 'AC Monza', 'https://www.acmonza.com/en/news/roma-monza-match-report-29112026/'),
+ ('Real Sociedad vs Sevilla', '2-4', '80,8 % · dom 29', 'Andalucía Información', 'https://www.andaluciainformacion.es/sevilla/sevilla-deportes/2-4-real-sociedad-sevilla-fc-mayoria-absoluta-sevillista-anoeta/202611292300283552560.html'),
+]
+LLEGAN={
+ 'Lecce|Atalanta':['Lecce sumó 1 punto de los últimos 15 (0 ganados, 1 empate, 4 derrotas), con 3 goles a favor y 13 en contra (Oddslot y Vavel)', 'La Atalanta empató 4-4 con el Inter el 22-nov y remontó 3-2 al Borac el 26-nov (ESPN y BergamoNews)', 'La Atalanta ganó sus últimas 3 visitas a Via del Mare por 9-0 en total (Tuttosport)', 'Fuentes: Oddslot, Vavel, ESPN, BergamoNews y Tuttosport'],
+}

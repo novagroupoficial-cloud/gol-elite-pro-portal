@@ -1,4 +1,4 @@
-# Tablas casa/fuera — domingo 29-nov-2026 (bloque SAB28 al final) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — lunes 30-nov-2026 (bloque DOM29 al final) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -837,6 +837,24 @@ SAB28=[
  ('COL','Santa Fe',1,1,'Atlético Nacional'),  # https://www.infobae.com/colombia/deportes/2026/11/28/santa-fe-vs-atletico-nacional-en-vivo-cuadrangulares-liga-betplay-siga-aqui-el-minuto-a-minuto-del-partido-en-el-campin/
 ]
 for _lg,_a,_ga,_gb,_b in SAB28:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+# DOM29 (rutina 30-nov-2026): partidos de liga del domingo 29-nov (auditoría del 29, dos fuentes por partido en data/2026-11-29/auditoria.json).
+# ARG y MEX (eliminatorias) no se suman; CHI se mantiene con corte 2-nov (criterio de rutinas previas). PER: semifinal de ida sumada como en rutinas previas.
+DOM29=[
+ ('NED','ADO Den Haag',3,4,'FC Utrecht'),('ITA','Udinese',1,0,'Fiorentina'),('ENG','Everton',1,1,'Liverpool'),('ESP','Valencia',1,1,'Osasuna'),
+ ('NED','Feyenoord',1,1,'Ajax'),('NED','Fortuna Sittard',1,2,'Heerenveen'),('ITA','Sassuolo',0,0,'Napoli'),('FRA','Auxerre',0,2,'Marseille'),
+ ('ENG','Brighton',0,1,'Newcastle'),('ENG','Fulham',1,2,'Bournemouth'),('ENG','Crystal Palace',2,3,'Hull City'),('ENG','Sunderland',0,2,'Tottenham'),
+ ('GER','Freiburg',2,2,'RB Leipzig'),('ESP','Deportivo La Coruña',1,5,'Barcelona'),('NED','PEC Zwolle',1,1,'AZ'),('FRA','Toulouse',3,2,'Rennes'),
+ ('ENG','Arsenal',2,2,'Manchester City'),('GER','Hoffenheim',0,4,'Augsburg'),('ITA','Roma',4,0,'Monza'),('ESP','Celta de Vigo',1,2,'Villarreal'),
+ ('POR','Gil Vicente',4,1,'Estoril'),('GER','Borussia Dortmund',1,2,'Bayer Leverkusen'),('NED','NEC',0,1,'Twente'),('ITA','Como',3,0,'Juventus'),
+ ('FRA','Lyon',1,3,'Monaco'),('ESP','Real Sociedad',2,4,'Sevilla'),('POR','FC Porto',2,0,'Sporting CP'),
+ ('BRA','Coritiba',2,2,'Flamengo'),('BRA','Vitória',2,3,'Santos'),('BRA','Corinthians',3,1,'Grêmio'),('BRA','Mirassol',3,0,'Athletico-PR'),
+ ('BRA','Internacional',1,0,'Bragantino'),('BRA','Atletico MG',0,2,'Vasco da Gama'),
+ ('PER','Sport Huancayo',0,0,'Universitario'),('COL','Independiente Medellín',1,0,'Once Caldas'),
+]
+for _lg,_a,_ga,_gb,_b in DOM29:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 

@@ -1,48 +1,48 @@
 {
- "local": "Hoffenheim",
- "fecha_larga": "Domingo 29 de noviembre de 2026",
- "desde": "06:30",
+ "local": "Lecce",
+ "fecha_larga": "Lunes 30 de noviembre de 2026",
+ "desde": "05:38",
  "contexto": [
-  "Hoffenheim en casa: 3,8 goles por partido (11 a favor y 8 en contra en 5).",
-  "Augsburg fuera: 6,0 goles por partido (11 a favor y 13 en contra en 4).",
-  "Hoffenheim ganó sus últimos 4 partidos en casa; Augsburg perdió sus 3 últimas salidas de liga (Sports Mole)."
+  "Lecce en casa: 3,4 goles por partido (5 a favor y 12 en contra en 5).",
+  "Atalanta viene de un 4-4 ante el Inter y un 3-2 ante el Borac: 12 goles en sus 2 últimos partidos (ESPN, BergamoNews).",
+  "Lecce sumó 1 punto de 15 en sus últimos 5 partidos, con 13 goles en contra (Oddslot)."
  ],
  "auditoria": {
   "encabezado": "Así nos fue ayer",
-  "titulo": "Sábado 28 · 14 ligas · 44 partidos con fuente",
+  "titulo": "Domingo 29 · 12 ligas · 45 partidos con fuente",
   "tiles": [
    [
-    "33/39",
+    "32/39",
     "Over 1.5 de 70 % o más",
     "verde"
    ],
    [
     "1/1",
-    "Partido del día (Cambuur 2-2 Sparta)",
+    "Partido del día (Hoffenheim 0-4 Augsburg)",
     "verde"
    ],
    [
-    "5/6",
+    "6/11",
     "Señales de Over 2.5",
-    "verde"
+    "dor"
    ],
    [
-    "5/44",
-    "Marcadores exactos (Cambuur 2-2)",
+    "3/45",
+    "Marcadores exactos (Feyenoord 1-1 Ajax)",
     "dor"
    ]
   ],
-  "nota": "Acertamos Cambuur 2-2 Sparta (94 % · 4 goles), PSV 4-0 Go Ahead (92 % · 4) y Portland 2-2 Dallas (87 % · 4). Fallaron Excelsior 1-0 Telstar (86 %), Hamburgo 0-0 Bayern (84 %), Betis 0-1 Rayo (83 %), Cincinnati 1-0 Nashville (83 %), Philadelphia 1-0 N. England (82 %) y Arouca 0-0 Rio Ave (71 %). Fuentes: Sporza, Bundesliga.com, ABC News."
+  "nota": "Acertamos Hoffenheim 0-4 Augsburg (92 % · 4 goles), ADO 3-4 Utrecht (92 % · 7) y Friburgo 2-2 Leipzig (89 % · 4). Fallaron NEC 0-1 Twente (90 %), Huancayo 0-0 Universitario, Sassuolo 0-0 Nápoles (86 %), Udinese 1-0 Fiorentina (85 %), Brighton 0-1 Newcastle (81 %), Inter 1-0 Bragantino y Boca 0-0 Gimnasia (70 %). Fuentes: ESPN, Bundesliga.com."
  },
  "acierto": {
   "encabezado": "Partido del día de ayer",
-  "fecha": "Sábado 28 de noviembre",
-  "local": "Cambuur",
-  "visita": "Sparta Rotterdam",
-  "liga": "Eredivisie · jornada 14",
-  "resultado": "2-2",
-  "over15": 93.6,
+  "fecha": "Domingo 29",
+  "local": "Hoffenheim",
+  "visita": "Augsburg",
+  "liga": "Bundesliga · jornada 11",
+  "resultado": "0-4",
+  "over15": 92.4,
   "goles": "4",
-  "sellado": "05:45 ECU del 28-nov"
+  "sellado": "05:37 ECU del 29-nov"
  }
 }

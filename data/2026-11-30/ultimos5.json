@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-11-30",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Últimos 5 resultados oficiales de cada equipo tomados de la fuente citada. Cuotas Over/Under 2.5 solo si una fuente abierta las muestra. Cuotas americanas convertidas a decimal con el original entre paréntesis.",
+ "partidos": {
+  "Lecce|Atalanta": {
+   "local": [
+    "Lazio 3-0 Lecce (F, 21-11, Serie A)",
+    "Torino 1-1 Lecce (F, 07-11, Serie A)",
+    "Lecce 1-2 Genoa (C, 01-11, Serie A)",
+    "Frosinone 5-1 Lecce (F, 29-10, Serie A)",
+    "Lecce 0-2 Juventus (C, 25-10, Serie A)"
+   ],
+   "visita": [
+    "Borac Banja Luka 2-3 Atalanta (F, 26-11, Conference League)",
+    "Atalanta 4-4 Inter (C, 22-11, Serie A)",
+    "Monza 0-1 Atalanta (F, 08-11, Serie A)",
+    "Atalanta 1-1 Kairat Almaty (C, 05-11, Conference League)",
+    "Atalanta 0-3 Parma (C, 02-11, Serie A)"
+   ],
+   "fuente": "https://www.vavel.com/en/data/us-lecce/results · https://www.goal.com/en-us/team/atalanta/fixtures-results/e75syeuawg3ql8nwpi3vr2btz · https://www.espn.com/soccer/match/_/gameId/401875001/internazionale-atalanta",
+   "nota": "Condición casa/fuera de la Atalanta deducida del orden de los equipos en Goal; totales coinciden con Oddslot (2G 2E 1D, 9-10).",
+   "cuota_over25": "1.58 (-172)",
+   "cuota_under25": "2.32 (+132)",
+   "casa": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/lecce-vs-atalanta-prediction-lineups-odds-2026-11-30/"
+  }
+ }
+}

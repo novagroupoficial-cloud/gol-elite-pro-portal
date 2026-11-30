@@ -1152,5 +1152,42 @@
    "Paderborn 8-1 Schalke (Over 1.5 al 79,5 % · hubo 9 goles)"
   ],
   "partidos": 44
+ },
+ {
+  "fecha": "2026-11-29",
+  "titulo": "Domingo 29 de noviembre de 2026",
+  "imagen": "/historial/2026-11-29.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "3/4",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "32/39",
+    "Over 1.5 de 70 % o más (82 %)"
+   ],
+   [
+    "6/11",
+    "Over 2.5 con señal (55 %)"
+   ],
+   [
+    "3/45",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Over 1.5 de 70 % o más: 32/39. Fallaron NEC 0-1 Twente (89,7 %), Sport Huancayo 0-0 Universitario (86,3 %), Sassuolo 0-0 Napoli (85,7 %), Udinese 1-0 Fiorentina (84,9 %), Brighton 0-1 Newcastle (80,7 %), Internacional 1-0 Bragantino (70,3 %) y Boca 0-0 Gimnasia (70,0 %, en los 90'). Over 2.5 con señal 6/11: fuertes 2/2; fallaron las moderadas Feyenoord–Ajax, NEC–Twente, PEC Zwolle–AZ, Sport Huancayo–Universitario y Sassuolo–Napoli. Informativo de menos de 70 %: Medellín 1-0 Once Caldas no llegó a 2 goles. 45 partidos auditados, todos con dos fuentes.",
+  "aciertos_destacados": [
+   "Hoffenheim 0-4 Augsburg (partido del día: Over 1.5 al 92,4 % · hubo 4 goles)",
+   "ADO Den Haag 3-4 FC Utrecht (Over 1.5 al 91,6 % · hubo 7 goles)",
+   "Freiburg 2-2 RB Leipzig (Over 1.5 al 89,3 % · hubo 4 goles)",
+   "Roma 4-0 Monza (Over 1.5 al 87,5 % · hubo 4 goles)",
+   "Real Sociedad 2-4 Sevilla (Over 1.5 al 80,8 % · hubo 6 goles)",
+   "Feyenoord 1-1 Ajax (Over 1.5 al 90,0 % · hubo 2 goles, marcador exacto)"
+  ],
+  "partidos": 45
  }
 ]

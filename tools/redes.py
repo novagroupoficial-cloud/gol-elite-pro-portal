@@ -135,7 +135,7 @@ def carrusel_cierre():
 <div style="position:absolute;right:60px;top:220px;width:560px;display:grid;gap:30px;text-align:right">
 <div class="disp oro" style="font-size:110px;white-space:normal">¿Cuál es tu pronóstico?</div>
 <div style="font-size:36px">Déjalo en los comentarios y compáralo con el nuestro.</div>
-<div class="caja" style="padding:26px;text-align:center"><div class="disp" style="font-size:52px;white-space:normal">Miembros Fundadores</div><div style="font-size:30px" class="dor">Análisis gratis hasta el 30 de noviembre de 2026</div><div style="font-size:28px;margin-top:8px">gol-elite-pro.netlify.app</div></div>
+<div class="caja" style="padding:26px;text-align:center"><div class="disp" style="font-size:52px;white-space:normal">Miembros Fundadores</div><div style="font-size:30px" class="dor">Inscríbete en el formulario del portal</div><div style="font-size:28px;margin-top:8px">gol-elite-pro.netlify.app</div></div>
 <div class="legal">Probabilidades estadísticas, no garantías. Solo mayores de 18 años. Presentadora creada con IA.</div></div>''')
 
 def slide_aud(A):

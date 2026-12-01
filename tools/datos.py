@@ -1,4 +1,4 @@
-# Tablas casa/fuera — lunes 30-nov-2026 (bloque DOM29 al final) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — martes 1-dic-2026 (bloque LUN30 al final) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -855,6 +855,19 @@ DOM29=[
  ('PER','Sport Huancayo',0,0,'Universitario'),('COL','Independiente Medellín',1,0,'Once Caldas'),
 ]
 for _lg,_a,_ga,_gb,_b in DOM29:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+# LUN30 (rutina 1-dic-2026): partidos de liga del lunes 30-nov (auditoría del 30, dos fuentes por partido en data/2026-11-30/auditoria.json).
+LUN30=[
+ ('ITA','Lecce',1,2,'Atalanta'),  # https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-elmas-e-krstovic-in-gol-latalanta-espugna-lecce-2-1_8f0516b0-8a72-4d42-a086-5788a0af87f2.html
+ ('ITA','Cagliari',0,1,'AC Milan'),  # https://www.pianetamilan.it/cronaca-live/cagliari-milan-di-serie-a-in-diretta-live-news/
+ ('ESP','Espanyol',0,0,'Getafe'),  # https://www.espn.com/soccer/match/_/gameId/401882792
+ ('POR','Benfica',4,0,'Famalicao'),  # https://www.rtp.pt/noticias/desporto/benfica-goleia-e-reforca-segundo-lugar_e1782606
+ ('POR','Casa Pia',1,1,'Sporting Braga'),  # https://bolanarede.pt/nacional/primeira-liga/jogo-de-loucos-braga-marca-aos-904-e-empata-com-casa-pia-em-rio-maior/
+ ('ECU','Mushuc Runa',1,3,'Técnico Universitario'),  # https://africa.espn.com/football/match/_/gameId/401921362
+]
+for _lg,_a,_ga,_gb,_b in LUN30:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 

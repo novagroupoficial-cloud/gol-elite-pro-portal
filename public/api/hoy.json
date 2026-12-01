@@ -1,14 +1,14 @@
 {
- "fecha": "2026-11-30",
- "actualizado": "2026-11-30 05:51 ECU (UTC-5)",
+ "fecha": "2026-12-01",
+ "actualizado": "2026-12-01 05:43 ECU (UTC-5)",
  "zona_horaria": "America/Guayaquil (UTC-5)",
  "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
- "fuente_sellada": "data/2026-11-30/pronosticos.json",
+ "fuente_sellada": "data/2026-12-01/pronosticos.json",
  "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
  "orden": "de mayor a menor Over 1.5",
  "resumen_del_dia": {
   "terminados": 0,
-  "total": 6,
+  "total": 3,
   "over15_70": [
    0,
    0
@@ -22,27 +22,27 @@
  "rango_80_90": [
   {
    "puesto": 1,
-   "hora_ecuador": "12:30",
-   "liga": "Serie A",
-   "local": "Lecce",
-   "visitante": "Atalanta",
-   "over15": 82.5,
-   "over25": 60.0,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Coventry City",
+   "visitante": "Ipswich Town",
+   "over15": 85.5,
+   "over25": 65.0,
    "marcador": "1-1",
-   "goles_esperados": 3.1,
+   "goles_esperados": 3.3,
    "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
+   "senal_over25": "moderada",
    "casa_local": {
-    "pj": 5,
-    "gf": 5,
-    "gc": 12
+    "pj": 6,
+    "gf": 10,
+    "gc": 11
    },
    "fuera_visitante": {
-    "pj": 5,
-    "gf": 6,
-    "gc": 9
+    "pj": 6,
+    "gf": 9,
+    "gc": 15
    },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   }
@@ -50,157 +50,79 @@
  "todos": [
   {
    "puesto": 1,
-   "hora_ecuador": "12:30",
-   "liga": "Serie A",
-   "local": "Lecce",
-   "visitante": "Atalanta",
-   "over15": 82.5,
-   "over25": 60.0,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Coventry City",
+   "visitante": "Ipswich Town",
+   "over15": 85.5,
+   "over25": 65.0,
    "marcador": "1-1",
-   "goles_esperados": 3.1,
+   "goles_esperados": 3.3,
    "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
+   "senal_over25": "moderada",
    "casa_local": {
-    "pj": 5,
-    "gf": 5,
-    "gc": 12
+    "pj": 6,
+    "gf": 10,
+    "gc": 11
    },
    "fuera_visitante": {
-    "pj": 5,
-    "gf": 6,
-    "gc": 9
+    "pj": 6,
+    "gf": 9,
+    "gc": 15
    },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 2,
-   "hora_ecuador": "15:15",
-   "liga": "Liga Portugal",
-   "local": "Benfica",
-   "visitante": "Famalicao",
-   "over15": 76.7,
-   "over25": 51.4,
+   "hora_ecuador": "20:30",
+   "liga": "Liga BetPlay",
+   "local": "América de Cali",
+   "visitante": "Millonarios",
+   "over15": 72.6,
+   "over25": 46.0,
    "marcador": "1-1",
-   "goles_esperados": 2.7,
+   "goles_esperados": 2.5,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 5,
-    "gf": 10,
-    "gc": 4
+    "pj": 11,
+    "gf": 24,
+    "gc": 8
    },
    "fuera_visitante": {
-    "pj": 6,
-    "gf": 11,
-    "gc": 7
+    "pj": 11,
+    "gf": 14,
+    "gc": 12
    },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 3,
-   "hora_ecuador": "15:00",
-   "liga": "LaLiga",
-   "local": "Espanyol",
-   "visitante": "Getafe",
-   "over15": 74.1,
-   "over25": 48.0,
-   "marcador": "1-1",
-   "goles_esperados": 2.6,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 6,
-    "gf": 6,
-    "gc": 7
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 0,
-    "gc": 14
-   },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 4,
-   "hora_ecuador": "15:15",
-   "liga": "Liga Portugal",
-   "local": "Casa Pia",
-   "visitante": "Sporting Braga",
-   "over15": 72.0,
-   "over25": 45.3,
-   "marcador": "1-1",
-   "goles_esperados": 2.5,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 5,
-    "gf": 1,
-    "gc": 15
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 6,
-    "gc": 6
-   },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 5,
-   "hora_ecuador": "14:45",
-   "liga": "Serie A",
-   "local": "Cagliari",
-   "visitante": "AC Milan",
-   "over15": 71.7,
-   "over25": 44.9,
-   "marcador": "1-1",
-   "goles_esperados": 2.5,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 5,
-    "gf": 3,
-    "gc": 4
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 10,
-    "gc": 6
-   },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 6,
-   "hora_ecuador": "15:30",
-   "liga": "LigaPro",
-   "local": "Mushuc Runa",
-   "visitante": "Técnico Universitario",
-   "over15": 64.6,
-   "over25": 36.6,
+   "hora_ecuador": "18:20",
+   "liga": "Liga BetPlay",
+   "local": "Bucaramanga",
+   "visitante": "Deportivo Cali",
+   "over15": 65.4,
+   "over25": 37.5,
    "marcador": "1-1",
    "goles_esperados": 2.2,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 18,
-    "gf": 21,
-    "gc": 19
+    "pj": 11,
+    "gf": 16,
+    "gc": 11
    },
    "fuera_visitante": {
-    "pj": 18,
+    "pj": 11,
     "gf": 12,
-    "gc": 25
+    "gc": 8
    },
-   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   }

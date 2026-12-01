@@ -1,0 +1,17 @@
+{"fecha": "2026-12-01", "nota": "Fase de medición Kaizen: no entra al modelo. Últimos 5 resultados oficiales (marcador local-visita).", "partidos": {
+ "Coventry City|Ipswich Town": {
+  "local": [
+   {"fecha": "2026-11-28", "rival": "Leeds United", "condicion": "fuera", "marcador": "3-0"},
+   {"fecha": "2026-11-21", "rival": "Crystal Palace", "condicion": "casa", "marcador": "3-2"},
+   {"fecha": "2026-11-06", "rival": "Everton", "condicion": "fuera", "marcador": "3-1"},
+   {"fecha": "2026-10-31", "rival": "Sunderland", "condicion": "casa", "marcador": "3-1"},
+   {"fecha": "2026-10-24", "rival": "Fulham", "condicion": "casa", "marcador": "0-1"}],
+  "visita": [
+   {"fecha": "2026-11-28", "rival": "Aston Villa", "condicion": "casa", "marcador": "2-2"},
+   {"fecha": "2026-11-21", "rival": "Tottenham", "condicion": "fuera", "marcador": "2-0"},
+   {"fecha": "2026-11-08", "rival": "Bournemouth", "condicion": "casa", "marcador": "1-2"},
+   {"fecha": "2026-10-31", "rival": "Hull City", "condicion": "fuera", "marcador": "2-2"},
+   {"fecha": "2026-10-23", "rival": "Nottingham Forest", "condicion": "casa", "marcador": "1-1"}],
+  "fuente": ["https://www.sportsmole.co.uk/football/premier-league/coventry-city-vs-ipswich-town_game_263819.html", "https://www.espn.com/soccer/team/results/_/id/388/coventry-city", "https://www.espn.com/soccer/team/results/_/id/373/ipswich-town", "https://www.leedsunited.com/en/news/report-leeds-united-3-0-coventry-city"],
+  "cuota_over25": "sin dato", "cuota_under25": "sin dato", "casa": "sin dato", "url_cuotas": "sin dato"}
+}}

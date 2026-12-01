@@ -1189,5 +1189,40 @@
    "Feyenoord 1-1 Ajax (Over 1.5 al 90,0 % · hubo 2 goles, marcador exacto)"
   ],
   "partidos": 45
+ },
+ {
+  "fecha": "2026-11-30",
+  "titulo": "Lunes 30 de noviembre de 2026",
+  "imagen": "/historial/2026-11-30.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/0",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "3/5",
+    "Over 1.5 de 70 % o más (60 %)"
+   ],
+   [
+    "0/0",
+    "Over 2.5 con señal (sin señales)"
+   ],
+   [
+    "1/6",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Over 1.5 de 70 % o más: 3/5. Fallaron Espanyol 0-0 Getafe (74,1 %) y Cagliari 0-1 Milan (71,7 %). No hubo señales de Over 2.5 de 65 % o más (Lecce–Atalanta, informativa al 60,0 %, tuvo 3 goles). Informativo de menos de 70 %: Mushuc Runa 1-3 Técnico Universitario sí llegó a 4 goles. 6 partidos auditados, todos con dos fuentes.",
+  "aciertos_destacados": [
+   "Lecce 1-2 Atalanta (partido del día: Over 1.5 al 82,5 % · hubo 3 goles)",
+   "Benfica 4-0 Famalicão (Over 1.5 al 76,7 % · hubo 4 goles)",
+   "Casa Pia 1-1 Sporting de Braga (Over 1.5 al 72,0 % · hubo 2 goles, marcador exacto)",
+   "Mushuc Runa 1-3 Técnico Universitario (Over 1.5 al 64,6 % · hubo 4 goles)"
+  ],
+  "partidos": 6
  }
 ]

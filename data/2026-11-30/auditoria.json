@@ -1,0 +1,222 @@
+{
+ "fecha": "2026-11-30",
+ "auditado": "2026-12-01 06:00 ECU (rutina diaria)",
+ "partidos": 6,
+ "terminados": 6,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   3,
+   5
+  ],
+  "Total >=70": [
+   3,
+   5
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   1,
+   6
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   3,
+   5
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   20.7,
+   100.0
+  ],
+  "GOLES OPTIMISTAS": [
+   23.1,
+   88.2
+  ],
+  "Total >=70": [
+   23.1,
+   88.2
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Lecce vs Atalanta",
+  "over15": 82.5,
+  "resultado": "1-2",
+  "goles": 3,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-elmas-e-krstovic-in-gol-latalanta-espugna-lecce-2-1_8f0516b0-8a72-4d42-a086-5788a0af87f2.html"
+ },
+ "fallos_over15_70": [
+  "Cagliari 0-1 AC Milan (Over 1,5 al 71,7 % · hubo 1 gol)",
+  "Espanyol 0-0 Getafe (Over 1,5 al 74,1 % · hubo 0 goles)"
+ ],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [
+  "Mushuc Runa 1-3 Técnico Universitario (Over 1,5 al 64,6 % · hubo 4 goles)"
+ ],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "12:30",
+   "liga": "ITA",
+   "local": "Lecce",
+   "visita": "Atalanta",
+   "resultado": "1-2",
+   "estado": "terminado",
+   "over15": 82.5,
+   "over25": 60.0,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-elmas-e-krstovic-in-gol-latalanta-espugna-lecce-2-1_8f0516b0-8a72-4d42-a086-5788a0af87f2.html",
+   "fuente_2": "https://lurlo.news/serie-a-lecce-atalanta-cagliari-milan-risultati-13-giornata/",
+   "nota": ""
+  },
+  {
+   "hora": "14:45",
+   "liga": "ITA",
+   "local": "Cagliari",
+   "visita": "AC Milan",
+   "resultado": "0-1",
+   "estado": "terminado",
+   "over15": 71.7,
+   "over25": 44.9,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "goles": 1,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.pianetamilan.it/cronaca-live/cagliari-milan-di-serie-a-in-diretta-live-news/",
+   "fuente_2": "https://lurlo.news/serie-a-lecce-atalanta-cagliari-milan-risultati-13-giornata/",
+   "nota": ""
+  },
+  {
+   "hora": "15:00",
+   "liga": "ESP",
+   "local": "Espanyol",
+   "visita": "Getafe",
+   "resultado": "0-0",
+   "estado": "terminado",
+   "over15": 74.1,
+   "over25": 48.0,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "goles": 0,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401882792",
+   "fuente_2": "https://www.infobae.com/america/agencias/2026/11/30/cronica-espanyol-y-getafe-cierran-la-jornada-sin-punteria/",
+   "nota": ""
+  },
+  {
+   "hora": "15:15",
+   "liga": "POR",
+   "local": "Benfica",
+   "visita": "Famalicao",
+   "resultado": "4-0",
+   "estado": "terminado",
+   "over15": 76.7,
+   "over25": 51.4,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.rtp.pt/noticias/desporto/benfica-goleia-e-reforca-segundo-lugar_e1782606",
+   "fuente_2": "https://golo.fm/destaque/benfica-goleia-famalicao-e-reforca-segundo-lugar-na-liga-portugal/",
+   "nota": ""
+  },
+  {
+   "hora": "15:15",
+   "liga": "POR",
+   "local": "Casa Pia",
+   "visita": "Sporting Braga",
+   "resultado": "1-1",
+   "estado": "terminado",
+   "over15": 72.0,
+   "over25": 45.3,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": true,
+   "fuente": "https://gidstats.com/football/liga-portugal/2026-11-30-1575548-casa-pia-vs-sc-braga/",
+   "fuente_2": "https://bolanarede.pt/nacional/primeira-liga/jogo-de-loucos-braga-marca-aos-904-e-empata-com-casa-pia-em-rio-maior/",
+   "nota": ""
+  },
+  {
+   "hora": "15:30",
+   "liga": "ECU",
+   "local": "Mushuc Runa",
+   "visita": "Técnico Universitario",
+   "resultado": "1-3",
+   "estado": "terminado",
+   "over15": 64.6,
+   "over25": 36.6,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-11-30 05:38 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://africa.espn.com/football/match/_/gameId/401921362",
+   "fuente_2": "https://www.primicias.ec/deportes/ligapro/tecnico-universitario/mushuc-runa-permanencia-ligapro-delfin-descenso-138362/",
+   "nota": ""
+  }
+ ],
+ "nota": "Lunes 30-nov: 6/6 resultados finales (marcador a los 90' + descuento), los 6 con dos fuentes. Over 1.5 de 70 % o más: 3/5 (60 %). GOLES ESTÁNDAR 1/1: el partido del día Lecce 1-2 Atalanta (Over 1.5 al 82,5 %; hubo 3 goles). GOLES OPTIMISTAS 3/5: acertaron Benfica 4-0 Famalicão (76,7 %), Casa Pia 1-1 Braga (72,0 %, marcador exacto) y el informativo de menos de 70 % Mushuc Runa 1-3 Técnico Universitario (64,6 %; 4 goles); fallaron Cagliari 0-1 Milan (71,7 %; 1 gol) y Espanyol 0-0 Getafe (74,1 %; 0 goles). Over 2.5 con señal: 0/0 (ninguna señal de 65 % o más; Lecce–Atalanta informativa al 60,0 % tuvo 3 goles). Marcadores exactos 1/6 (Casa Pia 1-1 Braga). Over 1.5 acierta con 2+ goles; Over 2.5 con 3+. Escala del 17-oct sobre el entero redondeado. Dashboard Gol 4.0 sin URL pública; no hubo resultados-en-vivo.json del refresco horario."
+}

@@ -20,13 +20,13 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("Fantacalcio · Calendario de la jornada 13 de la Serie A 2026-27","https://www.fantacalcio.it/serie-a/calendario/13/2026-27/lecce-atalanta/18079"),
- ("Sport-Flash · Calendario de fútbol del lunes 30-nov","https://www.sport-flash.com/sports/football/es/calendar/2026-11-30"),
- ("Depor · Partidos del lunes 30 de noviembre de 2026","https://depor.com/resultados/2026-11-30/"),
- ("Teleamazonas · Horarios de la fecha 8 de los hexagonales de LigaPro","https://www.teleamazonas.com/deportes/futbol/ligapro/ligapro-2026-horarios-partidos-programacion-fecha-8-hexagonales-134085/"),
- ("Bundesliga.com · Hoffenheim 0-4 Augsburg (dom 29)","https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218"),
- ("Cooperativa · Resumen de la fecha 29 en Chile (dom 29)","https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/resumen-la-u-es-el-chile-2-para-la-libertadores-y-u-de-concepcion/2026-11-29/232150.html"),
- ("Jornal Pequeno · Resultados de la 37.ª rodada del Brasileirão (dom 29)","https://jornalpequeno.com.br/2026/11/29/corinthians-respira-gremio-se-complica-e-luta-contra-a-queda-fica-para-a-ultima-rodada/"),
+ ("Fútbol Total · Partidos del martes 1 de diciembre de 2026","https://futboltotal.futbol/2026-12-01"),
+ ("Líbero · Partidos de hoy, martes 1 de diciembre","https://libero.pe/futbol-internacional/2026/11/30/partidos-de-hoy-martes-1-de-diciembre-quienes-juegan-copa-alemana-premier-league-346530"),
+ ("Sports Mole · Coventry vs Ipswich, ficha del partido","https://www.sportsmole.co.uk/football/premier-league/coventry-city-vs-ipswich-town_game_263819.html"),
+ ("ESPN · Bucaramanga vs Cali, fecha 4 de los cuadrangulares","https://espndeportes.espn.com/futbol/colombia/nota/_/id/17582159/bucaramanga-vs-cali-fecha-4-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo"),
+ ("ESPN · América vs Millonarios, fecha 4 de los cuadrangulares","https://espndeportes.espn.com/futbol/colombia/nota/_/id/17581943/america-vs-millonarios-fecha-4-cuadrangulares-liga-betplay-liga-equipo-fecha-hora-y-tv-en-vivo"),
+ ("ANSA · Lecce 1-2 Atalanta (lun 30)","https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-elmas-e-krstovic-in-gol-latalanta-espugna-lecce-2-1_8f0516b0-8a72-4d42-a086-5788a0af87f2.html"),
+ ("RTP · Benfica 4-0 Famalicão (lun 30)","https://www.rtp.pt/noticias/desporto/benfica-goleia-e-reforca-segundo-lugar_e1782606"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -181,7 +181,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Premier League, Bundesliga, Ligue 1, Eredivisie y Brasileirão: sin partidos hoy (sus jornadas terminaron el domingo).','MLS, Colombia, Perú, Chile, Argentina y Liga MX: sin partidos hoy (eliminatorias y últimas fechas desde el martes 1 de diciembre).','Uruguay, Paraguay, Bolivia y Venezuela: sin calendario confirmado para hoy y sin tablas casa/fuera verificadas en el sistema.','SportyTrader no fue accesible desde la rutina: calendario de fantacalcio, sport-flash, laliga.com, gidstats, Teleamazonas y El Heraldo.']
+SIN=['Copas del día (DFB-Pokal, Copa del Rey, Coppa Italia y Copa del Rey de Arabia Saudí): sin pronóstico hasta validar el «modo copas» del ciclo Kaizen; mezclan ligas y divisiones, y no hay tablas de local y visitante comparables.','Mundial Sub-17 (incluye Grecia–Ecuador a las 09:30): torneo de selecciones, sin tablas de local y visitante.','League One y Championship de Escocia: ligas que el sistema no cubre todavía.','Liga de Bolivia (Real Oruro–ABB, Tomayapo–Guabirá, Real Potosí–Vinto): sin tablas casa/fuera verificadas en el sistema.','LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga Portugal, Brasileirão, Liga MX, MLS, LigaPro, Argentina, Perú y Chile: sin partidos de liga hoy en los calendarios consultados.','SportyTrader no fue accesible desde la rutina: calendario de Fútbol Total, Líbero, ESPN, El País Cali y Sports Mole.']
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
 # Ranking del día (tools/refresco.py). Solo se muestra si corresponde a los mismos partidos de pron.json (evita mostrar el de ayer).
@@ -301,30 +301,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Lunes 30 de noviembre de 2026 · 6 partidos con pronóstico en 4 ligas · sellados a las 05:38 (hora de Ecuador). Cierre de la jornada 13 de la Serie A (Lecce–Atalanta y Cagliari–Milan), Espanyol–Getafe en LaLiga, Benfica y Braga en Portugal y el duelo ambateño por la permanencia en LigaPro (Mushuc Runa–Técnico Universitario).</div>
+<div class="preview">Martes 1 de diciembre de 2026 · 3 partidos con pronóstico en 2 ligas · sellados a las 05:39 (hora de Ecuador). Coventry–Ipswich, duelo directo por la permanencia en la Premier League, y la fecha 4 de los cuadrangulares de Colombia (Bucaramanga–Cali y América–Millonarios). Las copas del día (DFB-Pokal, Copa del Rey, Coppa Italia) quedan sin pronóstico.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Lunes 30 de noviembre de 2026 · sellado 05:38 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Martes 1 de diciembre de 2026 · sellado 05:39 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Domingo 29: el partido del día cumplió · Hoffenheim 0-4 Augsburg (dimos Over 1.5 al 92 % · hubo 4 goles), ADO Den Haag 3-4 Utrecht (92 % · hubo 7 goles), Friburgo 2-2 Leipzig (89 % · hubo 4 goles) y Roma 4-0 Monza (88 % · hubo 4 goles) · 32 de 39 en Over 1.5 de 70 % o más · también publicamos los fallos en la auditoría · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Lunes 30: el partido del día cumplió · Lecce 1-2 Atalanta (dimos Over 1.5 al 83 % · hubo 3 goles), Benfica 4-0 Famalicão (77 % · hubo 4 goles) y Casa Pia 1-1 Braga (72 % · hubo 2 goles, marcador exacto) · 3 de 5 en Over 1.5 de 70 % o más: fallaron Espanyol 0-0 Getafe y Cagliari 0-1 Milan, y lo publicamos en la auditoría · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del lunes</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del martes</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Lunes 30 de noviembre de 2026 · pronósticos sellados a las 05:38 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Martes 1 de diciembre de 2026 · pronósticos sellados a las 05:39 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: domingo 29 de noviembre</h3><p class="legal">45 partidos terminados en 12 ligas, todos con dos fuentes (ESPN, Sky Sports, Bundesliga.com, sportschau, football-italia, Sporza/Voetbalzone, Público, Lance, Cooperativa, La Nación, Infobae, Excélsior, entre otras).</p>
-<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Hoffenheim 0-4 Augsburg (92 %)</span></div><div class="kpi g"><b>3/4</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>13/17</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>32/39</b><span>Over 1.5 de 70 % o más (82 %)</span></div><div class="kpi"><b>6/11</b><span>Over 2.5 con señal (55 %)</span></div><div class="kpi"><b>3/45</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES PLATINO 3/4, GOLES ESTÁNDAR 13/17 y GOLES OPTIMISTAS 21/24 (no hubo GOL ÉLITE). Fallos en Over 1.5 de 70 % o más: NEC 0-1 Twente (90 %), Sport Huancayo 0-0 Universitario (86 %), Sassuolo 0-0 Nápoles (86 %), Udinese 1-0 Fiorentina (85 %), Brighton 0-1 Newcastle (81 %), Internacional 1-0 Bragantino (70 %) y Boca 0-0 Gimnasia (70 %, en los 90'). Over 2.5 fuerte 2/2 y moderadas 4/9. Marcadores exactos: Everton 1-1 Liverpool, Valencia 1-1 Osasuna y Feyenoord 1-1 Ajax. Acumulado de la galería (34 jornadas publicadas): 32/33 GOL ÉLITE y 478/615 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: lunes 30 de noviembre</h3><p class="legal">6 partidos terminados en 4 ligas, todos con dos fuentes (ANSA, ESPN, Infobae, RTP, Bola na Rede, Primicias, entre otras).</p>
+<div class="kpis"><div class="kpi g"><b>✔ 3 goles</b><span>Partido del día: Lecce 1-2 Atalanta (83 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi"><b>3/5</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi"><b>3/5</b><span>Over 1.5 de 70 % o más (60 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (sin señales)</span></div><div class="kpi g"><b>1/6</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES ESTÁNDAR 1/1 y GOLES OPTIMISTAS 3/5 (no hubo GOL ÉLITE ni GOLES PLATINO). Fallos en Over 1.5 de 70 % o más: Espanyol 0-0 Getafe (74 %) y Cagliari 0-1 Milan (72 %). Informativo de menos de 70 %: Mushuc Runa 1-3 Técnico Universitario (65 %) sí cumplió con 4 goles. Marcador exacto: Casa Pia 1-1 Braga. Acumulado de la galería (35 jornadas publicadas): 32/33 GOL ÉLITE y 481/620 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -335,7 +335,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-11-30"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-01"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

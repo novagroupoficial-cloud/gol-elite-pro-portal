@@ -1,13 +1,10 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — lunes 30-nov-2026 (rutina diaria 05:2x ECU). Calendario: fantacalcio.it + sport-flash.com + laliga.com + gidstats + depor.com/resultados/2026-11-30; ECU: elmercurio.com.ec (fecha 8 hexagonal descenso). SportyTrader no accesible desde la rutina
- ('12:30','ITA','Lecce','Atalanta'),
- ('14:45','ITA','Cagliari','AC Milan'),
- ('15:00','ESP','Espanyol','Getafe'),
- ('15:15','POR','Benfica','Famalicao'),
- ('15:15','POR','Casa Pia','Sporting Braga'),
- ('15:30','ECU','Mushuc Runa','Técnico Universitario'),
+P=[ # hora (Ecuador), liga, local, visita — martes 1-dic-2026 (rutina diaria 05:2x ECU). Calendario: futboltotal.futbol/2026-12-01 + libero.pe (hora Perú = ECU) + diarioneuquino.com.ar. SportyTrader no accesible desde la rutina. Copas (DFB-Pokal, Copa del Rey, Coppa Italia, Copa del Rey saudí) y Mundial Sub-17: sin pronóstico (KAIZEN "modo copas" abierto)
+ ('15:00','ENG','Coventry City','Ipswich Town'),
+ ('18:20','COL','Bucaramanga','Deportivo Cali'),
+ ('20:30','COL','América de Cali','Millonarios'),
 ]
 out=[]
 for h,lg,a,b in P:

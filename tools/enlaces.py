@@ -1668,3 +1668,23 @@ ACIERTOS=[
 LLEGAN={
  'Lecce|Atalanta':['Lecce sumó 1 punto de los últimos 15 (0 ganados, 1 empate, 4 derrotas), con 3 goles a favor y 13 en contra (Oddslot y Vavel)', 'La Atalanta empató 4-4 con el Inter el 22-nov y remontó 3-2 al Borac el 26-nov (ESPN y BergamoNews)', 'La Atalanta ganó sus últimas 3 visitas a Via del Mare por 9-0 en total (Tuttosport)', 'Fuentes: Oddslot, Vavel, ESPN, BergamoNews y Tuttosport'],
 }
+
+
+# titular (en español), medio, url — martes 1-dic-2026 (rutina diaria). Previas abiertas recopiladas el 1-dic; titulares redactados en español a partir de cada medio.
+LINK={
+ 'Coventry City|Ipswich Town':('Coventry vs Ipswich: pronóstico, bajas y alineaciones de la jornada 13 de la Premier League', 'Sports Mole', 'https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html'),
+ 'Bucaramanga|Deportivo Cali':('Atlético Bucaramanga vs Deportivo Cali: hora y por dónde ver la fecha 4 de los cuadrangulares', 'El País Cali', 'https://www.elpais.com.co/deportes/atletico-bucaramanga-vs-deportivo-cali-hora-y-por-donde-ver-el-juego-de-la-fecha-4-de-los-cuadrangulares-de-la-liga-betplay-3046.html'),
+ 'América de Cali|Millonarios':('América vs Millonarios, nuevo duelo de grandes en busca de un paso clave en cuadrangulares', 'Gol Caracol', 'https://www.noticiascaracol.com/golcaracol/futbol-colombiano/america-vs-millonarios-nuevo-duelo-de-grandes-en-busca-de-un-paso-clave-en-cuadrangulares-rg10'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['América de Cali|Millonarios','Bucaramanga|Deportivo Cali']
+COL.update({'Coventry City':'#6cc3ee','Ipswich Town':'#1c4f9c','Bucaramanga':'#f6d11b','Deportivo Cali':'#0e7a3c','América de Cali':'#c8102e','Millonarios':'#1d3f8f'})
+ACIERTOS=[
+ ('Lecce vs Atalanta', '1-2', '83 % · partido del día del lunes 30', 'ANSA', 'https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-elmas-e-krstovic-in-gol-latalanta-espugna-lecce-2-1_8f0516b0-8a72-4d42-a086-5788a0af87f2.html'),
+ ('Benfica vs Famalicão', '4-0', '77 % · lun 30', 'RTP', 'https://www.rtp.pt/noticias/desporto/benfica-goleia-e-reforca-segundo-lugar_e1782606'),
+ ('Casa Pia vs Sporting de Braga', '1-1', '72 % · lun 30, marcador exacto', 'Bola na Rede', 'https://bolanarede.pt/nacional/primeira-liga/jogo-de-loucos-braga-marca-aos-904-e-empata-com-casa-pia-em-rio-maior/'),
+ ('Mushuc Runa vs Técnico Universitario', '1-3', '65 % · lun 30', 'Primicias', 'https://www.primicias.ec/deportes/ligapro/tecnico-universitario/mushuc-runa-permanencia-ligapro-delfin-descenso-138362/'),
+]
+LLEGAN={
+ 'Coventry City|Ipswich Town':['Coventry es 16.º e Ipswich 15.º, igualados a puntos y a 3 del descenso (Sports Mole)', 'Ipswich no deja su portería a cero desde hace 15 partidos en todas las competiciones y suma 6 sin ganar (Sports Mole)', 'Coventry busca su 3.ª victoria seguida en casa: 10 de sus 13 goles de liga los marcó en su estadio (Sports Mole)', 'Fuentes: Sports Mole y The Hard Tackle'],
+}

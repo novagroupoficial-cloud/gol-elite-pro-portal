@@ -1,0 +1,131 @@
+{
+ "fecha": "2026-12-01",
+ "actualizado": "2026-12-01 05:43 ECU (UTC-5)",
+ "zona_horaria": "America/Guayaquil (UTC-5)",
+ "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
+ "fuente_sellada": "data/2026-12-01/pronosticos.json",
+ "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
+ "orden": "de mayor a menor Over 1.5",
+ "resumen_del_dia": {
+  "terminados": 0,
+  "total": 3,
+  "over15_70": [
+   0,
+   0
+  ],
+  "over25_senal": [
+   0,
+   0
+  ],
+  "marcadores_exactos": 0
+ },
+ "rango_80_90": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Coventry City",
+   "visitante": "Ipswich Town",
+   "over15": 85.5,
+   "over25": 65.0,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 6,
+    "gf": 10,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 9,
+    "gc": 15
+   },
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Coventry City",
+   "visitante": "Ipswich Town",
+   "over15": 85.5,
+   "over25": 65.0,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 6,
+    "gf": 10,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 9,
+    "gc": 15
+   },
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "20:30",
+   "liga": "Liga BetPlay",
+   "local": "América de Cali",
+   "visitante": "Millonarios",
+   "over15": 72.6,
+   "over25": 46.0,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 11,
+    "gf": 24,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 11,
+    "gf": 14,
+    "gc": 12
+   },
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "18:20",
+   "liga": "Liga BetPlay",
+   "local": "Bucaramanga",
+   "visitante": "Deportivo Cali",
+   "over15": 65.4,
+   "over25": 37.5,
+   "marcador": "1-1",
+   "goles_esperados": 2.2,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 11,
+    "gf": 16,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 11,
+    "gf": 12,
+    "gc": 8
+   },
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "sin_pronostico": []
+}

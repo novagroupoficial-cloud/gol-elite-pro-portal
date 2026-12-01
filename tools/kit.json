@@ -1,48 +1,32 @@
 {
- "local": "Lecce",
- "fecha_larga": "Lunes 30 de noviembre de 2026",
- "desde": "05:38",
+ "local": "Coventry City",
+ "fecha_larga": "Martes 1 de diciembre de 2026",
+ "desde": "05:39",
  "contexto": [
-  "Lecce en casa: 3,4 goles por partido (5 a favor y 12 en contra en 5).",
-  "Atalanta viene de un 4-4 ante el Inter y un 3-2 ante el Borac: 12 goles en sus 2 últimos partidos (ESPN, BergamoNews).",
-  "Lecce sumó 1 punto de 15 en sus últimos 5 partidos, con 13 goles en contra (Oddslot)."
+  "Coventry en casa: 3,5 goles por partido (10 a favor y 11 en contra en 6).",
+  "Ipswich no deja su portería a cero desde hace 15 partidos y suma 6 sin ganar (Sports Mole).",
+  "Igualados a puntos, 16.º contra 15.º, a 3 del descenso: duelo directo (Sports Mole)."
  ],
  "auditoria": {
   "encabezado": "Así nos fue ayer",
-  "titulo": "Domingo 29 · 12 ligas · 45 partidos con fuente",
+  "titulo": "Lunes 30 · 4 ligas · 6 partidos con fuente",
   "tiles": [
-   [
-    "32/39",
-    "Over 1.5 de 70 % o más",
-    "verde"
-   ],
-   [
-    "1/1",
-    "Partido del día (Hoffenheim 0-4 Augsburg)",
-    "verde"
-   ],
-   [
-    "6/11",
-    "Señales de Over 2.5",
-    "dor"
-   ],
-   [
-    "3/45",
-    "Marcadores exactos (Feyenoord 1-1 Ajax)",
-    "dor"
-   ]
+   ["1/1", "Partido del día (Lecce 1-2 Atalanta)", "verde"],
+   ["4/6", "Over 1.5 en todos los partidos", "verde"],
+   ["3/5", "Over 1.5 de 70 % o más", "dor"],
+   ["1/6", "Marcadores exactos (Casa Pia 1-1 Braga)", "dor"]
   ],
-  "nota": "Acertamos Hoffenheim 0-4 Augsburg (92 % · 4 goles), ADO 3-4 Utrecht (92 % · 7) y Friburgo 2-2 Leipzig (89 % · 4). Fallaron NEC 0-1 Twente (90 %), Huancayo 0-0 Universitario, Sassuolo 0-0 Nápoles (86 %), Udinese 1-0 Fiorentina (85 %), Brighton 0-1 Newcastle (81 %), Inter 1-0 Bragantino y Boca 0-0 Gimnasia (70 %). Fuentes: ESPN, Bundesliga.com."
+  "nota": "Acertamos Lecce 1-2 Atalanta (83 % · 3 goles), Benfica 4-0 Famalicão (77 % · 4) y Casa Pia 1-1 Braga (72 % · 2, marcador exacto). Fallaron Espanyol 0-0 Getafe (74 %) y Cagliari 0-1 Milan (72 %). No hubo señales de Over 2.5. Fuentes: ANSA, ESPN, RTP."
  },
  "acierto": {
   "encabezado": "Partido del día de ayer",
-  "fecha": "Domingo 29",
-  "local": "Hoffenheim",
-  "visita": "Augsburg",
-  "liga": "Bundesliga · jornada 11",
-  "resultado": "0-4",
-  "over15": 92.4,
-  "goles": "4",
-  "sellado": "05:37 ECU del 29-nov"
+  "fecha": "Lunes 30",
+  "local": "Lecce",
+  "visita": "Atalanta",
+  "liga": "Serie A · jornada 13",
+  "resultado": "1-2",
+  "over15": 82.5,
+  "goles": "3",
+  "sellado": "05:38 ECU del 30-nov"
  }
 }

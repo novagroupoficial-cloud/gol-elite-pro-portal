@@ -1,0 +1,98 @@
+[
+ {
+  "hora": "15:00",
+  "liga": "ENG",
+  "local": "Coventry City",
+  "visita": "Ipswich Town",
+  "casa": [
+   6,
+   10,
+   11
+  ],
+  "fuera": [
+   6,
+   9,
+   15
+  ],
+  "HG": 1.57,
+  "AG": 1.23,
+  "lambda_local": 1.86,
+  "lambda_visita": 1.49,
+  "goles_esperados": 3.3,
+  "over15": 85.5,
+  "over25": 65.0,
+  "under25": 35.0,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "moderada",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://www.sportsmole.co.uk/football/premier-league/coventry-city-vs-ipswich-town_game_263819.html + https://khelnow.com/football/coventry-city-vs-ipswich-town-preview-premier-league-202611 + futboltotal.futbol/2026-12-01 (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py ENG (tablas casa/fuera verificadas + resultados hasta el lun 30-nov) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "18:20",
+  "liga": "COL",
+  "local": "Bucaramanga",
+  "visita": "Deportivo Cali",
+  "casa": [
+   11,
+   16,
+   11
+  ],
+  "fuera": [
+   11,
+   12,
+   8
+  ],
+  "HG": 1.4,
+  "AG": 1.06,
+  "lambda_local": 1.14,
+  "lambda_visita": 1.05,
+  "goles_esperados": 2.2,
+  "over15": 65.4,
+  "over25": 37.5,
+  "under25": 62.5,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17582159/bucaramanga-vs-cali-fecha-4-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo + https://www.elpais.com.co/deportes/atletico-bucaramanga-vs-deportivo-cali-hora-y-por-donde-ver-el-juego-de-la-fecha-4-de-los-cuadrangulares-de-la-liga-betplay-3046.html (SportyTrader no accesible)",
+  "fuente_datos": "manual: tools/datos.py COL (tablas casa/fuera verificadas + resultados hasta el lun 30-nov) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "20:30",
+  "liga": "COL",
+  "local": "América de Cali",
+  "visita": "Millonarios",
+  "casa": [
+   11,
+   24,
+   8
+  ],
+  "fuera": [
+   11,
+   14,
+   12
+  ],
+  "HG": 1.4,
+  "AG": 1.06,
+  "lambda_local": 1.52,
+  "lambda_visita": 1.0,
+  "goles_esperados": 2.5,
+  "over15": 72.6,
+  "over25": 46.0,
+  "under25": 54.0,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17581943/america-vs-millonarios-fecha-4-cuadrangulares-liga-betplay-liga-equipo-fecha-hora-y-tv-en-vivo + https://www.noticiascaracol.com/golcaracol/futbol-colombiano/america-vs-millonarios-nuevo-duelo-de-grandes-en-busca-de-un-paso-clave-en-cuadrangulares-rg10 (SportyTrader no accesible)",
+  "fuente_datos": "manual: tools/datos.py COL (tablas casa/fuera verificadas + resultados hasta el lun 30-nov) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ }
+]

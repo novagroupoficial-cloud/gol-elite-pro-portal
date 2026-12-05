@@ -1,4 +1,4 @@
-# Tablas casa/fuera — martes 1-dic-2026 (bloque LUN30 al final) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — sábado 5-dic-2026 (bloque SAB05 al final) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -870,6 +870,86 @@ LUN30=[
 for _lg,_a,_ga,_gb,_b in LUN30:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+
+# SAB05 (rutina 5-dic-2026; las rutinas del 2, 3 y 4-dic no corrieron): partidos de liga jugados hasta el vie 4-dic que faltaban, cada uno con su fuente.
+# Verificación por liga contra la clasificación oficial (PJ, GF, GC por equipo) tras sumar: ENG (datencenter.dfb.de, J13 completa), NED (sportschau/voetbalkrant), ITA (soccernews.com),
+# FRA (Sports Mole), GER (fcbayern.com), POR (sportschau.de), BRA (ESPN, 38ª rodada = temporada terminada), CHI (Emol, fecha 29 completa: 30 partidos desde el corte 2-nov),
+# COL (puntos y diferencia de gol de los cuadrangulares, fecha 4), PER (vuelta de semifinal). ESP: 18/20 cuadran; ver corrección abajo.
+SAB05=[
+ ('ENG','Coventry City',2,0,'Ipswich Town'),  # 2026-12-01 https://www.sportsmole.co.uk/football/coventry-city/result/bta-brace-helps-coventry-repeat-1999-feat-with-ipswich-beating_610303.html
+ ('ENG','Chelsea',2,1,'Crystal Palace'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Hull City',1,1,'Nottingham Forest'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Liverpool',2,1,'Sunderland'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Manchester City',2,0,'Leeds United'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Aston Villa',2,1,'Everton'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Bournemouth',0,0,'Brighton'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Brentford',1,1,'Arsenal'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Newcastle',2,1,'Manchester United'),  # 2026-12-02 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('ENG','Tottenham',1,1,'Fulham'),  # 2026-12-03 https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13
+ ('NED','Telstar',1,1,'Groningen'),  # 2026-12-04 https://www.sportschau.de/live-und-ergebnisse/fussball/niederlande-eredivisie/ma12126223/telstar_fc-groningen/blitztabelle
+ ('ESP','Real Sociedad',0,4,'Real Madrid'),  # 2026-12-02 https://www.flashscore.es/partido/futbol/real-madrid-W8mj7MDD/real-sociedad-jNvak2f3/?mid=SYXHE5ln
+ ('ESP','Barcelona',2,1,'Atlético de Madrid'),  # 2026-12-02 https://www.fcbarcelona.es/es/partidos/138503/fc-barcelona-atletico-madrid-la-liga-2026-2027
+ ('ESP','Alavés',2,2,'Espanyol'),  # 2026-12-04 https://gidstats.com/es/futbol/la-liga/2026-12-04-1570473-alaves-espanyol/
+ ('POR','Sporting CP',3,2,'Maritimo'),  # 2026-12-04 https://www.fotmob.com/pt-PT/matches/sporting-cp-vs-maritimo/3aujqu
+ ('ITA','Bologna',1,0,'Roma'),  # 2026-12-04 https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/bologna-roma/risultato-gol
+ ('FRA','Toulouse',0,2,'Paris Saint-Germain'),  # 2026-12-04 https://www.foot01.com/ligue1/l1-programme-tv-et-resultats-de-la-13e-journee-332628
+ ('GER','Bayern Munich',1,0,'Paderborn'),  # 2026-12-04 https://www.bundesliga.com/de/bundesliga/news/fc-bayern-muenchen-sc-paderborn-07-spieltag-12-spielbericht-highlights-40279
+ ('BRA','Athletico-PR',1,1,'São Paulo'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Bahia',2,1,'Atletico MG'),  # 2026-12-02 https://www.espn.com/soccer/match/_/gameId/401841339
+ ('BRA','Cruzeiro',3,2,'Internacional'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Flamengo',0,0,'Chapecoense'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Grêmio',1,0,'Mirassol'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Palmeiras',1,1,'Coritiba'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Remo',0,3,'Corinthians'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Santos',4,0,'Botafogo'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Vasco da Gama',3,0,'Vitória'),  # 2026-12-02 https://valorfinal.com.br/brasileirao/2026/rodada-38
+ ('BRA','Bragantino',2,1,'Fluminense'),  # 2026-12-02 https://www.espn.com/soccer/match/_/gameId/401841344
+ ('CHI','La Serena',1,0,'Palestino'),  # 2026-11-07 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Everton',0,2,'Concepcion'),  # 2026-11-07 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Audax Italiano',0,1,'Coquimbo Unido'),  # 2026-11-08 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. Catolica',3,0,'D. Limache'),  # 2026-11-08 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Nublense',1,2,'Colo-Colo'),  # 2026-11-08 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. de Chile',2,1,'Cobresal'),  # 2026-11-08 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Union La Calera',1,0,'Huachipato'),  # 2026-11-08 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. Concepcion',3,2,'OHiggins'),  # 2026-11-08 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Cobresal',3,2,'Audax Italiano'),  # 2026-11-20 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Palestino',0,1,'Union La Calera'),  # 2026-11-20 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Coquimbo Unido',2,1,'Everton'),  # 2026-11-21 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','OHiggins',0,1,'U. de Chile'),  # 2026-11-21 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. Concepcion',2,3,'Nublense'),  # 2026-11-21 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Huachipato',0,0,'Concepcion'),  # 2026-11-22 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Colo-Colo',3,0,'U. Catolica'),  # 2026-11-22 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','D. Limache',1,2,'La Serena'),  # 2026-11-22 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Coquimbo Unido',3,1,'D. Limache'),  # 2026-11-28 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Colo-Colo',2,2,'La Serena'),  # 2026-11-28 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. Catolica',2,1,'Huachipato'),  # 2026-11-29 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Concepcion',1,5,'U. de Chile'),  # 2026-11-29 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Union La Calera',2,1,'U. Concepcion'),  # 2026-11-29 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Everton',2,2,'OHiggins'),  # 2026-11-29 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Audax Italiano',2,1,'Palestino'),  # 2026-11-29 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Nublense',2,0,'Cobresal'),  # 2026-11-29 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Coquimbo Unido',0,1,'Huachipato'),  # 2026-09-16 https://www.emol.com/noticias/Deportes/2026/09/16/1211694/tabla-posiciones-torneo-coquimbo-huachipato.html
+ ('CHI','U. Concepcion',0,1,'D. Limache'),  # 2026-10-25 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. Catolica',1,1,'Audax Italiano'),  # 2026-10-28 https://www.emol.com/noticias/Deportes/2026/10/28/1215489/universidad-catolica-audax-italiano-torneonacional.html
+ ('CHI','Huachipato',0,0,'La Serena'),  # 2026-11-01 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','U. Catolica',1,0,'U. de Chile'),  # 2026-11-01 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('CHI','Cobresal',2,2,'Everton'),  # 2026-11-01 https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos
+ ('COL','Bucaramanga',4,1,'Deportivo Cali'),  # 2026-12-01 https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-b-cuadrangulares-fecha-4/
+ ('COL','América de Cali',0,1,'Millonarios'),  # 2026-12-01 https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-b-cuadrangulares-fecha-4/
+ ('COL','Atlético Nacional',1,1,'Santa Fe'),  # 2026-12-02 https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-a-jugarse-fecha-4-cuadrangulares/
+ ('COL','Once Caldas',2,1,'Independiente Medellín'),  # 2026-12-02 https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-a-jugarse-fecha-4-cuadrangulares/
+ ('PER','Universitario',3,1,'Sport Huancayo'),  # 2026-12-04 https://ahora.com.pe/deportes/universitario-vencio-sport-huancayo-final-alianza-lima
+]
+for _lg,_a,_ga,_gb,_b in SAB05:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+# CORRECCIONES (rutina 5-dic-2026): partidos contados dos veces en la base (la tabla completa reemplazada el 21-nov ya los traía y el bloque DOM22 los volvió a sumar).
+# ESP Athletic Club 0-1 Espanyol (J13, 20/21-nov): con él la base daba Athletic 14 PJ 19-16 y Espanyol 16 PJ 17-16; oficial (ESPN, laliga.com) 13 PJ 19-15 y 15 PJ 16-16 → se resta una vez.
+# ECU Independiente del Valle 0-1 Macará (fase final fecha 7): base IDV 39 PJ 83-41 y Macará 39 PJ 54-39; oficial (ESPN, promediosinfo) 38 PJ 83-40 y 38 PJ 53-39 → se resta una vez.
+for _lg,_a,_ga,_gb,_b in [('ESP','Athletic Club',0,1,'Espanyol'),('ECU','Independiente del Valle',0,1,'Macará')]:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]-1,_c[1]-_ga,_c[2]-_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]-1,_f[1]-_gb,_f[2]-_ga)
 
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():

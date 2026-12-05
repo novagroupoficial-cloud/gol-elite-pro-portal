@@ -743,6 +743,49 @@
 2026-11-30;15:15;POR;Benfica;Famalicao;4.1;76.7;77;GOLES OPTIMISTAS;51.4;1-1;2.7;5;6;terminado;4-0;4;True;True;False;;;;;;;;https://www.rtp.pt/noticias/desporto/benfica-goleia-e-reforca-segundo-lugar_e1782606
 2026-11-30;15:15;POR;Casa Pia;Sporting Braga;4.1;72.0;72;GOLES OPTIMISTAS;45.3;1-1;2.5;5;6;terminado;1-1;2;True;False;True;;;;;;;;https://gidstats.com/football/liga-portugal/2026-11-30-1575548-casa-pia-vs-sc-braga/
 2026-11-30;15:30;ECU;Mushuc Runa;Técnico Universitario;4.1;64.6;65;GOLES OPTIMISTAS;36.6;1-1;2.2;18;18;terminado;1-3;4;True;True;False;;;;;;;;https://africa.espn.com/football/match/_/gameId/401921362
-2026-12-01;15:00;ENG;Coventry City;Ipswich Town;4.1;85.5;86;GOLES ESTÁNDAR;65.0;1-1;3.3;6;6;sin auditar;;;;;;;duelo directo por la permanencia en Coventry;"Coventry (16.º) e Ipswich (15.º) llegan igualados a puntos y a 3 del descenso. Coventry busca su 3.ª victoria seguida en casa (10 de sus 13 goles de liga los hizo en su estadio) pero no tendrá a Awoniyi, Haji Wright, Woolfenden, Amenda ni Eccles. Ipswich llega con la plantilla completa, suma 6 partidos sin ganar y no deja la portería a cero desde hace 15 partidos (24 goles en contra). Ipswich ganó los últimos 5 enfrentamientos. Conclusión: un local que marca en casa ante una visita que recibe goles en todos sus partidos; las bajas ofensivas de Coventry son el punto en contra.";https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html;bajas,racha_mala,defensa_debil,descenso,muchos_goles_h2h;;;
-2026-12-01;18:20;COL;Bucaramanga;Deportivo Cali;4.1;65.4;65;GOLES OPTIMISTAS;37.5;1-1;2.2;11;11;sin auditar;;;;;;;;;;;;;
-2026-12-01;20:30;COL;América de Cali;Millonarios;4.1;72.6;73;GOLES OPTIMISTAS;46.0;1-1;2.5;11;11;sin auditar;;;;;;;;;;;;;
+2026-12-01;15:00;ENG;Coventry City;Ipswich Town;4.1;85.5;86;GOLES ESTÁNDAR;65.0;1-1;3.3;6;6;terminado;2-0;2;True;False;False;;duelo directo por la permanencia en Coventry;"Coventry (16.º) e Ipswich (15.º) llegan igualados a puntos y a 3 del descenso. Coventry busca su 3.ª victoria seguida en casa (10 de sus 13 goles de liga los hizo en su estadio) pero no tendrá a Awoniyi, Haji Wright, Woolfenden, Amenda ni Eccles. Ipswich llega con la plantilla completa, suma 6 partidos sin ganar y no deja la portería a cero desde hace 15 partidos (24 goles en contra). Ipswich ganó los últimos 5 enfrentamientos. Conclusión: un local que marca en casa ante una visita que recibe goles en todos sus partidos; las bajas ofensivas de Coventry son el punto en contra.";https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html;bajas,racha_mala,defensa_debil,descenso,muchos_goles_h2h;;;https://www.sportsmole.co.uk/football/coventry-city/result/bta-brace-helps-coventry-repeat-1999-feat-with-ipswich-beating_610303.html
+2026-12-01;18:20;COL;Bucaramanga;Deportivo Cali;4.1;65.4;65;GOLES OPTIMISTAS;37.5;1-1;2.2;11;11;terminado;4-1;5;True;True;False;;;;;;;;https://www.noticiascaracol.com/golcaracol/futbol-colombiano/asi-quedo-la-tabla-del-el-grupo-b-por-los-cuadrangulares-de-liga-betplay-tras-bucaramanga-4-1-cali
+2026-12-01;20:30;COL;América de Cali;Millonarios;4.1;72.6;73;GOLES OPTIMISTAS;46.0;1-1;2.5;11;11;terminado;0-1;1;False;False;False;;;;;;;;https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-b-cuadrangulares-fecha-4/
+2026-12-05;07:30;ENG;Chelsea;Liverpool;4.1;82.5;83;GOLES ESTÁNDAR;60.0;1-1;3.1;7;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;08:00;ESP;Racing de Santander;Deportivo La Coruña;4.1;82.9;83;GOLES ESTÁNDAR;60.8;1-1;3.1;7;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;09:00;ITA;Monza;Como;4.1;83.7;84;GOLES ESTÁNDAR;62.1;1-1;3.2;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;09:30;GER;Augsburg;FC Koln;4.1;83.2;83;GOLES ESTÁNDAR;61.3;1-1;3.2;6;5;sin auditar;;;;;;;;;;;;;
+2026-12-05;09:30;GER;Bayer Leverkusen;Borussia Monchengladbach;4.1;89.9;90;GOLES PLATINO;73.2;2-1;3.8;5;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;09:30;GER;Freiburg;Hoffenheim;4.1;86.3;86;GOLES ESTÁNDAR;66.5;2-1;3.4;6;5;sin auditar;;;;;;;;;;;;;
+2026-12-05;09:30;GER;RB Leipzig;Mainz;4.1;90.4;90;GOLES PLATINO;74.3;2-1;3.9;5;5;sin auditar;;;;;;;;;;;;;
+2026-12-05;09:30;GER;Union Berlin;Hamburger SV;4.1;84.3;84;GOLES ESTÁNDAR;63.1;1-1;3.3;6;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:00;ENG;Aston Villa;Crystal Palace;4.1;75.8;76;GOLES OPTIMISTAS;50.3;1-1;2.7;7;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:00;ENG;Bournemouth;Hull City;4.1;69.6;70;GOLES OPTIMISTAS;42.3;1-1;2.4;7;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:00;ENG;Leeds United;Ipswich Town;4.1;78.4;78;GOLES OPTIMISTAS;54.0;1-1;2.8;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:00;ENG;Manchester United;Coventry City;4.1;80.7;81;GOLES ESTÁNDAR;57.4;1-1;3.0;6;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:15;ESP;Rayo Vallecano;Levante;4.1;72.6;73;GOLES OPTIMISTAS;46.0;1-1;2.5;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:30;NED;Willem II;Feyenoord;4.1;92.4;92;GOLES PLATINO;78.4;1-2;4.2;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;10:30;POR;Nacional;Benfica;4.1;80.8;81;GOLES ESTÁNDAR;57.4;1-1;3.0;6;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;11:15;FRA;Lille;Auxerre;4.1;81.4;81;GOLES ESTÁNDAR;58.3;1-1;3.0;6;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;12:00;ITA;Frosinone;Inter;4.1;85.8;86;GOLES ESTÁNDAR;65.5;1-1;3.4;7;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;12:30;ENG;Nottingham Forest;Brighton;4.1;72.3;72;GOLES OPTIMISTAS;45.7;1-1;2.5;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;12:30;ESP;Villarreal;Real Sociedad;4.1;84.1;84;GOLES ESTÁNDAR;62.6;1-1;3.2;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;12:30;GER;Eintracht Frankfurt;Werder Bremen;4.1;85.0;85;GOLES ESTÁNDAR;64.1;1-1;3.3;5;5;sin auditar;;;;;;;;;;;;;
+2026-12-05;12:45;NED;Sparta Rotterdam;NEC;4.1;89.5;90;GOLES PLATINO;72.4;1-2;3.8;7;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;13:00;POR;Santa Clara;FC Porto;4.1;73.6;74;GOLES OPTIMISTAS;47.3;1-1;2.6;6;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:00;ECU;Manta;Mushuc Runa;4.1;67.4;67;GOLES OPTIMISTAS;39.8;1-1;2.3;19;19;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:00;NED;AZ;PSV;4.1;91.1;91;GOLES PLATINO;75.5;1-1;4.0;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:45;FRA;Lens;Le Havre;4.1;84.5;85;GOLES ESTÁNDAR;63.4;1-1;3.3;6;5;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:45;FRA;Monaco;Angers;4.1;79.9;80;GOLES ESTÁNDAR;56.1;1-1;2.9;5;5;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:45;FRA;Paris FC;Le Mans;4.1;84.0;84;GOLES ESTÁNDAR;62.6;1-1;3.2;6;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:45;FRA;Strasbourg;Lorient;4.1;72.2;72;GOLES OPTIMISTAS;45.4;1-1;2.5;5;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;14:45;ITA;Napoli;Lecce;4.1;79.1;79;GOLES OPTIMISTAS;54.9;1-1;2.9;6;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;15:00;ENG;Brentford;Manchester City;4.1;78.1;78;GOLES OPTIMISTAS;53.4;1-1;2.8;7;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;15:00;ESP;Barcelona;Celta de Vigo;4.1;77.6;78;GOLES OPTIMISTAS;52.8;1-1;2.8;8;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;15:00;NED;Fortuna Sittard;PEC Zwolle;4.1;85.3;85;GOLES ESTÁNDAR;64.7;1-1;3.3;7;7;sin auditar;;;;;;;;;;;;;
+2026-12-05;15:30;POR;Sporting Braga;Arouca;4.1;66.0;66;GOLES OPTIMISTAS;38.2;1-1;2.2;5;6;sin auditar;;;;;;;;;;;;;
+2026-12-05;16:00;CHI;D. Limache;Concepcion;4.1;74.6;75;GOLES OPTIMISTAS;48.6;1-1;2.6;14;14;sin auditar;;;;;;;;;;;;;
+2026-12-05;16:00;CHI;Huachipato;Nublense;4.1;80.7;81;GOLES ESTÁNDAR;57.3;1-1;3.0;14;14;sin auditar;;;;;;;;;;;;;
+2026-12-05;16:00;CHI;La Serena;Audax Italiano;4.1;76.3;76;GOLES OPTIMISTAS;51.0;1-1;2.7;14;14;sin auditar;;;;;;;;;;;;;
+2026-12-05;16:00;CHI;Palestino;Everton;4.1;80.7;81;GOLES ESTÁNDAR;57.2;1-1;3.0;14;14;sin auditar;;;;;;;;;;;;;
+2026-12-05;16:30;ECU;Aucas;Universidad Católica;4.1;67.0;67;GOLES OPTIMISTAS;39.3;1-1;2.3;19;19;sin auditar;;;;;;;;;;;;;
+2026-12-05;16:30;ECU;LDU Quito;Independiente del Valle;4.1;68.4;68;GOLES OPTIMISTAS;40.9;1-1;2.3;19;19;sin auditar;;;;;;;;;;;;;
+2026-12-05;19:00;COL;Bucaramanga;Millonarios;4.1;70.9;71;GOLES OPTIMISTAS;43.9;1-1;2.4;12;12;sin auditar;;;;;;;;;;;;;
+2026-12-05;19:00;COL;Deportivo Cali;América de Cali;4.1;62.6;63;GOLES OPTIMISTAS;34.5;1-1;2.1;11;11;sin auditar;;;;;;;;;;;;;
+2026-12-05;19:30;USA;New England Revolution;Columbus Crew;4.1;85.1;85;GOLES ESTÁNDAR;64.3;1-1;3.3;17;17;sin auditar;;;;;;;;;;;;;
+2026-12-05;22:00;MEX;Cruz Azul;Toluca;4.1;83.9;84;GOLES ESTÁNDAR;62.2;1-1;3.2;8;9;sin auditar;;;;;;;;;;;;;

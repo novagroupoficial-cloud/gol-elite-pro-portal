@@ -1224,5 +1224,38 @@
    "Mushuc Runa 1-3 Técnico Universitario (Over 1.5 al 64,6 % · hubo 4 goles)"
   ],
   "partidos": 6
+ },
+ {
+  "fecha": "2026-12-01",
+  "titulo": "Martes 1 de diciembre de 2026",
+  "imagen": "/historial/2026-12-01.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/0",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "1/2",
+    "Over 1.5 de 70 % o más (50 %)"
+   ],
+   [
+    "0/1",
+    "Over 2.5 con señal (65 %)"
+   ],
+   [
+    "0/3",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Over 1.5 de 70 % o más: 1/2. Falló América de Cali 0-1 Millonarios (72,6 % · hubo 1 gol). Over 2.5 con señal moderada: Coventry City 2-0 Ipswich Town (65,0 %) se quedó en 2 goles. Informativo de menos de 70 %: Bucaramanga 4-1 Deportivo Cali sí llegó a 5 goles. 3 partidos auditados, cada uno con dos o tres fuentes.",
+  "aciertos_destacados": [
+   "Coventry City 2-0 Ipswich Town (partido del día: Over 1.5 al 85,5 % · hubo 2 goles)",
+   "Bucaramanga 4-1 Deportivo Cali (Over 1.5 al 65,4 % · hubo 5 goles)"
+  ],
+  "partidos": 3
  }
 ]

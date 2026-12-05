@@ -2,12 +2,12 @@
  "nota": "Con menos de 30 partidos por etiqueta es solo indicio, no conclusión.",
  "etiquetas": {
   "bajas": {
-   "partidos": 89,
-   "over15_real": 79.8,
+   "partidos": 90,
+   "over15_real": 80.0,
    "over15_prometido": 84.6,
-   "over25_real": 67.4,
+   "over25_real": 66.7,
    "over25_prometido": 64.0,
-   "goles_reales": 3.3,
+   "goles_reales": 3.29,
    "goles_esperados": 3.33
   },
   "regreso_figura": {
@@ -20,12 +20,12 @@
    "goles_esperados": 3.33
   },
   "racha_mala": {
-   "partidos": 94,
-   "over15_real": 80.9,
+   "partidos": 95,
+   "over15_real": 81.1,
    "over15_prometido": 84.4,
-   "over25_real": 60.6,
-   "over25_prometido": 63.8,
-   "goles_reales": 3.23,
+   "over25_real": 60.0,
+   "over25_prometido": 63.9,
+   "goles_reales": 3.22,
    "goles_esperados": 3.33
   },
   "racha_buena": {
@@ -38,12 +38,12 @@
    "goles_esperados": 3.4
   },
   "defensa_debil": {
-   "partidos": 156,
-   "over15_real": 82.7,
+   "partidos": 157,
+   "over15_real": 82.8,
    "over15_prometido": 84.3,
-   "over25_real": 62.8,
+   "over25_real": 62.4,
    "over25_prometido": 63.6,
-   "goles_reales": 3.13,
+   "goles_reales": 3.12,
    "goles_esperados": 3.32
   },
   "goleada_reciente": {
@@ -56,22 +56,22 @@
    "goles_esperados": 3.45
   },
   "descenso": {
-   "partidos": 68,
-   "over15_real": 80.9,
+   "partidos": 69,
+   "over15_real": 81.2,
    "over15_prometido": 84.6,
-   "over25_real": 69.1,
+   "over25_real": 68.1,
    "over25_prometido": 64.1,
-   "goles_reales": 3.34,
+   "goles_reales": 3.32,
    "goles_esperados": 3.34
   },
   "muchos_goles_h2h": {
-   "partidos": 19,
-   "over15_real": 89.5,
+   "partidos": 20,
+   "over15_real": 90.0,
    "over15_prometido": 85.9,
-   "over25_real": 68.4,
-   "over25_prometido": 66.7,
-   "goles_reales": 3.32,
-   "goles_esperados": 3.52
+   "over25_real": 65.0,
+   "over25_prometido": 66.6,
+   "goles_reales": 3.25,
+   "goles_esperados": 3.5
   },
   "muestra_corta": {
    "partidos": 2,
@@ -101,20 +101,20 @@
    "goles_esperados": 3.37
   },
   "(con noticia)": {
-   "partidos": 244,
-   "over15_real": 79.9,
+   "partidos": 245,
+   "over15_real": 80.0,
    "over15_prometido": 83.9,
-   "over25_real": 61.5,
+   "over25_real": 61.2,
    "over25_prometido": 63.1,
    "goles_reales": 3.16,
    "goles_esperados": 3.3
   },
   "(sin noticia)": {
-   "partidos": 492,
-   "over15_real": 77.2,
+   "partidos": 494,
+   "over15_real": 77.1,
    "over15_prometido": 74.5,
    "over25_real": 51.0,
-   "over25_prometido": 49.5,
+   "over25_prometido": 49.4,
    "goles_reales": 2.83,
    "goles_esperados": 2.68
   }

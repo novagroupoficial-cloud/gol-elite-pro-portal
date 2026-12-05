@@ -1,0 +1,465 @@
+{
+ "fecha": "2026-12-05",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Últimos 5 resultados oficiales de cada equipo tomados de la ficha o previa citada; \"s/f\" = la fuente no da la fecha; \"sin dato\" donde no se encontraron (en varias ligas solo se halló el último partido). Cuotas Over/Under 2.5 solo si la fuente abierta las muestra.",
+ "partidos": {
+  "Willem II|Feyenoord": {
+   "local": [
+    "Groningen 1-1 Willem II (s/f, Eredivisie J14; condición no indicada en la fuente)"
+   ],
+   "visita": [
+    "Feyenoord 1-1 Ajax (s/f, Eredivisie J14, Klassieker; condición no indicada en la fuente)"
+   ],
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/willem-ii-vs-feyenoord-prediction-05-12-2026/",
+   "cuota_over25": 1.33,
+   "cuota_under25": 3.4,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/willem-ii-vs-feyenoord-prediction-05-12-2026/"
+  },
+  "AZ|PSV": {
+   "local": [
+    "AZ 1-1 PEC Zwolle (s/f, Eredivisie J14; condición no indicada en la fuente)"
+   ],
+   "visita": [
+    "PSV 4-0 Go Ahead Eagles (s/f, Eredivisie J14; condición no indicada en la fuente)"
+   ],
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/az-vs-psv-prediction-05-12-2026/",
+   "cuota_over25": 1.4,
+   "cuota_under25": 2.88,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/az-vs-psv-prediction-05-12-2026/"
+  },
+  "RB Leipzig|Mainz": {
+   "local": [
+    "Bayer Leverkusen 4-5 RB Leipzig (F, 02-12, DFB-Pokal)",
+    "Freiburg 2-2 RB Leipzig (F, 29-11, Bundesliga)",
+    "RB Leipzig 3-1 Lens (C, 24-11, Champions League)",
+    "Union Berlin 1-5 RB Leipzig (F, 21-11, Bundesliga)",
+    "RB Leipzig 5-2 Augsburg (C, 07-11, Bundesliga)"
+   ],
+   "visita": [
+    "Mainz 2-1 Union Berlin (C, 28-11, Bundesliga)",
+    "Augsburg 3-1 Mainz (F, 22-11, Bundesliga)",
+    "Mainz 1-2 Bayern Munich (C, 07-11, Bundesliga)",
+    "Elversberg 4-1 Mainz (F, 30-10, Bundesliga)",
+    "Bochum 2-0 Mainz (F, fecha s/d ~fin oct, DFB-Pokal)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/bundesliga/2026-12-05-1575240-rb-leipzig-fsv-mainz-05/ ; https://www.sportsmole.co.uk/football/rb-leipzig/preview/rb-leipzig-vs-mainz-prediction-team-news-lineups_610487.html (Pokal)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Bayer Leverkusen|Borussia Monchengladbach": {
+   "local": [
+    "Bayer Leverkusen 4-5 RB Leipzig (C, 02-12, DFB-Pokal)",
+    "Borussia Dortmund 1-2 Bayer Leverkusen (F, 29-11, Bundesliga)",
+    "Dinamo Zagreb 0-2 Bayer Leverkusen (F, 26-11, Europa League)",
+    "Bayer Leverkusen 4-0 Paderborn (C, 21-11, Bundesliga)",
+    "FC Koln 1-2 Bayer Leverkusen (F, 08-11, Bundesliga)"
+   ],
+   "visita": [
+    "Darmstadt 2-1 Borussia Monchengladbach (sede s/d, 01-12, DFB-Pokal)",
+    "Werder Bremen 3-3 Borussia Monchengladbach (F, 27-11, Bundesliga)",
+    "Borussia Monchengladbach 0-1 Borussia Dortmund (C, 21-11, Bundesliga)",
+    "Hamburger SV 3-1 Borussia Monchengladbach (F, 06-11, Bundesliga)",
+    "Borussia Monchengladbach 0-0 Paderborn (C, 31-10, Bundesliga)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/bundesliga/2026-12-05-1575241-bayer-leverkusen-borussia-monchengladbach/ ; https://www.sportsmole.co.uk/football/bayer-leverkusen/bundesliga-title-race/preview/b-leverkusen-vs-borussia-mbach-prediction-team-news-lineups_610447.html (Pokal)",
+   "cuota_over25": 1.3,
+   "cuota_under25": 3.5,
+   "casa": "bet365 (fraccional 3/10 y 5/2)",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/bayer-leverkusen-vs-monchengladbach-prediction-05-12-2026/"
+  },
+  "Sparta Rotterdam|NEC": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "fuente": "sin dato",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.7,
+   "casa": "bet365",
+   "url_cuotas": "https://www.kickoff.co.uk/dutch-eredivisie-predictions-stats-odds/s-rotterdam-vs-nec/"
+  },
+  "Freiburg|Hoffenheim": {
+   "local": [
+    "Freiburg 2-1 Kaiserslautern (sede s/d, 02-12, DFB-Pokal)",
+    "Freiburg 2-2 RB Leipzig (C, 29-11, Bundesliga)",
+    "Elversberg 0-1 Freiburg (F, 21-11, Bundesliga)",
+    "Freiburg 2-0 Union Berlin (C, 08-11, Bundesliga)",
+    "Augsburg 1-2 Freiburg (F, 31-10, Bundesliga)"
+   ],
+   "visita": [
+    "Hoffenheim 0-4 Augsburg (C, 29-11, Bundesliga)",
+    "Hoffenheim 3-1 Sturm Graz (C, 26-11, Europa League)",
+    "Eintracht Frankfurt 1-0 Hoffenheim (F, 21-11, Bundesliga)",
+    "Hoffenheim 2-1 Schalke 04 (C, 08-11, Bundesliga)",
+    "Crystal Palace 1-1 Hoffenheim (F, 05-11, Europa League)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/bundesliga/2026-12-05-1575242-sc-freiburg-1899-hoffenheim/ ; https://www.sportsmole.co.uk/football/freiburg/bundesliga-title-race/preview/freiburg-vs-hoffenheim-prediction-team-news-lineups_610462.html (Pokal)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Frosinone|Inter": {
+   "local": [
+    "Frosinone 3-0 Parma (C, 28-11, Serie A)",
+    "AC Milan 5-1 Frosinone (F, 22-11, Serie A)",
+    "Cagliari 1-0 Frosinone (F, 07-11, Serie A)",
+    "Frosinone 2-0 Torino (C, 01-11, Serie A)",
+    "Frosinone 5-1 Lecce (C, 29-10, Serie A)"
+   ],
+   "visita": [
+    "Inter 4-0 Genoa (C, 28-11, Serie A)",
+    "Inter 2-0 Stuttgart (C, 25-11, Champions League)",
+    "Atalanta 4-4 Inter (F, 22-11, Serie A)",
+    "Inter 2-0 Como (C, 08-11, Serie A)",
+    "Feyenoord 0-3 Inter (F, 03-11, Champions League)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/serie-a/2026-12-05-1550220-frosinone-inter/",
+   "cuota_over25": 1.25,
+   "cuota_under25": 4.0,
+   "casa": "Over: Coral / Under: William Hill",
+   "url_cuotas": "https://thefootballfaithful.com/frosinone-vs-inter-prediction-odds-05-12-2026/"
+  },
+  "Fortuna Sittard|PEC Zwolle": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "fuente": "sin dato",
+   "cuota_over25": 1.57,
+   "cuota_under25": 2.35,
+   "casa": "bet365",
+   "url_cuotas": "https://www.kickoff.co.uk/dutch-eredivisie-predictions-stats-odds/fortuna-sittard-vs-pec-zwolle/"
+  },
+  "New England Revolution|Columbus Crew": {
+   "local": [
+    "New England Revolution 2-1 Philadelphia Union (C, fecha s/d (miércoles), MLS Cup Playoffs R1 J3)",
+    "Philadelphia Union 1-0 New England Revolution (F, fecha s/d (sábado), MLS Cup Playoffs R1 J2)",
+    "New England Revolution 2-0 Philadelphia Union (C, fecha s/d, MLS Cup Playoffs R1 J1)",
+    "sin dato",
+    "sin dato"
+   ],
+   "visita": [
+    "Columbus Crew 1-0 Inter Miami (C, 27-11, MLS Cup Playoffs R1 J2)",
+    "Inter Miami 0-3 Columbus Crew (F, 21-11, MLS Cup Playoffs R1 J1)",
+    "sin dato",
+    "sin dato",
+    "sin dato"
+   ],
+   "fuente": "https://www.revolutionsoccer.net/news/playoffs-preview-revs-take-on-columbus-crew-in-eastern-conference-semifinals-saturday-night ; https://www.columbuscrew.com/news/columbus-crew-s-audi-2026-mls-cup-playoffs-eastern-conference-semifinals-matchup-set-for-saturday-dec-5-at-7-30-p-m-et ; https://www.revolutionsoccer.net/news/audi-mls-cup-playoffs-preview-revs-host-union-in-decisive-match-3-on-wednesday-night",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Eintracht Frankfurt|Werder Bremen": {
+   "local": [
+    "Eintracht Frankfurt 5-2 Borussia Dortmund (C, 01-02/12, DFB-Pokal)",
+    "VfB Stuttgart 2-2 Eintracht Frankfurt (F, 28-11, Bundesliga)",
+    "Eintracht Frankfurt 1-0 Hoffenheim (C, 21-11, Bundesliga)",
+    "Paderborn 2-2 Eintracht Frankfurt (F, 07-11, Bundesliga)",
+    "Eintracht Frankfurt 3-1 Hamburger SV (C, 01-11, Bundesliga)"
+   ],
+   "visita": [
+    "Werder Bremen 3-3 Borussia Monchengladbach (C, 27-11, Bundesliga)",
+    "Werder Bremen 4-0 Hamburger SV (C, 22-11, Bundesliga)",
+    "VfB Stuttgart 1-0 Werder Bremen (F, 07-11, Bundesliga)",
+    "Werder Bremen 2-0 Hoffenheim (C, 31-10, Bundesliga)",
+    "Borussia Dortmund 3-2 Werder Bremen (F, fecha s/d ~fin oct, DFB-Pokal)"
+   ],
+   "fuente": "https://gidstats.com/football/bundesliga/2026-12-05-1575243-eintracht-frankfurt-vs-werder-bremen/ ; https://www.sportsmole.co.uk/football/eintracht-frankfurt/preview/frankfurt-vs-werder-bremen-prediction-team-news-lineups_610457.html (Pokal)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Lens|Le Havre": {
+   "local": [
+    "Angers 2-5 Lens (F, 28-11, Ligue 1)",
+    "RB Leipzig 3-1 Lens (F, 24-11, Champions League)",
+    "Lens 1-1 Toulouse (C, 21-11, Ligue 1)",
+    "Lens 1-2 Marseille (C, 08-11, Ligue 1)",
+    "Lens 1-9 Como (C, 04-11, Champions League)"
+   ],
+   "visita": [
+    "Le Havre 1-3 Strasbourg (C, 28-11, Ligue 1)",
+    "Troyes 3-1 Le Havre (F, 20-11, Ligue 1)",
+    "Le Havre 0-2 Lorient (C, 08-11, Ligue 1)",
+    "Le Havre 1-5 Paris Saint-Germain (C, 30-10, Ligue 1)",
+    "Marseille 4-3 Le Havre (F, 25-10, Ligue 1)"
+   ],
+   "fuente": "https://gidstats.com/football/ligue-1/2026-12-05-1552837-lens-vs-le-havre/",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.75,
+   "casa": "Over: Coral / Under: William Hill",
+   "url_cuotas": "https://thefootballfaithful.com/lens-vs-le-havre-prediction-odds-05-12-2026/"
+  },
+  "Union Berlin|Hamburger SV": {
+   "local": [
+    "Mainz 2-1 Union Berlin (F, 28-11, Bundesliga)",
+    "Union Berlin 1-5 RB Leipzig (C, 21-11, Bundesliga)",
+    "Freiburg 2-0 Union Berlin (F, 08-11, Bundesliga)",
+    "Union Berlin 1-1 FC Koln (C, 01-11, Bundesliga)",
+    "FC Koln 5-0 Union Berlin (F, fecha s/d ~fin oct, probablemente DFB-Pokal)"
+   ],
+   "visita": [
+    "Hamburger SV 0-0 Bayern Munich (C, 28-11, Bundesliga)",
+    "Werder Bremen 4-0 Hamburger SV (F, 22-11, Bundesliga)",
+    "Hamburger SV 3-1 Borussia Monchengladbach (C, 06-11, Bundesliga)",
+    "Eintracht Frankfurt 3-1 Hamburger SV (F, 01-11, Bundesliga)",
+    "Hamburger SV 1-3 Eintracht Frankfurt (C, fecha s/d ~fin oct, DFB-Pokal)"
+   ],
+   "fuente": "https://gidstats.com/football/bundesliga/2026-12-05-1575245-union-berlin-vs-hamburger-sv/ ; https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hamburger-sv-prediction-team-news-lineups_610456.html (Pokal)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Villarreal|Real Sociedad": {
+   "local": [
+    "Sestao River 1-2 Villarreal (F, 02-12, Copa del Rey)",
+    "Celta de Vigo 1-2 Villarreal (F, 29-11, LaLiga)",
+    "Slavia Praga 0-1 Villarreal (F, 25-11, Champions League)",
+    "Barcelona 3-2 Villarreal (F, 22-11, LaLiga)",
+    "Villarreal 2-0 Getafe (C, 08-11, LaLiga)"
+   ],
+   "visita": [
+    "Real Sociedad 0-4 Real Madrid (C, 02-12, LaLiga)",
+    "Real Sociedad 2-4 Sevilla (C, 29-11, LaLiga)",
+    "Crystal Palace 2-1 Real Sociedad (F, 26-11, Europa League)",
+    "Racing de Santander 3-2 Real Sociedad (F, 22-11, LaLiga)",
+    "Real Sociedad 1-0 Rayo Vallecano (C, 08-11, LaLiga)"
+   ],
+   "fuente": "https://futboltotal.futbol/partido/villarreal-vs-real-sociedad-laliga-1570482",
+   "cuota_over25": 1.4,
+   "cuota_under25": "sin dato",
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/villarreal-vs-real-sociedad-prediction-05-12-2026/"
+  },
+  "Paris FC|Le Mans": {
+   "local": [
+    "Brest 1-0 Paris FC (F, 27-11, Ligue 1)",
+    "Paris FC 4-0 Angers (C, 22-11, Ligue 1)",
+    "Auxerre 0-1 Paris FC (F, 07-11, Ligue 1)",
+    "Paris FC 3-1 Monaco (C, 01-11, Ligue 1)",
+    "Lens 2-1 Paris FC (F, 24-10, Ligue 1)"
+   ],
+   "visita": [
+    "Le Mans 2-1 Lille (C, 28-11, Ligue 1)",
+    "Marseille 2-3 Le Mans (F, 22-11, Ligue 1)",
+    "Le Mans 1-1 Monaco (C, 08-11, Ligue 1)",
+    "Troyes 2-0 Le Mans (F, 31-10, Ligue 1)",
+    "Auxerre 1-1 Le Mans (F, 25-10, Ligue 1)"
+   ],
+   "fuente": "https://gidstats.com/football/ligue-1/2026-12-05-1552841-paris-fc-vs-le-mans/",
+   "cuota_over25": 1.6,
+   "cuota_under25": 2.38,
+   "casa": "Over: Grosvenor / Under: William Hill",
+   "url_cuotas": "https://thefootballfaithful.com/paris-vs-le-mans-prediction-odds-05-12-2026/"
+  },
+  "Cruz Azul|Toluca": {
+   "local": [
+    "Toluca 2-1 Cruz Azul (F, 02-12, Liguilla semifinal ida)",
+    "Cruz Azul 2-2 León (C, 29-11, Liguilla cuartos vuelta)",
+    "León 0-4 Cruz Azul (F, fecha s/d, Liguilla cuartos ida)",
+    "sin dato",
+    "sin dato"
+   ],
+   "visita": [
+    "Toluca 2-1 Cruz Azul (C, 02-12, Liguilla semifinal ida)",
+    "Atlas 2-2 Toluca (F, 28-11, Liguilla cuartos vuelta)",
+    "Toluca 2-0 Atlas (C, 25-11, Liguilla cuartos ida)",
+    "sin dato",
+    "sin dato"
+   ],
+   "fuente": "https://www.razonysaber.com/f-utbol-mexicano/cruz-azul-toluca-previa-semifinal-vuelta-5-diciembre-2026/ ; https://www.telemundo.com/deportes/futbol-estelar-liga-mx/cruz-azul-sufre-ante-leon-pero-completa-el-tramite-y-avanza-a-semifina-rcna611920 ; https://www.record.com.mx/historia/toluca-sobrevivio-al-atlas-que-no-logro-aguantar-una-ventaja-de-dos-anotaciones-2026112903272352704 ; https://telemundo.com/deportes/futbol-estelar-liga-mx/el-turco-suena-con-otro-titulo-antes-de-irse-toluca-toma-ventaja-ante-rcna611383",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Monza|Como": {
+   "local": [
+    "Roma 4-0 Monza (F, 29-11, Serie A)",
+    "Monza 3-0 Fiorentina (C, 23-11, Serie A)",
+    "Monza 0-1 Atalanta (C, 08-11, Serie A)",
+    "Bologna 2-1 Monza (F, 31-10, Serie A)",
+    "Monza 1-4 Napoli (C, 28-10, Serie A)"
+   ],
+   "visita": [
+    "Como 3-0 Juventus (C, 29-11, Serie A)",
+    "Como 1-0 AEK Atenas (C, 24-11, Champions League)",
+    "Como 2-0 Cagliari (C, 21-11, Serie A)",
+    "Inter 2-0 Como (F, 08-11, Serie A)",
+    "Lens 1-9 Como (F, 04-11, Champions League)"
+   ],
+   "fuente": "https://gidstats.com/football/serie-a/2026-12-05-1550224-monza-vs-como/",
+   "cuota_over25": 1.5,
+   "cuota_under25": 2.62,
+   "casa": "Over: Coral / Under: William Hill",
+   "url_cuotas": "https://thefootballfaithful.com/monza-vs-como-prediction-odds-05-12-2026/"
+  },
+  "Augsburg|FC Koln": {
+   "local": [
+    "Bochum 1-2 Augsburg (F, 01-02/12, DFB-Pokal)",
+    "Hoffenheim 0-4 Augsburg (F, 29-11, Bundesliga)",
+    "Augsburg 3-1 Mainz (C, 22-11, Bundesliga)",
+    "RB Leipzig 5-2 Augsburg (F, 07-11, Bundesliga)",
+    "Augsburg 1-2 Freiburg (C, 31-10, Bundesliga)"
+   ],
+   "visita": [
+    "Holstein Kiel 5-2 FC Koln (F, 01-02/12, DFB-Pokal)",
+    "FC Koln 5-0 Elversberg (C, 28-11, Bundesliga)",
+    "Bayern Munich 1-1 FC Koln (F, 20-11, Bundesliga)",
+    "FC Koln 1-2 Bayer Leverkusen (C, 08-11, Bundesliga)",
+    "Union Berlin 1-1 FC Koln (F, 01-11, Bundesliga)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/bundesliga/2026-12-05-1575244-fc-augsburg-1-fc-koln/ ; https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-fc-koln-prediction-team-news-lineups_610479.html (Pokal)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Racing de Santander|Deportivo La Coruña": {
+   "local": [
+    "Reddis 3-1 Racing de Santander (F, 01-12, Copa del Rey)",
+    "Levante 1-3 Racing de Santander (F, 27-11, LaLiga)",
+    "Racing de Santander 3-2 Real Sociedad (C, 22-11, LaLiga)",
+    "Málaga 1-2 Racing de Santander (F, 07-11, LaLiga)",
+    "Racing de Santander 0-3 Real Madrid (C, 01-11, LaLiga)"
+   ],
+   "visita": [
+    "Portugalete 2-3 Deportivo La Coruña (F, 02-12, Copa del Rey)",
+    "Deportivo La Coruña 1-5 Barcelona (C, 29-11, LaLiga)",
+    "Alavés 3-1 Deportivo La Coruña (F, 21-11, LaLiga)",
+    "Espanyol 0-0 Deportivo La Coruña (F, 07-11, LaLiga)",
+    "Deportivo La Coruña 2-1 Osasuna (C, 02-11, LaLiga)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/la-liga/2026-12-05-1570479-racing-santander-deportivo-la-coruna/",
+   "cuota_over25": 1.53,
+   "cuota_under25": 2.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/racing-santander-vs-deportivo-prediction-05-12-2026/"
+  },
+  "Chelsea|Liverpool": {
+   "local": [
+    "Chelsea 2-1 Crystal Palace (C, 02-12, Premier League)"
+   ],
+   "visita": [
+    "Liverpool 2-1 Sunderland (C, 02-12, Premier League)"
+   ],
+   "fuente": "https://datencenter.dfb.de//datencenter/premier-league/2026-2027/13",
+   "cuota_over25": 1.53,
+   "cuota_under25": 2.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/chelsea-vs-liverpool-prediction-05-12-2026/"
+  },
+  "Lille|Auxerre": {
+   "local": [
+    "Le Mans 2-1 Lille (F, 28-11, Ligue 1)",
+    "Lille 2-1 Bayern Múnich (C, 25-11, Champions League)",
+    "Lille 0-1 Lyon (C, 21-11, Ligue 1)",
+    "Rennes 1-2 Lille (F, 08-11, Ligue 1)",
+    "Bodø/Glimt 0-0 Lille (F, 03-11, Champions League)"
+   ],
+   "visita": [
+    "Auxerre 0-2 Marseille (C, 29-11, Ligue 1)",
+    "Monaco 1-1 Auxerre (F, 21-11, Ligue 1)",
+    "Auxerre 0-1 Paris FC (C, 07-11, Ligue 1)",
+    "Strasbourg 5-1 Auxerre (F, 01-11, Ligue 1)",
+    "Auxerre 1-1 Le Mans (C, 25-10, Ligue 1)"
+   ],
+   "fuente": "https://gidstats.com/football/ligue-1/2026-12-05-1552838-lille-vs-auxerre/",
+   "cuota_over25": 1.8,
+   "cuota_under25": 2.0,
+   "casa": "Over: Coral / Under: William Hill",
+   "url_cuotas": "https://thefootballfaithful.com/losc-lille-vs-auxerre-prediction-odds-05-12-2026/"
+  },
+  "Nacional|Benfica": {
+   "local": [
+    "Marítimo 1-2 Nacional (F, 27-11, Liga Portugal)",
+    "Nacional 1-0 Academico Viseu (C, 08-11, Liga Portugal)",
+    "Arouca 1-0 Nacional (F, 01-11, Liga Portugal)",
+    "Nacional 1-0 Sporting Braga (C, 25-10, Liga Portugal)",
+    "Rio Ave 3-2 Nacional (F, 11-10, Liga Portugal)"
+   ],
+   "visita": [
+    "Benfica 4-0 Famalicao (C, 30-11, Liga Portugal)",
+    "Viktoria Plzeň 4-0 Benfica (F, 26-11, Europa League)",
+    "Estrela Amadora 2-3 Benfica (F, 08-11, Liga Portugal)",
+    "Benfica 3-1 Lech Poznań (C, 05-11, Europa League)",
+    "Benfica 1-0 Alverca (C, 02-11, Liga Portugal)"
+   ],
+   "fuente": "https://gidstats.com/football/liga-portugal/2026-12-05-1575559-nacional-vs-benfica/",
+   "cuota_over25": 1.36,
+   "cuota_under25": 3.1,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/nacional-vs-benfica-prediction-05-12-2026/"
+  },
+  "Manchester United|Coventry City": {
+   "local": [
+    "Newcastle 2-1 Manchester United (F, 02-12, Premier League)",
+    "Manchester United 0-4 Brentford (C, s/f, Premier League)",
+    "Liverpool 4-0 Manchester United (F, s/f, Premier League)",
+    "Manchester United 4-4 Aston Villa (C, s/f, Premier League)",
+    "Chelsea 2-0 Manchester United (F, s/f, Premier League)"
+   ],
+   "visita": [
+    "Coventry City 2-0 Ipswich Town (C, 01-12, Premier League)",
+    "Leeds United 3-0 Coventry City (F, s/f, Premier League)",
+    "Coventry City 3-2 Crystal Palace (C, s/f, Premier League)",
+    "Everton 3-1 Coventry City (F, s/f, Premier League)",
+    "Coventry City 3-1 Sunderland (C, s/f, Premier League)"
+   ],
+   "fuente": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/man-united-vs-coventry/",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.75,
+   "casa": "bet365",
+   "url_cuotas": "https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/man-united-vs-coventry/"
+  },
+  "Huachipato|Nublense": {
+   "local": [
+    "U. Catolica 2-1 Huachipato (F, 29-11, Liga de Primera)",
+    "Huachipato 0-0 Concepcion (C, 22-11, Liga de Primera)",
+    "Union La Calera 1-0 Huachipato (F, 08-11, Liga de Primera)",
+    "Huachipato 0-0 La Serena (C, 01-11, Liga de Primera)",
+    "Audax Italiano 1-1 Huachipato (F, 23-10, Liga de Primera)"
+   ],
+   "visita": [
+    "Nublense 2-0 Cobresal (C, 29-11, Liga de Primera)",
+    "U. Concepcion 2-3 Nublense (F, 21-11, Liga de Primera)",
+    "Nublense 1-2 Colo-Colo (C, 08-11, Liga de Primera)",
+    "OHiggins 1-0 Nublense (F, 31-10, Liga de Primera)",
+    "Nublense 2-1 Coquimbo Unido (C, 25-10, Liga de Primera)"
+   ],
+   "fuente": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401850710/nublense-huachipato",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Palestino|Everton": {
+   "local": [
+    "Audax Italiano 2-1 Palestino (F, 29-11, Liga de Primera)",
+    "Palestino 0-1 Union La Calera (C, 20-11, Liga de Primera)",
+    "La Serena 1-0 Palestino (F, 07-11, Liga de Primera)",
+    "Concepcion 1-0 Palestino (F, 02-11, Liga de Primera)",
+    "Palestino 1-1 Colo-Colo (C, 25-10, Liga de Primera)"
+   ],
+   "visita": [
+    "Everton 2-2 OHiggins (C, 29-11, Liga de Primera)",
+    "Coquimbo Unido 2-1 Everton (F, 21-11, Liga de Primera)",
+    "Everton 0-2 Concepcion (C, 07-11, Liga de Primera)",
+    "Cobresal 2-2 Everton (F, 01-11, Liga de Primera)",
+    "U. de Chile 4-1 Everton (F, 26-10, Liga de Primera)"
+   ],
+   "fuente": "https://espndeportes.espn.com/futbol/chile/nota/_/id/16162861/el-fixture-de-la-liga-de-primera-2026-fecha-hora-y-resultados-de-los-partidos",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Monaco|Angers": {
+   "local": [
+    "Lyon 1-3 Monaco (F, 29-11, Ligue 1)",
+    "Monaco 1-1 Auxerre (C, 21-11, Ligue 1)",
+    "Le Mans 1-1 Monaco (F, 08-11, Ligue 1)",
+    "Paris FC 3-1 Monaco (F, 01-11, Ligue 1)",
+    "Monaco 1-1 Lille (C, 25-10, Ligue 1)"
+   ],
+   "visita": [
+    "Angers 2-5 Lens (C, 28-11, Ligue 1)",
+    "Paris FC 4-0 Angers (F, 22-11, Ligue 1)",
+    "Angers 0-2 Nice (C, 08-11, Ligue 1)",
+    "Lyon 2-0 Angers (F, 01-11, Ligue 1)",
+    "Angers 0-0 Lorient (C, 25-10, Ligue 1)"
+   ],
+   "fuente": "https://gidstats.com/football/ligue-1/2026-12-05-1552840-monaco-vs-angers/",
+   "cuota_over25": 1.48,
+   "cuota_under25": 2.62,
+   "casa": "Over: Coral / Under: William Hill",
+   "url_cuotas": "https://thefootballfaithful.com/monaco-vs-angers-sco-prediction-odds-05-12-2026/"
+  }
+ }
+}

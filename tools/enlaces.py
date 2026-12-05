@@ -1688,3 +1688,83 @@ ACIERTOS=[
 LLEGAN={
  'Coventry City|Ipswich Town':['Coventry es 16.º e Ipswich 15.º, igualados a puntos y a 3 del descenso (Sports Mole)', 'Ipswich no deja su portería a cero desde hace 15 partidos en todas las competiciones y suma 6 sin ganar (Sports Mole)', 'Coventry busca su 3.ª victoria seguida en casa: 10 de sus 13 goles de liga los marcó en su estadio (Sports Mole)', 'Fuentes: Sports Mole y The Hard Tackle'],
 }
+
+
+# titular (en español), medio, url — sábado 5-dic-2026 (rutina diaria). Previas abiertas recopiladas el 5-dic (publicadas entre el 30-nov y el 5-dic); titulares redactados en español a partir de cada medio.
+LINK={
+ 'Chelsea|Liverpool':('Chelsea (9.º) recibe a un Liverpool 3.º que suma 25 puntos', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/premierleaguepredictions/chelsea-vs-liverpool-prediction-05-12-2026/'),
+ 'Racing de Santander|Deportivo La Coruña':('Racing, en racha (4 triunfos en 5), recibe a un Deportivo que viene de caer 1-5', 'Asesorías Fantasy', 'https://asesoriasfantasy.com/?p=14100'),
+ 'Monza|Como':('Fàbregas, ante Monza: sin Milla, Jesús Rodríguez ni Kean; Baturina, disponible', 'Napoli Magazine', 'https://www.napolimagazine.com/calcio/articolo/como-fabregas-contro-il-monza-out-milla-rodriguez-e-kean-baturina-e-a-disposizione-04-12-2026'),
+ 'Augsburg|FC Koln':('Augsburg busca tres victorias seguidas ante un Colonia sin Dallinga', 'Sports Mole', 'https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-fc-koln-prediction-team-news-lineups_610479.html'),
+ 'Bayer Leverkusen|Borussia Monchengladbach':('Leverkusen, a dos puntos de la cima, recibe al colista Gladbach', 'Sports Mole', 'https://www.sportsmole.co.uk/football/bayer-leverkusen/bundesliga-title-race/preview/b-leverkusen-vs-borussia-mbach-prediction-team-news-lineups_610447.html'),
+ 'Freiburg|Hoffenheim':('Freiburg, invicto en ocho partidos, recibe a un Hoffenheim en apuros', 'Sports Mole', 'https://www.sportsmole.co.uk/football/freiburg/bundesliga-title-race/preview/freiburg-vs-hoffenheim-prediction-team-news-lineups_610462.html'),
+ 'RB Leipzig|Mainz':('Leipzig, el ataque más goleador, recibe a un Mainz con 4 derrotas en 5', 'Sports Mole', 'https://www.sportsmole.co.uk/football/rb-leipzig/preview/rb-leipzig-vs-mainz-prediction-team-news-lineups_610487.html'),
+ 'Union Berlin|Hamburger SV':('Union, siete partidos sin ganar, recibe a un HSV sin gol desde el 6 de noviembre', 'Sports Mole', 'https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hamburger-sv-prediction-team-news-lineups_610456.html'),
+ 'Aston Villa|Crystal Palace':('Villa recibe a un Palace colista que acumula siete derrotas seguidas en liga', 'KickOff', 'https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/aston-villa-vs-crystal-palace/'),
+ 'Bournemouth|Hull City':('Bournemouth, 5.º y con cuatro porterías a cero seguidas en casa, recibe a Hull', 'KickOff', 'https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/bournemouth-vs-hull/'),
+ 'Leeds United|Ipswich Town':('Leeds, favorito en Elland Road ante un Ipswich con 12 puntos', "Doc's Sports", 'https://www.docsports.com/free-picks/soccer/2026/leeds-united-vs-ipswich-town-prediction-12-5-2026-soccer-pick-tips-and-odds.html'),
+ 'Manchester United|Coventry City':('El colista Man United, 19.º con 8 puntos, recibe a un Coventry en alza', 'KickOff', 'https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/man-united-vs-coventry/'),
+ 'Rayo Vallecano|Levante':('Rayo, sin su goleador Camello (sancionado), recibe a un Levante en descenso', 'Asesorías Fantasy', 'https://asesoriasfantasy.com/?p=14104'),
+ 'Willem II|Feyenoord':('El colista Willem II, aún sin ganar, recibe a un Feyenoord con muchas bajas', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/willem-ii-vs-feyenoord-prediction-05-12-2026/'),
+ 'Nacional|Benfica':('Benfica, con cinco triunfos seguidos, visita a un Nacional 12.º en Madeira', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/nacional-vs-benfica-prediction-05-12-2026/'),
+ 'Lille|Auxerre':('Lille quiere cortar su racha de dos derrotas ante un Auxerre sin ganar en cinco fechas', 'Mediaterranee', 'https://www.mediaterranee.com/0342026-lille-veut-stopper-sa-serie-de-deux-defaites-face-auxerre-samedi.html'),
+ 'Frosinone|Inter':('Tras la caída de la Roma, el Inter de Chivu va a Frosinone por el segundo puesto', 'FC Inter 1908', 'https://www.fcinter1908.it/news/rassegna-stampa/inter-chivu-frosinone-sorpasso-roma/'),
+ 'Nottingham Forest|Brighton':('Brighton, 4.º y sin marcar en tres jornadas, visita a un Forest en apuros', 'KickOff', 'https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/nottingham-forest-vs-brighton/'),
+ 'Villarreal|Real Sociedad':('Villarreal recibe a una Real Sociedad tocada tras el 0-4 ante el Real Madrid', 'Asesorías Fantasy', 'https://asesoriasfantasy.com/?p=14117'),
+ 'Eintracht Frankfurt|Werder Bremen':('Füllkrug y el Bremen, sextos, visitan a un Frankfurt que eliminó al Dortmund', 'Sports Mole', 'https://www.sportsmole.co.uk/football/eintracht-frankfurt/preview/frankfurt-vs-werder-bremen-prediction-team-news-lineups_610457.html'),
+ 'Sparta Rotterdam|NEC':('Sparta, tercera peor defensa, recibe a NEC en duelo de la zona baja', 'KickOff', 'https://www.kickoff.co.uk/dutch-eredivisie-predictions-stats-odds/s-rotterdam-vs-nec/'),
+ 'Santa Clara|FC Porto':('El Porto, con pleno de 12 victorias, visita al cuarto Santa Clara en Azores', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/santa-clara-vs-porto-prediction-05-12-2026/'),
+ 'Manta|Mushuc Runa':('Manta, ya descendido, recibe a un Mushuc Runa que busca asegurar la permanencia', 'Metro Ecuador', 'https://www.metroecuador.com.ec/deportes/2026/12/04/ligapro-donde-y-como-ver-las-jornadas-finales-del-futbol-ecuatoriano-este-fin-de-semana/'),
+ 'AZ|PSV':('AZ, 4.º, recibe al líder PSV, que llega tras golear 4-0 a Go Ahead Eagles', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/az-vs-psv-prediction-05-12-2026/'),
+ 'Lens|Le Havre':('Lens recibe a un Le Havre colista que acumula cinco derrotas seguidas', 'RDC Sport', 'https://rdcsport.cd/news/lens-le-havre-enjeux-previsions-decembre-2026'),
+ 'Monaco|Angers':('Monaco, invicto en casa, recibe a un Angers en zona de descenso', 'RDC Sport', 'https://rdcsport.cd/news/monaco-vs-angers-bilan-confrontations-statistiques'),
+ 'Paris FC|Le Mans':('Paris FC busca su quinta victoria seguida en casa ante un Le Mans en alza', 'Paris FC (web oficial)', 'https://parisfc.fr/equipe-pro/5-choses-a-savoir-avant-la-reception-du-mans-j13/'),
+ 'Strasbourg|Lorient':('Strasbourg, sin portería a cero, recibe a un Lorient sólido atrás', 'Sports Mole', 'https://www.sportsmole.co.uk/football/strasbourg/preview/strasbourg-vs-lorient-prediction-team-news-lineups_610410.html'),
+ 'Napoli|Lecce':("Napoli recibe al Lecce entre dudas: 'se terminó un ciclo', según las voces de la víspera", 'MondoNapoli', 'https://www.mondonapoli.it/rassegna-stampa/2026/12/04/napoli-lecce-rassegna-opinioni-momento-azzurri/'),
+ 'Brentford|Manchester City':('Brentford, 6.º, recibe al Man City de Haaland, segundo con 26 puntos', 'KickOff', 'https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/brentford-vs-man-city/'),
+ 'Barcelona|Celta de Vigo':('El líder Barça, sin Lamine Yamal ni De Jong, recibe a un Celta sin ganar', 'Asesorías Fantasy', 'https://asesoriasfantasy.com/?p=14128'),
+ 'Fortuna Sittard|PEC Zwolle':('Fortuna Sittard, 7.º con 23 puntos, recibe a un PEC Zwolle 12.º', 'Voetbalwedden.net', 'https://www.voetbalwedden.net/wedstrijden/fortuna-sittard-pec-zwolle/voorbeschouwing'),
+ 'Sporting Braga|Arouca':('Braga, 8.º y sin Travassos (sancionado), recibe al sexto Arouca', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/braga-vs-arouca-prediction-05-12-2026/'),
+ 'D. Limache|Concepcion':('Limache y Deportes Concepción, duelo directo por la Sudamericana en Quillota', 'RedGol', 'https://redgol.cl/copa-sudamericana/liga-de-primera-pelea-ultima-fecha-cupos-copa-sudamericana-2027'),
+ 'Huachipato|Nublense':('Ñublense visita Talcahuano obligado a ganar para ir a la Sudamericana', 'RedGol', 'https://redgol.cl/copa-sudamericana/liga-de-primera-pelea-ultima-fecha-cupos-copa-sudamericana-2027'),
+ 'La Serena|Audax Italiano':('La Serena-Audax pasa al sábado: en juego el primer cupo internacional serenense', 'RedGol', 'https://redgol.cl/chile/clave-en-la-lucha-por-la-sudamericana-duelo-cambiar-de-programacion'),
+ 'Palestino|Everton':('Palestino y Everton se juegan un cupo a la Sudamericana 2027 en La Cisterna', 'RedGol', 'https://redgol.cl/copa-sudamericana/liga-de-primera-pelea-ultima-fecha-cupos-copa-sudamericana-2027'),
+ 'Aucas|Universidad Católica':('Aucas, tercero, recibe a Católica con la Libertadores 2027 en juego', 'El Diario (Ecuador)', 'https://www.eldiario.ec/deportes/a-todo-o-nada-por-la-libertadores-liga-de-quito-y-aucas-juegan-este-sabado-en-horario-unificado-en-quito-04122026/'),
+ 'LDU Quito|Independiente del Valle':('Liga recibe al campeón IDV obligado a ganar para pelear el último cupo a Libertadores', 'El Diario (Ecuador)', 'https://www.eldiario.ec/deportes/a-todo-o-nada-por-la-libertadores-liga-de-quito-y-aucas-juegan-este-sabado-en-horario-unificado-en-quito-04122026/'),
+ 'Bucaramanga|Millonarios':('Millonarios, líder invicto, visita a Bucaramanga con la final al alcance', 'ESPN', 'https://www.espn.com.co/futbol/colombia/nota/_/id/17600107/millonarios-vs-bucaramanga-fecha-5-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo'),
+ 'Deportivo Cali|América de Cali':('Clásico en Palmaseca: Cali, ya eliminado, quiere frenar a un América obligado a ganar', 'Infobae', 'https://www.infobae.com/colombia/deportes/2026/12/04/deportivo-cali-vs-america-hora-y-canal-de-television-para-ver-el-clasico-vallecaucano-en-los-cuadrangulares-de-la-liga-betplay/'),
+ 'New England Revolution|Columbus Crew':('Revolution recibe a Columbus en la semifinal del Este, a partido único', 'New England Revolution (web oficial)', 'https://www.revolutionsoccer.net/news/playoffs-preview-revs-take-on-columbus-crew-in-eastern-conference-semifinals-saturday-night'),
+ 'Cruz Azul|Toluca':('Cruz Azul necesita ganar para remontar el 2-1 ante un Toluca con suplentes', 'Razón y Saber', 'https://www.razonysaber.com/f-utbol-mexicano/cruz-azul-toluca-previa-semifinal-vuelta-5-diciembre-2026/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Chelsea|Liverpool','Barcelona|Celta de Vigo','LDU Quito|Independiente del Valle','Cruz Azul|Toluca']
+ACIERTOS=[
+ ('Coventry City vs Ipswich Town', '2-0', '86 % · partido del día del martes 1', 'Sports Mole', 'https://www.sportsmole.co.uk/football/coventry-city/result/bta-brace-helps-coventry-repeat-1999-feat-with-ipswich-beating_610303.html'),
+ ('Atlético Bucaramanga vs Deportivo Cali', '4-1', '65 % · mar 1', 'Gol Caracol', 'https://www.noticiascaracol.com/golcaracol/futbol-colombiano/asi-quedo-la-tabla-del-el-grupo-b-por-los-cuadrangulares-de-liga-betplay-tras-bucaramanga-4-1-cali'),
+]
+LLEGAN={
+ "Willem II|Feyenoord": [
+  "Willem II es último con 4 puntos (0 victorias); Feyenoord 6.º con 26 tras 14 jornadas",
+  "Feyenoord no tendrá a Beelen, Bos, Nieuwkoop, St. Juste ni Wessels por lesión",
+  "En la jornada 14 Willem II empató 1-1 con Groningen y Feyenoord 1-1 con Ajax en el Klassieker, con penalti fallado por Nacho",
+  "Fuente: FootballPredictions.com y tablas oficiales de la liga"
+ ],
+ "AZ|PSV": [
+  "PSV lidera con 32 puntos (48 goles a favor); AZ es 4.º con 27 tras 14 jornadas",
+  "PSV goleó 4-0 a Go Ahead Eagles en la última jornada; AZ empató 1-1 con PEC Zwolle con gol tardío de Jordy Clasie",
+  "AZ no tendrá a Hornkamp, Resink, Schouten, Smit ni Weslley Patati; PSV pierde a Mauro Junior, Nagalo, Ouaissa, Plea y Jerdy Schouten",
+  "Fuente: FootballPredictions.com y tablas oficiales de la liga"
+ ],
+ "RB Leipzig|Mainz": [
+  "Leipzig es 4.º con 22 pts y 34 goles en 11 jornadas, el mejor ataque de la Bundesliga; Mainz es 12.º con 13 pts",
+  "Nkunku suma contribuciones de gol en siete partidos seguidos",
+  "Mainz ha encajado 23 goles y solo tiene una portería a cero en sus últimos 10 partidos",
+  "Fuente: Sports Mole y tablas oficiales de la liga"
+ ],
+ "Bayer Leverkusen|Borussia Monchengladbach": [
+  "Leverkusen es 5.º con 22 pts, a dos del líder; Gladbach es último con 5 pts, a siete de la salvación",
+  "Gladbach no ha ganado a Leverkusen en sus 13 duelos de esta década (nueve derrotas)",
+  "Leverkusen cayó 5-4 ante Leipzig en la Pokal el miércoles; Gladbach perdió 2-1 ante Darmstadt el martes",
+  "Fuente: Sports Mole y tablas oficiales de la liga"
+ ]
+}

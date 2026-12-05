@@ -1,32 +1,32 @@
 {
- "local": "Coventry City",
- "fecha_larga": "Martes 1 de diciembre de 2026",
- "desde": "05:39",
+ "local": "Willem II",
+ "fecha_larga": "Sábado 5 de diciembre de 2026",
+ "desde": "05:42",
  "contexto": [
-  "Coventry en casa: 3,5 goles por partido (10 a favor y 11 en contra en 6).",
-  "Ipswich no deja su portería a cero desde hace 15 partidos y suma 6 sin ganar (Sports Mole).",
-  "Igualados a puntos, 16.º contra 15.º, a 3 del descenso: duelo directo (Sports Mole)."
+  "Willem II en casa: 3,7 goles por partido (5 a favor y 17 en contra en 6).",
+  "Feyenoord de visita: 5,1 goles por partido (24 a favor y 12 en contra en 7).",
+  "Willem II es último con 4 puntos y sin ganar; Feyenoord, 6.º con 26, llega con 5 bajas por lesión (FootballPredictions)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue ayer",
-  "titulo": "Lunes 30 · 4 ligas · 6 partidos con fuente",
+  "encabezado": "Así nos fue el martes 1",
+  "titulo": "Martes 1 · 2 ligas · 3 partidos con fuente",
   "tiles": [
-   ["1/1", "Partido del día (Lecce 1-2 Atalanta)", "verde"],
-   ["4/6", "Over 1.5 en todos los partidos", "verde"],
-   ["3/5", "Over 1.5 de 70 % o más", "dor"],
-   ["1/6", "Marcadores exactos (Casa Pia 1-1 Braga)", "dor"]
+   ["1/1", "Partido del día (Coventry 2-0 Ipswich)", "verde"],
+   ["2/3", "Over 1.5 en todos los partidos", "verde"],
+   ["1/2", "Over 1.5 de 70 % o más", "dor"],
+   ["0/3", "Marcadores exactos", "dor"]
   ],
-  "nota": "Acertamos Lecce 1-2 Atalanta (83 % · 3 goles), Benfica 4-0 Famalicão (77 % · 4) y Casa Pia 1-1 Braga (72 % · 2, marcador exacto). Fallaron Espanyol 0-0 Getafe (74 %) y Cagliari 0-1 Milan (72 %). No hubo señales de Over 2.5. Fuentes: ANSA, ESPN, RTP."
+  "nota": "Acertamos Coventry 2-0 Ipswich (86 % · 2 goles) y Bucaramanga 4-1 Cali (65 % · 5 goles). Falló América 0-1 Millonarios (73 % · 1 gol). Over 2.5 de Coventry–Ipswich (65 %) no llegó: hubo 2 goles. Del 2 al 4-dic no publicamos. Fuentes: Sports Mole, Gol Caracol, Deportes RCN."
  },
  "acierto": {
-  "encabezado": "Partido del día de ayer",
-  "fecha": "Lunes 30",
-  "local": "Lecce",
-  "visita": "Atalanta",
-  "liga": "Serie A · jornada 13",
-  "resultado": "1-2",
-  "over15": 82.5,
-  "goles": "3",
-  "sellado": "05:38 ECU del 30-nov"
+  "encabezado": "Partido del día de la última jornada",
+  "fecha": "Martes 1",
+  "local": "Coventry City",
+  "visita": "Ipswich Town",
+  "liga": "Premier League · jornada 13",
+  "resultado": "2-0",
+  "over15": 85.5,
+  "goles": "2",
+  "sellado": "05:39 ECU del 1-dic"
  }
 }

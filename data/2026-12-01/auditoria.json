@@ -1,0 +1,163 @@
+{
+ "fecha": "2026-12-01",
+ "auditado": "2026-12-05 05:5x ECU (rutina diaria; las rutinas del 2, 3 y 4-dic no corrieron: auditoría recuperada por la regla de histórico sin huecos)",
+ "partidos": 3,
+ "terminados": 3,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   2
+  ],
+  "Total >=70": [
+   1,
+   2
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   1
+  ],
+  "Marcadores exactos": [
+   0,
+   3
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   2
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   1
+  ]
+ },
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   20.7,
+   100.0
+  ],
+  "GOLES OPTIMISTAS": [
+   9.5,
+   90.5
+  ],
+  "Total >=70": [
+   9.5,
+   90.5
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Coventry City vs Ipswich Town",
+  "over15": 85.5,
+  "resultado": "2-0",
+  "goles": 2,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.sportsmole.co.uk/football/coventry-city/result/bta-brace-helps-coventry-repeat-1999-feat-with-ipswich-beating_610303.html"
+ },
+ "fallos_over15_70": [
+  "América de Cali 0-1 Millonarios (Over 1,5 al 72,6 % · hubo 1 gol)"
+ ],
+ "fallos_over25_senal": [
+  "Coventry City 2-0 Ipswich Town (Over 2,5 al 65,0 % · hubo 2 goles)"
+ ],
+ "informativo_menos_70": [
+  "Bucaramanga 4-1 Deportivo Cali (Over 1,5 al 65,4 % · hubo 5 goles)"
+ ],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "15:00",
+   "liga": "ENG",
+   "local": "Coventry City",
+   "visita": "Ipswich Town",
+   "resultado": "2-0",
+   "estado": "terminado",
+   "over15": 85.5,
+   "over25": 65.0,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.sportsmole.co.uk/football/coventry-city/result/bta-brace-helps-coventry-repeat-1999-feat-with-ipswich-beating_610303.html",
+   "fuente_2": "https://www.flashscore.co.uk/match/football/coventry-GOvB22xg/ipswich-thqhB2MB/?mid=4vX7BnAT",
+   "nota": "Thomas-Asante 42' y 88'. Premier League, jornada 13, 1-dic-2026 20:00 (Reino Unido)."
+  },
+  {
+   "hora": "18:20",
+   "liga": "COL",
+   "local": "Bucaramanga",
+   "visita": "Deportivo Cali",
+   "resultado": "4-1",
+   "estado": "terminado",
+   "over15": 65.4,
+   "over25": 37.5,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "goles": 5,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/asi-quedo-la-tabla-del-el-grupo-b-por-los-cuadrangulares-de-liga-betplay-tras-bucaramanga-4-1-cali",
+   "fuente_2": "https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-b-cuadrangulares-fecha-4/",
+   "nota": "OJO: ClaroSports (en vivo) publicó 4-0, pero GolCaracol, Deportes RCN, El Deportivo, Somosfutboleros e Infobae dan 4-1 (Romaña; Batalla x3; Titi Rodríguez para Cali). La diferencia de gol del grupo (Buca -3 -> 0, Cali -1 -> -4) confirma 4-1."
+  },
+  {
+   "hora": "20:30",
+   "liga": "COL",
+   "local": "América de Cali",
+   "visita": "Millonarios",
+   "resultado": "0-1",
+   "estado": "terminado",
+   "over15": 72.6,
+   "over25": 46.0,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-01 05:39 ECU (UTC-5)",
+   "goles": 1,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://eldeportivo.com.co/futbol-colombiano/liga-betplay/posiciones-grupo-b-cuadrangulares-fecha-4/",
+   "fuente_2": "https://www.deportesrcn.com/futbol/liga-betplay/resultados-tabla-de-posiciones-y-cuentas-del-grupo-b-tras-la-fecha-4-de-cuadrangulares-160270",
+   "nota": "Gol de Francisco Chaverra. Pascual Guerrero, 1-dic-2026 20:30 COL."
+  }
+ ],
+ "nota": "Resultados con dos o tres fuentes cada uno. Bucaramanga–Cali: ClaroSports publicó 4-0 en vivo; GolCaracol, Deportes RCN, El Deportivo e Infobae dan 4-1 (y la diferencia de gol del grupo lo confirma): vale 4-1. Pronósticos sellados el 1-dic a las 05:39 ECU, sin modificar."
+}

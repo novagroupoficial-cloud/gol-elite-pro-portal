@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 05:54 ECU",
+ "actualizado": "2026-12-06 05:57 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -36,9 +36,10 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-05"
  ],
- "partidos": 739,
+ "partidos": 782,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -46,36 +47,36 @@
    "partidos": 5
   },
   "GOLES PLATINO": {
-   "aciertos": 46,
-   "partidos": 53
+   "aciertos": 50,
+   "partidos": 58
   },
   "GOLES ESTÁNDAR": {
-   "aciertos": 213,
-   "partidos": 273
+   "aciertos": 230,
+   "partidos": 293
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 313,
-   "partidos": 408
+   "aciertos": 325,
+   "partidos": 426
   }
  },
  "over90": {
-  "aciertos": 51,
-  "partidos": 58,
-  "racha_actual": 0,
+  "aciertos": 55,
+  "partidos": 63,
+  "racha_actual": 2,
   "racha_max": 17
  },
  "over80": {
-  "aciertos": 264,
-  "partidos": 331
+  "aciertos": 285,
+  "partidos": 356
  },
  "over25_senal": {
-  "aciertos": 88,
-  "partidos": 144
+  "aciertos": 93,
+  "partidos": 152
  },
  "partido_del_dia": {
   "aciertos": 27,
-  "dias": 35,
-  "racha_actual": 6,
+  "dias": 36,
+  "racha_actual": 0,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -356,6 +357,14 @@
     "goles": 2,
     "acierto": true,
     "over15": 85.5
+   },
+   {
+    "fecha": "2026-12-05",
+    "partido": "Willem II vs Feyenoord",
+    "resultado": "1-0",
+    "goles": 1,
+    "acierto": false,
+    "over15": 92.4
    }
   ]
  },
@@ -380,57 +389,417 @@
   },
   {
    "franja": "90 a 94 %",
-   "partidos": 53,
-   "aciertos": 46,
-   "prometido": 91.5
+   "partidos": 58,
+   "aciertos": 50,
+   "prometido": 91.4
   },
   {
    "franja": "80 a 89 %",
-   "partidos": 273,
-   "aciertos": 213,
+   "partidos": 293,
+   "aciertos": 230,
    "prometido": 83.8
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 283,
-   "aciertos": 211,
+   "partidos": 296,
+   "aciertos": 219,
    "prometido": 74.8
   },
   {
    "franja": "menos de 70 %",
-   "partidos": 125,
-   "aciertos": 102,
-   "prometido": 63.6
+   "partidos": 130,
+   "aciertos": 106,
+   "prometido": 63.7
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-05",
   "partidos": [
    {
-    "hora": "15:00",
-    "local": "Coventry City",
-    "visita": "Ipswich Town",
-    "over15": 85.5,
-    "resultado": "2-0",
+    "hora": "10:30",
+    "local": "Willem II",
+    "visita": "Feyenoord",
+    "over15": 92.4,
+    "resultado": "1-0",
+    "goles": 1,
+    "acierto": false
+   },
+   {
+    "hora": "14:00",
+    "local": "AZ",
+    "visita": "PSV",
+    "over15": 91.1,
+    "resultado": "1-2",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "RB Leipzig",
+    "visita": "Mainz",
+    "over15": 90.4,
+    "resultado": "1-3",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "Bayer Leverkusen",
+    "visita": "Borussia Monchengladbach",
+    "over15": 89.9,
+    "resultado": "3-1",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "12:45",
+    "local": "Sparta Rotterdam",
+    "visita": "NEC",
+    "over15": 89.5,
+    "resultado": "0-3",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "Freiburg",
+    "visita": "Hoffenheim",
+    "over15": 86.3,
+    "resultado": "1-1",
     "goles": 2,
     "acierto": true
    },
    {
-    "hora": "20:30",
-    "local": "América de Cali",
-    "visita": "Millonarios",
-    "over15": 72.6,
+    "hora": "12:00",
+    "local": "Frosinone",
+    "visita": "Inter",
+    "over15": 85.8,
+    "resultado": "4-4",
+    "goles": 8,
+    "acierto": true
+   },
+   {
+    "hora": "15:00",
+    "local": "Fortuna Sittard",
+    "visita": "PEC Zwolle",
+    "over15": 85.3,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "19:30",
+    "local": "New England Revolution",
+    "visita": "Columbus Crew",
+    "over15": 85.1,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "12:30",
+    "local": "Eintracht Frankfurt",
+    "visita": "Werder Bremen",
+    "over15": 85.0,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "14:45",
+    "local": "Lens",
+    "visita": "Le Havre",
+    "over15": 84.5,
     "resultado": "0-1",
     "goles": 1,
     "acierto": false
    },
    {
-    "hora": "18:20",
-    "local": "Bucaramanga",
-    "visita": "Deportivo Cali",
-    "over15": 65.4,
+    "hora": "09:30",
+    "local": "Union Berlin",
+    "visita": "Hamburger SV",
+    "over15": 84.3,
+    "resultado": "1-2",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "12:30",
+    "local": "Villarreal",
+    "visita": "Real Sociedad",
+    "over15": 84.1,
+    "resultado": "3-1",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "14:45",
+    "local": "Paris FC",
+    "visita": "Le Mans",
+    "over15": 84.0,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "22:00",
+    "local": "Cruz Azul",
+    "visita": "Toluca",
+    "over15": 83.9,
+    "resultado": "2-0",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "09:00",
+    "local": "Monza",
+    "visita": "Como",
+    "over15": 83.7,
+    "resultado": "2-0",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "Augsburg",
+    "visita": "FC Koln",
+    "over15": 83.2,
+    "resultado": "2-0",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "08:00",
+    "local": "Racing de Santander",
+    "visita": "Deportivo La Coruña",
+    "over15": 82.9,
+    "resultado": "1-2",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "07:30",
+    "local": "Chelsea",
+    "visita": "Liverpool",
+    "over15": 82.5,
+    "resultado": "3-0",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "11:15",
+    "local": "Lille",
+    "visita": "Auxerre",
+    "over15": 81.4,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "10:30",
+    "local": "Nacional",
+    "visita": "Benfica",
+    "over15": 80.8,
+    "resultado": "0-4",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "10:00",
+    "local": "Manchester United",
+    "visita": "Coventry City",
+    "over15": 80.7,
+    "resultado": "3-1",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "16:00",
+    "local": "Huachipato",
+    "visita": "Nublense",
+    "over15": 80.7,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "16:00",
+    "local": "Palestino",
+    "visita": "Everton",
+    "over15": 80.7,
+    "resultado": "0-3",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "14:45",
+    "local": "Monaco",
+    "visita": "Angers",
+    "over15": 79.9,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "14:45",
+    "local": "Napoli",
+    "visita": "Lecce",
+    "over15": 79.1,
+    "resultado": "0-1",
+    "goles": 1,
+    "acierto": false
+   },
+   {
+    "hora": "10:00",
+    "local": "Leeds United",
+    "visita": "Ipswich Town",
+    "over15": 78.4,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "15:00",
+    "local": "Brentford",
+    "visita": "Manchester City",
+    "over15": 78.1,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "15:00",
+    "local": "Barcelona",
+    "visita": "Celta de Vigo",
+    "over15": 77.6,
     "resultado": "4-1",
     "goles": 5,
+    "acierto": true
+   },
+   {
+    "hora": "16:00",
+    "local": "La Serena",
+    "visita": "Audax Italiano",
+    "over15": 76.3,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "10:00",
+    "local": "Aston Villa",
+    "visita": "Crystal Palace",
+    "over15": 75.8,
+    "resultado": "3-3",
+    "goles": 6,
+    "acierto": true
+   },
+   {
+    "hora": "16:00",
+    "local": "D. Limache",
+    "visita": "Concepcion",
+    "over15": 74.6,
+    "resultado": "1-0",
+    "goles": 1,
+    "acierto": false
+   },
+   {
+    "hora": "13:00",
+    "local": "Santa Clara",
+    "visita": "FC Porto",
+    "over15": 73.6,
+    "resultado": "2-2",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "10:15",
+    "local": "Rayo Vallecano",
+    "visita": "Levante",
+    "over15": 72.6,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "12:30",
+    "local": "Nottingham Forest",
+    "visita": "Brighton",
+    "over15": 72.3,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "14:45",
+    "local": "Strasbourg",
+    "visita": "Lorient",
+    "over15": 72.2,
+    "resultado": "0-2",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "19:00",
+    "local": "Bucaramanga",
+    "visita": "Millonarios",
+    "over15": 70.9,
+    "resultado": "1-0",
+    "goles": 1,
+    "acierto": false
+   },
+   {
+    "hora": "10:00",
+    "local": "Bournemouth",
+    "visita": "Hull City",
+    "over15": 69.6,
+    "resultado": "0-2",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "16:30",
+    "local": "LDU Quito",
+    "visita": "Independiente del Valle",
+    "over15": 68.4,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "14:00",
+    "local": "Manta",
+    "visita": "Mushuc Runa",
+    "over15": 67.4,
+    "resultado": "3-4",
+    "goles": 7,
+    "acierto": true
+   },
+   {
+    "hora": "16:30",
+    "local": "Aucas",
+    "visita": "Universidad Católica",
+    "over15": 67.0,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "15:30",
+    "local": "Sporting Braga",
+    "visita": "Arouca",
+    "over15": 66.0,
+    "resultado": "3-2",
+    "goles": 5,
+    "acierto": true
+   },
+   {
+    "hora": "19:00",
+    "local": "Deportivo Cali",
+    "visita": "América de Cali",
+    "over15": 62.6,
+    "resultado": "2-2",
+    "goles": 4,
     "acierto": true
    }
   ]

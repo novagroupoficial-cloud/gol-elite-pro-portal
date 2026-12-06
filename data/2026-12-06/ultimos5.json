@@ -1,0 +1,1148 @@
+{
+ "fecha": "2026-12-06",
+ "nota": "Fase de medición Kaizen: no entra al modelo. 'sin dato' = no encontrado en fuente abierta.",
+ "partidos": {
+  "ADO Den Haag|Excelsior": {
+   "local": [
+    {
+     "fecha": "2026-11-29",
+     "rival": "FC Utrecht",
+     "condicion": "casa",
+     "marcador": "3-4",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Ajax",
+     "condicion": "fuera",
+     "marcador": "0-3",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Sparta Rotterdam",
+     "condicion": "casa",
+     "marcador": "3-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "PEC Zwolle",
+     "condicion": "fuera",
+     "marcador": "0-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-10-27",
+     "rival": "Excelsior '31",
+     "condicion": "fuera",
+     "marcador": "1-1 (5-6 en penales)",
+     "competicion": "KNVB Beker"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-01",
+     "rival": "Willem II",
+     "condicion": "fuera",
+     "marcador": "1-1 (perdió en penales)",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Telstar",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Feyenoord",
+     "condicion": "fuera",
+     "marcador": "3-2",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Go Ahead Eagles",
+     "condicion": "casa",
+     "marcador": "0-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "Twente",
+     "condicion": "casa",
+     "marcador": "0-9",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/ado-den-haag-vs-excelsior-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.67,
+   "cuota_under25": 2.15,
+   "casa_cuotas": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/ado-den-haag-vs-excelsior-prediction-06-12-2026/"
+  },
+  "Heerenveen|Cambuur": {
+   "local": [
+    {
+     "fecha": "2026-12-02",
+     "rival": "De Treffers",
+     "condicion": "casa",
+     "marcador": "3-0",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "Fortuna Sittard",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Groningen",
+     "condicion": "fuera",
+     "marcador": "3-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Feyenoord",
+     "condicion": "casa",
+     "marcador": "5-3",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "NEC Nijmegen",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-01",
+     "rival": "RKC Waalwijk",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Sparta Rotterdam",
+     "condicion": "casa",
+     "marcador": "2-2",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "FC Utrecht",
+     "condicion": "fuera",
+     "marcador": "3-2",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "PSV",
+     "condicion": "casa",
+     "marcador": "2-5",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Go Ahead Eagles",
+     "condicion": "casa",
+     "marcador": "4-0",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/heerenveen-vs-cambuur-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.33,
+   "cuota_under25": 3.25,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/heerenveen-vs-cambuur-prediction-lineups-odds-2026-12-06/"
+  },
+  "Ajax|FC Utrecht": {
+   "local": [
+    {
+     "fecha": "2026-12-03",
+     "rival": "FC Den Bosch",
+     "condicion": "casa",
+     "marcador": "5-2",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "Feyenoord",
+     "condicion": "fuera",
+     "marcador": "1-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Thun",
+     "condicion": "casa",
+     "marcador": "4-0",
+     "competicion": "Conference League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "ADO Den Haag",
+     "condicion": "casa",
+     "marcador": "3-0",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Twente",
+     "condicion": "fuera",
+     "marcador": "2-2",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-03",
+     "rival": "Emmen",
+     "condicion": "fuera",
+     "marcador": "5-2",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "ADO Den Haag",
+     "condicion": "fuera",
+     "marcador": "4-3",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Cambuur",
+     "condicion": "casa",
+     "marcador": "2-3",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "NEC Nijmegen",
+     "condicion": "casa",
+     "marcador": "2-3",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "Telstar",
+     "condicion": "fuera",
+     "marcador": "2-4",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/ajax-vs-utrecht-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.27,
+   "cuota_under25": 3.65,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/ajax-vs-utrecht-prediction-lineups-odds-2026-12-06/"
+  },
+  "Go Ahead Eagles|Twente": {
+   "local": [
+    {
+     "fecha": "2026-12-01",
+     "rival": "TOP Oss",
+     "condicion": "casa",
+     "marcador": "3-0",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "PSV",
+     "condicion": "fuera",
+     "marcador": "0-4",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Fortuna Sittard",
+     "condicion": "casa",
+     "marcador": "0-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Excelsior",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Cambuur",
+     "condicion": "fuera",
+     "marcador": "0-4",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-02",
+     "rival": "Fortuna Sittard",
+     "condicion": "fuera",
+     "marcador": "0-1",
+     "competicion": "KNVB Beker"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "NEC Nijmegen",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Freiburg",
+     "condicion": "fuera",
+     "marcador": "1-2",
+     "competicion": "Conference League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Willem II",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "Eredivisie"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Ajax",
+     "condicion": "casa",
+     "marcador": "2-2",
+     "competicion": "Eredivisie"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/go-ahead-eagles-vs-twente-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.36,
+   "cuota_under25": 3.05,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/go-ahead-eagles-vs-twente-prediction-lineups-odds-2026-12-06/"
+  },
+  "Lazio|Atalanta": {
+   "local": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Torino",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Lecce",
+     "condicion": "casa",
+     "marcador": "3-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Napoli",
+     "condicion": "fuera",
+     "marcador": "1-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "Cagliari",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-10-27",
+     "rival": "Sassuolo",
+     "condicion": "fuera",
+     "marcador": "6-2",
+     "competicion": "Serie A"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-30",
+     "rival": "Lecce",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Borac Banja Luka",
+     "condicion": "fuera",
+     "marcador": "3-2",
+     "competicion": "Conference League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Inter",
+     "condicion": "casa",
+     "marcador": "4-4",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Monza",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-05",
+     "rival": "Kairat Almaty",
+     "condicion": "casa",
+     "marcador": "1-1",
+     "competicion": "Conference League"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/lazio-vs-atalanta-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.5,
+   "cuota_under25": 2.5,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/lazio-vs-atalanta-prediction-lineups-odds-2026-12-06/"
+  },
+  "Juventus|Udinese": {
+   "local": [
+    {
+     "fecha": "2026-12-03",
+     "rival": "Sassuolo",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "Coppa Italia"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "Como",
+     "condicion": "fuera",
+     "marcador": "0-3",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Omonia Nicosia",
+     "condicion": "casa",
+     "marcador": "4-1",
+     "competicion": "Europa League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Venezia",
+     "condicion": "casa",
+     "marcador": "4-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Fiorentina",
+     "condicion": "fuera",
+     "marcador": "2-2",
+     "competicion": "Serie A"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-29",
+     "rival": "Fiorentina",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Bologna",
+     "condicion": "fuera",
+     "marcador": "1-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-06",
+     "rival": "Venezia",
+     "condicion": "fuera",
+     "marcador": "1-2",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Roma",
+     "condicion": "casa",
+     "marcador": "2-5",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-10-28",
+     "rival": "Parma",
+     "condicion": "fuera",
+     "marcador": "0-0",
+     "competicion": "Serie A"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/juventus-vs-udinese-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.95,
+   "cuota_under25": 1.82,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/juventus-vs-udinese-prediction-lineups-odds-2026-12-06/"
+  },
+  "AC Milan|Parma": {
+   "local": [
+    {
+     "fecha": "2026-11-30",
+     "rival": "Cagliari",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Olympiacos",
+     "condicion": "fuera",
+     "marcador": "4-2",
+     "competicion": "Europa League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Frosinone",
+     "condicion": "casa",
+     "marcador": "5-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Genoa",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-05",
+     "rival": "Ferencvaros",
+     "condicion": "casa",
+     "marcador": "0-2",
+     "competicion": "Europa League"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Frosinone",
+     "condicion": "fuera",
+     "marcador": "0-3",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Roma",
+     "condicion": "casa",
+     "marcador": "1-5",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Bologna",
+     "condicion": "casa",
+     "marcador": "1-2",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-02",
+     "rival": "Atalanta",
+     "condicion": "fuera",
+     "marcador": "3-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-10-28",
+     "rival": "Udinese",
+     "condicion": "casa",
+     "marcador": "0-0",
+     "competicion": "Serie A"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/ac-milan-vs-parma-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.56,
+   "cuota_under25": 2.38,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/ac-milan-vs-parma-prediction-lineups-odds-2026-12-06/"
+  },
+  "Elversberg|VfB Stuttgart": {
+   "local": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "1. FC Köln",
+     "condicion": "fuera",
+     "marcador": "0-5",
+     "competicion": "Bundesliga"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "SC Freiburg",
+     "condicion": "casa",
+     "marcador": "0-1",
+     "competicion": "Bundesliga"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Borussia Dortmund",
+     "condicion": "fuera",
+     "marcador": "1-2",
+     "competicion": "Bundesliga"
+    },
+    {
+     "fecha": "2026-10-30",
+     "rival": "Mainz 05",
+     "condicion": "casa",
+     "marcador": "4-1",
+     "competicion": "Bundesliga"
+    },
+    {
+     "fecha": "2026-10-27",
+     "rival": "Darmstadt 98",
+     "condicion": "casa",
+     "marcador": "0-2",
+     "competicion": "DFB-Pokal"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-01",
+     "rival": "Dynamo Dresden",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "DFB-Pokal"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Eintracht Frankfurt",
+     "condicion": "casa",
+     "marcador": "2-2",
+     "competicion": "Bundesliga"
+    },
+    {
+     "fecha": "2026-11-25",
+     "rival": "Inter",
+     "condicion": "fuera",
+     "marcador": "0-2",
+     "competicion": "Champions League"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Schalke 04",
+     "condicion": "fuera",
+     "marcador": "0-0",
+     "competicion": "Bundesliga"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Werder Bremen",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Bundesliga"
+    }
+   ],
+   "fuente": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/sv-elversberg",
+   "cuota_over25": 1.36,
+   "cuota_under25": 3.2,
+   "casa_cuotas": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/elversberg-vs-stuttgart-prediction-06-12-2026/"
+  },
+  "Rennes|Brest": {
+   "local": [
+    {
+     "fecha": "2026-11-29",
+     "rival": "Toulouse",
+     "condicion": "fuera",
+     "marcador": "2-3",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "NEC Nijmegen",
+     "condicion": "fuera",
+     "marcador": "1-3",
+     "competicion": "Europa League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Lorient",
+     "condicion": "fuera",
+     "marcador": "1-1",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Lille",
+     "condicion": "casa",
+     "marcador": "1-2",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-04",
+     "rival": "Olympiacos",
+     "condicion": "casa",
+     "marcador": "0-0",
+     "competicion": "Europa League"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-27",
+     "rival": "Paris FC",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Strasbourg",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Lyon",
+     "condicion": "casa",
+     "marcador": "2-0",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-02",
+     "rival": "Lorient",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-10-23",
+     "rival": "Nice",
+     "condicion": "casa",
+     "marcador": "1-2",
+     "competicion": "Ligue 1"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/rennes-vs-brest-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.68,
+   "cuota_under25": 2.14,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/rennes-vs-brest-prediction-lineups-odds-2026-12-06/"
+  },
+  "Marseille|Nice": {
+   "local": [
+    {
+     "fecha": "2026-11-29",
+     "rival": "Auxerre",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Levski Sofia",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Europa League"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Le Mans",
+     "condicion": "casa",
+     "marcador": "2-3",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Lens",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-05",
+     "rival": "Bayer Leverkusen",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Europa League"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Troyes",
+     "condicion": "casa",
+     "marcador": "4-1",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "PSG",
+     "condicion": "casa",
+     "marcador": "2-3",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Angers",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-10-30",
+     "rival": "Rennes",
+     "condicion": "casa",
+     "marcador": "5-2",
+     "competicion": "Ligue 1"
+    },
+    {
+     "fecha": "2026-10-23",
+     "rival": "Brest",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Ligue 1"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/marseille-vs-nice-prediction-lineups-odds-2026-12-06/",
+   "cuota_over25": 1.6,
+   "cuota_under25": 2.28,
+   "casa_cuotas": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/marseille-vs-nice-prediction-lineups-odds-2026-12-06/"
+  },
+  "Charlotte FC|FC Cincinnati": {
+   "local": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Chicago Fire",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "MLS Playoffs R1 J2"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Chicago Fire",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "MLS Playoffs R1 J1"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Inter Miami",
+     "condicion": "fuera",
+     "marcador": "3-3",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Orlando City",
+     "condicion": "casa",
+     "marcador": "4-0",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-28",
+     "rival": "CF Montréal",
+     "condicion": "casa",
+     "marcador": "4-0",
+     "competicion": "MLS"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Nashville SC",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "MLS Playoffs R1 J2"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Nashville SC",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "MLS Playoffs R1 J1"
+    },
+    {
+     "fecha": "2026-11-19",
+     "rival": "Orlando City",
+     "condicion": "fuera",
+     "marcador": "3-1",
+     "competicion": "MLS Playoffs Wild Card"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Nashville SC",
+     "condicion": "casa",
+     "marcador": "0-2",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Philadelphia Union",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "MLS"
+    }
+   ],
+   "fuente": "https://www.vavel.com/en-us/data/charlotte-fc/results/ ; https://www.vavel.com/en-us/data/fc-cincinnati/results/ (localía de fase regular inferida del orden de VAVEL; ESPN la contradice en algunos partidos de Charlotte)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa_cuotas": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "FC Dallas|St Louis City": {
+   "local": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Portland Timbers",
+     "condicion": "fuera",
+     "marcador": "2-2",
+     "competicion": "MLS Playoffs R1 J2 (Dallas avanzó)"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Portland Timbers",
+     "condicion": "casa",
+     "marcador": "3-0",
+     "competicion": "MLS Playoffs R1 J1"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Colorado Rapids",
+     "condicion": "casa",
+     "marcador": "3-1",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Sporting KC",
+     "condicion": "fuera",
+     "marcador": "1-1",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-28",
+     "rival": "Columbus Crew",
+     "condicion": "casa",
+     "marcador": "0-2",
+     "competicion": "MLS"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-03",
+     "rival": "LAFC",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "MLS Playoffs R1 J3"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "LAFC",
+     "condicion": "fuera",
+     "marcador": "1-4",
+     "competicion": "MLS Playoffs R1 J2"
+    },
+    {
+     "fecha": "2026-11-24",
+     "rival": "LAFC",
+     "condicion": "casa",
+     "marcador": "3-2",
+     "competicion": "MLS Playoffs R1 J1"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Houston Dynamo",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "San Diego FC",
+     "condicion": "casa",
+     "marcador": "0-1",
+     "competicion": "MLS"
+    }
+   ],
+   "fuente": "https://www.vavel.com/en-us/data/fc-dallas/results/ ; https://www.sportsmole.co.uk/football/saint-louis-city/2026/fixtures-and-results.html (fechas pueden variar un día por huso horario; La Nación fecha el J1 St. Louis-LAFC el 23-nov)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa_cuotas": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Vancouver Whitecaps|San Jose Earthquakes": {
+   "local": [
+    {
+     "fecha": "2026-11-28",
+     "rival": "Real Salt Lake",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "MLS Playoffs R1 J2"
+    },
+    {
+     "fecha": "2026-11-23",
+     "rival": "Real Salt Lake",
+     "condicion": "casa",
+     "marcador": "2-0",
+     "competicion": "MLS Playoffs R1 J1"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "CF Montréal",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "Seattle Sounders",
+     "condicion": "casa",
+     "marcador": "5-1",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-29",
+     "rival": "San Diego FC",
+     "condicion": "casa",
+     "marcador": "4-1",
+     "competicion": "MLS"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-02",
+     "rival": "Houston Dynamo",
+     "condicion": "casa",
+     "marcador": "3-1",
+     "competicion": "MLS Playoffs R1 J3"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Houston Dynamo",
+     "condicion": "fuera",
+     "marcador": "2-3",
+     "competicion": "MLS Playoffs R1 J2"
+    },
+    {
+     "fecha": "2026-11-24",
+     "rival": "Houston Dynamo",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "MLS Playoffs R1 J1"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Minnesota United",
+     "condicion": "fuera",
+     "marcador": "1-3",
+     "competicion": "MLS"
+    },
+    {
+     "fecha": "2026-10-31",
+     "rival": "Real Salt Lake",
+     "condicion": "casa",
+     "marcador": "2-1",
+     "competicion": "MLS"
+    }
+   ],
+   "fuente": "https://www.vavel.com/en/data/vancouver-whitecaps/results/ ; https://www.vavel.com/en-us/data/san-jose-earthquakes/results/ (La Nación fecha el J1 Vancouver-RSL el 22-nov)",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa_cuotas": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Guadalajara|Monterrey": {
+   "local": [
+    {
+     "fecha": "2026-12-03",
+     "rival": "Monterrey",
+     "condicion": "fuera",
+     "marcador": "0-0",
+     "competicion": "Liga MX semifinal ida"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "Pachuca",
+     "condicion": "casa",
+     "marcador": "4-1",
+     "competicion": "Liga MX cuartos vuelta"
+    },
+    {
+     "fecha": "2026-11-26",
+     "rival": "Pachuca",
+     "condicion": "fuera",
+     "marcador": "1-2",
+     "competicion": "Liga MX cuartos ida"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Cruz Azul",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Liga MX J17"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "sin dato (J16)",
+     "condicion": "sin dato",
+     "marcador": "sin dato",
+     "competicion": "Liga MX J16"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-03",
+     "rival": "Guadalajara",
+     "condicion": "casa",
+     "marcador": "0-0",
+     "competicion": "Liga MX semifinal ida"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "América",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "Liga MX cuartos vuelta"
+    },
+    {
+     "fecha": "2026-11-25",
+     "rival": "América",
+     "condicion": "casa",
+     "marcador": "0-0",
+     "competicion": "Liga MX cuartos ida (fecha aprox., nota publicada el 26-nov)"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Pumas",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "Liga MX J17"
+    },
+    {
+     "fecha": "2026-11-14",
+     "rival": "Querétaro",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Liga MX J16"
+    }
+   ],
+   "fuente": "https://www.publimetro.com.mx/deportes/2026/11/30/chivas-remonta-y-aplasta-a-pachuca-el-guadalajara-avanza-a-semifinales-del-apertura-2026/ ; https://www.tudn.com/futbol/liga-mx/pachuca-vs-guadalajara-liga-mx-ap-2026-11-26 ; https://www.publimetro.com.mx/deportes/2026/11/23/chivas-vence-a-cruz-azul-1-0-y-termina-de-lider-en-el-apertura-2026-de-la-liga-mx/ ; https://www.telemundo.com/deportes/futbol-estelar-liga-mx/america-no-pudo-en-la-ida-de-cuartos-empato-ante-un-monterrey-con-10-h-rcna611414 ; https://www.publimetro.com.mx/deportes/2026/11/29/fracaso-azulcrema-america-queda-eliminado-tras-caer-0-2-ante-monterrey/ ; https://www.telemundo.com/deportes/liga-mx/monterrey-se-mete-a-liguilla-y-pumas-firma-torneo-de-pesadilla-rcna610628 ; https://www.tudn.com/futbol/liga-mx/rayados-se-mete-a-zona-de-liguilla-con-triunfo-clave-en-queretaro",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa_cuotas": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Cobresal|Colo-Colo": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "fuente": "sin dato",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "nota": "cupo de búsqueda web agotado en la rutina"
+  }
+ }
+}

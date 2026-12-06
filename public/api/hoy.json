@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-05",
- "actualizado": "2026-12-05 05:45 ECU (UTC-5)",
+ "fecha": "2026-12-06",
+ "actualizado": "2026-12-06 05:57 ECU (UTC-5)",
  "zona_horaria": "America/Guayaquil (UTC-5)",
  "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
- "fuente_sellada": "data/2026-12-05/pronosticos.json",
+ "fuente_sellada": "data/2026-12-06/pronosticos.json",
  "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
  "orden": "de mayor a menor Over 1.5",
  "resumen_del_dia": {
   "terminados": 0,
-  "total": 43,
+  "total": 39,
   "over15_70": [
    0,
    0
@@ -21,548 +21,288 @@
  },
  "rango_80_90": [
   {
-   "puesto": 4,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "Bayer Leverkusen",
-   "visitante": "Borussia Monchengladbach",
-   "over15": 89.9,
-   "over25": 73.2,
-   "marcador": "2-1",
-   "goles_esperados": 3.8,
-   "categoria": "GOLES PLATINO",
+   "puesto": 3,
+   "hora_ecuador": "08:30",
+   "liga": "Eredivisie",
+   "local": "Go Ahead Eagles",
+   "visitante": "Twente",
+   "over15": 87.7,
+   "over25": 68.9,
+   "marcador": "1-1",
+   "goles_esperados": 3.6,
+   "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 5,
+    "pj": 6,
     "gf": 14,
-    "gc": 5
+    "gc": 9
    },
    "fuera_visitante": {
-    "pj": 6,
-    "gf": 8,
-    "gc": 18
+    "pj": 7,
+    "gf": 19,
+    "gc": 5
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "12:00",
+   "liga": "MLS",
+   "local": "Charlotte FC",
+   "visitante": "FC Cincinnati",
+   "over15": 87.5,
+   "over25": 68.6,
+   "marcador": "2-1",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 17,
+    "gf": 37,
+    "gc": 16
+   },
+   "fuera_visitante": {
+    "pj": 17,
+    "gf": 28,
+    "gc": 43
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 5,
-   "hora_ecuador": "12:45",
+   "hora_ecuador": "06:15",
    "liga": "Eredivisie",
-   "local": "Sparta Rotterdam",
-   "visitante": "NEC",
-   "over15": 89.5,
-   "over25": 72.4,
-   "marcador": "1-2",
-   "goles_esperados": 3.8,
-   "categoria": "GOLES PLATINO",
+   "local": "Heerenveen",
+   "visitante": "Cambuur",
+   "over15": 87.1,
+   "over25": 67.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
     "pj": 7,
-    "gf": 10,
-    "gc": 19
+    "gf": 13,
+    "gc": 8
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 11,
+    "gf": 14,
     "gc": 9
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 6,
-   "hora_ecuador": "09:30",
+   "hora_ecuador": "10:30",
    "liga": "Bundesliga",
-   "local": "Freiburg",
-   "visitante": "Hoffenheim",
-   "over15": 86.3,
-   "over25": 66.5,
-   "marcador": "2-1",
-   "goles_esperados": 3.4,
+   "local": "Elversberg",
+   "visitante": "VfB Stuttgart",
+   "over15": 87.0,
+   "over25": 67.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.5,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 6,
-    "gf": 16,
-    "gc": 7
+    "pj": 5,
+    "gf": 12,
+    "gc": 9
    },
    "fuera_visitante": {
-    "pj": 5,
-    "gf": 5,
+    "pj": 6,
+    "gf": 8,
     "gc": 10
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 7,
-   "hora_ecuador": "12:00",
+   "hora_ecuador": "14:45",
    "liga": "Serie A",
-   "local": "Frosinone",
-   "visitante": "Inter",
-   "over15": 85.8,
-   "over25": 65.5,
+   "local": "AC Milan",
+   "visitante": "Parma",
+   "over15": 85.5,
+   "over25": 65.1,
    "marcador": "1-1",
    "goles_esperados": 3.4,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 7,
-    "gf": 19,
-    "gc": 6
+    "pj": 6,
+    "gf": 18,
+    "gc": 8
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 13,
-    "gc": 10
+    "gf": 5,
+    "gc": 12
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 8,
-   "hora_ecuador": "15:00",
-   "liga": "Eredivisie",
-   "local": "Fortuna Sittard",
-   "visitante": "PEC Zwolle",
-   "over15": 85.3,
-   "over25": 64.7,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 7,
-    "gf": 9,
-    "gc": 13
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 10,
-    "gc": 11
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 9,
-   "hora_ecuador": "19:30",
+   "hora_ecuador": "18:30",
    "liga": "MLS",
-   "local": "New England Revolution",
-   "visitante": "Columbus Crew",
-   "over15": 85.1,
-   "over25": 64.3,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 17,
-    "gf": 31,
-    "gc": 20
-   },
-   "fuera_visitante": {
-    "pj": 17,
-    "gf": 30,
-    "gc": 33
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 10,
-   "hora_ecuador": "12:30",
-   "liga": "Bundesliga",
-   "local": "Eintracht Frankfurt",
-   "visitante": "Werder Bremen",
-   "over15": 85.0,
-   "over25": 64.1,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 5,
-    "gf": 8,
-    "gc": 7
-   },
-   "fuera_visitante": {
-    "pj": 5,
-    "gf": 7,
-    "gc": 10
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 11,
-   "hora_ecuador": "14:45",
-   "liga": "Ligue 1",
-   "local": "Lens",
-   "visitante": "Le Havre",
-   "over15": 84.5,
-   "over25": 63.4,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 11,
-    "gc": 8
-   },
-   "fuera_visitante": {
-    "pj": 5,
-    "gf": 7,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 12,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "Union Berlin",
-   "visitante": "Hamburger SV",
-   "over15": 84.3,
-   "over25": 63.1,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 7,
-    "gc": 12
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 4,
-    "gc": 17
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 13,
-   "hora_ecuador": "12:30",
-   "liga": "LaLiga",
-   "local": "Villarreal",
-   "visitante": "Real Sociedad",
-   "over15": 84.1,
-   "over25": 62.6,
-   "marcador": "1-1",
-   "goles_esperados": 3.2,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 8,
-    "gc": 7
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 15,
-    "gc": 16
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 14,
-   "hora_ecuador": "14:45",
-   "liga": "Ligue 1",
-   "local": "Paris FC",
-   "visitante": "Le Mans",
-   "over15": 84.0,
-   "over25": 62.6,
-   "marcador": "1-1",
-   "goles_esperados": 3.2,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 16,
-    "gc": 5
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 8,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 15,
-   "hora_ecuador": "22:00",
-   "liga": "Liga MX",
-   "local": "Cruz Azul",
-   "visitante": "Toluca",
-   "over15": 83.9,
-   "over25": 62.2,
-   "marcador": "1-1",
-   "goles_esperados": 3.2,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 8,
-    "gf": 19,
-    "gc": 13
-   },
-   "fuera_visitante": {
-    "pj": 9,
-    "gf": 13,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 16,
-   "hora_ecuador": "09:00",
-   "liga": "Serie A",
-   "local": "Monza",
-   "visitante": "Como",
-   "over15": 83.7,
+   "local": "Vancouver Whitecaps",
+   "visitante": "San Jose Earthquakes",
+   "over15": 83.8,
    "over25": 62.1,
    "marcador": "1-1",
    "goles_esperados": 3.2,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
-    "pj": 6,
-    "gf": 12,
-    "gc": 9
+    "pj": 17,
+    "gf": 44,
+    "gc": 16
    },
    "fuera_visitante": {
-    "pj": 7,
-    "gf": 13,
-    "gc": 9
+    "pj": 17,
+    "gf": 27,
+    "gc": 25
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 17,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "Augsburg",
-   "visitante": "FC Koln",
-   "over15": 83.2,
-   "over25": 61.3,
+   "puesto": 9,
+   "hora_ecuador": "14:45",
+   "liga": "Ligue 1",
+   "local": "Marseille",
+   "visitante": "Nice",
+   "over15": 83.1,
+   "over25": 61.1,
    "marcador": "1-1",
    "goles_esperados": 3.2,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
     "pj": 6,
-    "gf": 12,
-    "gc": 8
+    "gf": 15,
+    "gc": 11
    },
    "fuera_visitante": {
     "pj": 5,
-    "gf": 4,
-    "gc": 9
+    "gf": 5,
+    "gc": 7
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 18,
-   "hora_ecuador": "08:00",
-   "liga": "LaLiga",
-   "local": "Racing de Santander",
-   "visitante": "Deportivo La Coruña",
-   "over15": 82.9,
-   "over25": 60.8,
+   "puesto": 10,
+   "hora_ecuador": "16:00",
+   "liga": "Liga de Primera",
+   "local": "Cobresal",
+   "visitante": "Colo-Colo",
+   "over15": 82.3,
+   "over25": 59.7,
    "marcador": "1-1",
    "goles_esperados": 3.1,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
-    "pj": 7,
-    "gf": 14,
-    "gc": 13
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 8,
-    "gc": 11
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 19,
-   "hora_ecuador": "07:30",
-   "liga": "Premier League",
-   "local": "Chelsea",
-   "visitante": "Liverpool",
-   "over15": 82.5,
-   "over25": 60.0,
-   "marcador": "1-1",
-   "goles_esperados": 3.1,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 7,
-    "gf": 16,
-    "gc": 13
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 11,
-    "gc": 5
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 20,
-   "hora_ecuador": "11:15",
-   "liga": "Ligue 1",
-   "local": "Lille",
-   "visitante": "Auxerre",
-   "over15": 81.4,
-   "over25": 58.3,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 7,
-    "gc": 4
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 9,
-    "gc": 19
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 21,
-   "hora_ecuador": "10:30",
-   "liga": "Liga Portugal",
-   "local": "Nacional",
-   "visitante": "Benfica",
-   "over15": 80.8,
-   "over25": 57.4,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 7,
-    "gc": 10
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 20,
-    "gc": 6
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 22,
-   "hora_ecuador": "10:00",
-   "liga": "Premier League",
-   "local": "Manchester United",
-   "visitante": "Coventry City",
-   "over15": 80.7,
-   "over25": 57.4,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 10,
-    "gc": 15
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 3,
-    "gc": 13
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 23,
-   "hora_ecuador": "16:00",
-   "liga": "Liga de Primera",
-   "local": "Huachipato",
-   "visitante": "Nublense",
-   "over15": 80.7,
-   "over25": 57.3,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
     "pj": 14,
-    "gf": 23,
-    "gc": 22
-   },
-   "fuera_visitante": {
-    "pj": 14,
-    "gf": 16,
-    "gc": 24
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 24,
-   "hora_ecuador": "16:00",
-   "liga": "Liga de Primera",
-   "local": "Palestino",
-   "visitante": "Everton",
-   "over15": 80.7,
-   "over25": 57.2,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 14,
-    "gf": 27,
-    "gc": 15
+    "gf": 24,
+    "gc": 21
    },
    "fuera_visitante": {
     "pj": 14,
     "gf": 25,
     "gc": 19
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 11,
+   "hora_ecuador": "15:30",
+   "liga": "MLS",
+   "local": "FC Dallas",
+   "visitante": "St Louis City",
+   "over15": 81.9,
+   "over25": 59.1,
+   "marcador": "1-1",
+   "goles_esperados": 3.1,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 17,
+    "gf": 32,
+    "gc": 23
+   },
+   "fuera_visitante": {
+    "pj": 17,
+    "gf": 23,
+    "gc": 25
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 12,
+   "hora_ecuador": "09:00",
+   "liga": "Serie A",
+   "local": "Lazio",
+   "visitante": "Atalanta",
+   "over15": 81.2,
+   "over25": 58.1,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 6,
+    "gf": 13,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 8,
+    "gc": 10
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 13,
+   "hora_ecuador": "12:00",
+   "liga": "Serie A",
+   "local": "Juventus",
+   "visitante": "Udinese",
+   "over15": 81.0,
+   "over25": 57.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 6,
+    "gf": 11,
+    "gc": 4
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 9,
+    "gc": 12
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   }
@@ -570,573 +310,573 @@
  "todos": [
   {
    "puesto": 1,
-   "hora_ecuador": "10:30",
+   "hora_ecuador": "08:30",
    "liga": "Eredivisie",
-   "local": "Willem II",
-   "visitante": "Feyenoord",
-   "over15": 92.4,
-   "over25": 78.4,
-   "marcador": "1-2",
-   "goles_esperados": 4.2,
+   "local": "Ajax",
+   "visitante": "FC Utrecht",
+   "over15": 90.9,
+   "over25": 75.2,
+   "marcador": "2-1",
+   "goles_esperados": 3.9,
    "categoria": "GOLES PLATINO",
    "senal_over25": "fuerte",
    "casa_local": {
-    "pj": 6,
-    "gf": 5,
-    "gc": 17
+    "pj": 7,
+    "gf": 15,
+    "gc": 9
    },
    "fuera_visitante": {
     "pj": 7,
-    "gf": 24,
-    "gc": 12
+    "gf": 14,
+    "gc": 19
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 2,
-   "hora_ecuador": "14:00",
+   "hora_ecuador": "10:45",
    "liga": "Eredivisie",
-   "local": "AZ",
-   "visitante": "PSV",
-   "over15": 91.1,
-   "over25": 75.5,
+   "local": "ADO Den Haag",
+   "visitante": "Excelsior",
+   "over15": 90.7,
+   "over25": 74.7,
    "marcador": "1-1",
-   "goles_esperados": 4.0,
+   "goles_esperados": 3.9,
    "categoria": "GOLES PLATINO",
-   "senal_over25": "fuerte",
+   "senal_over25": "moderada",
    "casa_local": {
-    "pj": 6,
-    "gf": 13,
-    "gc": 8
+    "pj": 7,
+    "gf": 14,
+    "gc": 17
    },
    "fuera_visitante": {
     "pj": 7,
-    "gf": 23,
+    "gf": 14,
     "gc": 11
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 3,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "RB Leipzig",
-   "visitante": "Mainz",
-   "over15": 90.4,
-   "over25": 74.3,
-   "marcador": "2-1",
-   "goles_esperados": 3.9,
-   "categoria": "GOLES PLATINO",
+   "hora_ecuador": "08:30",
+   "liga": "Eredivisie",
+   "local": "Go Ahead Eagles",
+   "visitante": "Twente",
+   "over15": 87.7,
+   "over25": 68.9,
+   "marcador": "1-1",
+   "goles_esperados": 3.6,
+   "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 5,
-    "gf": 23,
-    "gc": 2
+    "pj": 6,
+    "gf": 14,
+    "gc": 9
    },
    "fuera_visitante": {
-    "pj": 5,
-    "gf": 12,
-    "gc": 10
+    "pj": 7,
+    "gf": 19,
+    "gc": 5
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 4,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "Bayer Leverkusen",
-   "visitante": "Borussia Monchengladbach",
-   "over15": 89.9,
-   "over25": 73.2,
+   "hora_ecuador": "12:00",
+   "liga": "MLS",
+   "local": "Charlotte FC",
+   "visitante": "FC Cincinnati",
+   "over15": 87.5,
+   "over25": 68.6,
    "marcador": "2-1",
-   "goles_esperados": 3.8,
-   "categoria": "GOLES PLATINO",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 5,
-    "gf": 14,
-    "gc": 5
+    "pj": 17,
+    "gf": 37,
+    "gc": 16
    },
    "fuera_visitante": {
-    "pj": 6,
-    "gf": 8,
-    "gc": 18
+    "pj": 17,
+    "gf": 28,
+    "gc": 43
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 5,
-   "hora_ecuador": "12:45",
+   "hora_ecuador": "06:15",
    "liga": "Eredivisie",
-   "local": "Sparta Rotterdam",
-   "visitante": "NEC",
-   "over15": 89.5,
-   "over25": 72.4,
-   "marcador": "1-2",
-   "goles_esperados": 3.8,
-   "categoria": "GOLES PLATINO",
+   "local": "Heerenveen",
+   "visitante": "Cambuur",
+   "over15": 87.1,
+   "over25": 67.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
     "pj": 7,
-    "gf": 10,
-    "gc": 19
+    "gf": 13,
+    "gc": 8
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 11,
+    "gf": 14,
     "gc": 9
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 6,
-   "hora_ecuador": "09:30",
+   "hora_ecuador": "10:30",
    "liga": "Bundesliga",
-   "local": "Freiburg",
-   "visitante": "Hoffenheim",
-   "over15": 86.3,
-   "over25": 66.5,
-   "marcador": "2-1",
-   "goles_esperados": 3.4,
+   "local": "Elversberg",
+   "visitante": "VfB Stuttgart",
+   "over15": 87.0,
+   "over25": 67.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.5,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 6,
-    "gf": 16,
-    "gc": 7
+    "pj": 5,
+    "gf": 12,
+    "gc": 9
    },
    "fuera_visitante": {
-    "pj": 5,
-    "gf": 5,
+    "pj": 6,
+    "gf": 8,
     "gc": 10
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 7,
-   "hora_ecuador": "12:00",
+   "hora_ecuador": "14:45",
    "liga": "Serie A",
-   "local": "Frosinone",
-   "visitante": "Inter",
-   "over15": 85.8,
-   "over25": 65.5,
+   "local": "AC Milan",
+   "visitante": "Parma",
+   "over15": 85.5,
+   "over25": 65.1,
    "marcador": "1-1",
    "goles_esperados": 3.4,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "moderada",
    "casa_local": {
-    "pj": 7,
-    "gf": 19,
-    "gc": 6
+    "pj": 6,
+    "gf": 18,
+    "gc": 8
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 13,
-    "gc": 10
+    "gf": 5,
+    "gc": 12
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 8,
-   "hora_ecuador": "15:00",
-   "liga": "Eredivisie",
-   "local": "Fortuna Sittard",
-   "visitante": "PEC Zwolle",
-   "over15": 85.3,
-   "over25": 64.7,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 7,
-    "gf": 9,
-    "gc": 13
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 10,
-    "gc": 11
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 9,
-   "hora_ecuador": "19:30",
+   "hora_ecuador": "18:30",
    "liga": "MLS",
-   "local": "New England Revolution",
-   "visitante": "Columbus Crew",
-   "over15": 85.1,
-   "over25": 64.3,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 17,
-    "gf": 31,
-    "gc": 20
-   },
-   "fuera_visitante": {
-    "pj": 17,
-    "gf": 30,
-    "gc": 33
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 10,
-   "hora_ecuador": "12:30",
-   "liga": "Bundesliga",
-   "local": "Eintracht Frankfurt",
-   "visitante": "Werder Bremen",
-   "over15": 85.0,
-   "over25": 64.1,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 5,
-    "gf": 8,
-    "gc": 7
-   },
-   "fuera_visitante": {
-    "pj": 5,
-    "gf": 7,
-    "gc": 10
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 11,
-   "hora_ecuador": "14:45",
-   "liga": "Ligue 1",
-   "local": "Lens",
-   "visitante": "Le Havre",
-   "over15": 84.5,
-   "over25": 63.4,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 11,
-    "gc": 8
-   },
-   "fuera_visitante": {
-    "pj": 5,
-    "gf": 7,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 12,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "Union Berlin",
-   "visitante": "Hamburger SV",
-   "over15": 84.3,
-   "over25": 63.1,
-   "marcador": "1-1",
-   "goles_esperados": 3.3,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 7,
-    "gc": 12
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 4,
-    "gc": 17
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 13,
-   "hora_ecuador": "12:30",
-   "liga": "LaLiga",
-   "local": "Villarreal",
-   "visitante": "Real Sociedad",
-   "over15": 84.1,
-   "over25": 62.6,
-   "marcador": "1-1",
-   "goles_esperados": 3.2,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 8,
-    "gc": 7
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 15,
-    "gc": 16
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 14,
-   "hora_ecuador": "14:45",
-   "liga": "Ligue 1",
-   "local": "Paris FC",
-   "visitante": "Le Mans",
-   "over15": 84.0,
-   "over25": 62.6,
-   "marcador": "1-1",
-   "goles_esperados": 3.2,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 6,
-    "gf": 16,
-    "gc": 5
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 8,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 15,
-   "hora_ecuador": "22:00",
-   "liga": "Liga MX",
-   "local": "Cruz Azul",
-   "visitante": "Toluca",
-   "over15": 83.9,
-   "over25": 62.2,
-   "marcador": "1-1",
-   "goles_esperados": 3.2,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 8,
-    "gf": 19,
-    "gc": 13
-   },
-   "fuera_visitante": {
-    "pj": 9,
-    "gf": 13,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 16,
-   "hora_ecuador": "09:00",
-   "liga": "Serie A",
-   "local": "Monza",
-   "visitante": "Como",
-   "over15": 83.7,
+   "local": "Vancouver Whitecaps",
+   "visitante": "San Jose Earthquakes",
+   "over15": 83.8,
    "over25": 62.1,
    "marcador": "1-1",
    "goles_esperados": 3.2,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
-    "pj": 6,
-    "gf": 12,
-    "gc": 9
+    "pj": 17,
+    "gf": 44,
+    "gc": 16
    },
    "fuera_visitante": {
-    "pj": 7,
-    "gf": 13,
-    "gc": 9
+    "pj": 17,
+    "gf": 27,
+    "gc": 25
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 17,
-   "hora_ecuador": "09:30",
-   "liga": "Bundesliga",
-   "local": "Augsburg",
-   "visitante": "FC Koln",
-   "over15": 83.2,
-   "over25": 61.3,
+   "puesto": 9,
+   "hora_ecuador": "14:45",
+   "liga": "Ligue 1",
+   "local": "Marseille",
+   "visitante": "Nice",
+   "over15": 83.1,
+   "over25": 61.1,
    "marcador": "1-1",
    "goles_esperados": 3.2,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
     "pj": 6,
-    "gf": 12,
-    "gc": 8
+    "gf": 15,
+    "gc": 11
    },
    "fuera_visitante": {
     "pj": 5,
-    "gf": 4,
-    "gc": 9
+    "gf": 5,
+    "gc": 7
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 18,
-   "hora_ecuador": "08:00",
-   "liga": "LaLiga",
-   "local": "Racing de Santander",
-   "visitante": "Deportivo La Coruña",
-   "over15": 82.9,
-   "over25": 60.8,
+   "puesto": 10,
+   "hora_ecuador": "16:00",
+   "liga": "Liga de Primera",
+   "local": "Cobresal",
+   "visitante": "Colo-Colo",
+   "over15": 82.3,
+   "over25": 59.7,
    "marcador": "1-1",
    "goles_esperados": 3.1,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
-    "pj": 7,
-    "gf": 14,
-    "gc": 13
+    "pj": 14,
+    "gf": 24,
+    "gc": 21
    },
    "fuera_visitante": {
-    "pj": 7,
-    "gf": 8,
-    "gc": 11
+    "pj": 14,
+    "gf": 25,
+    "gc": 19
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 19,
-   "hora_ecuador": "07:30",
-   "liga": "Premier League",
-   "local": "Chelsea",
-   "visitante": "Liverpool",
-   "over15": 82.5,
-   "over25": 60.0,
+   "puesto": 11,
+   "hora_ecuador": "15:30",
+   "liga": "MLS",
+   "local": "FC Dallas",
+   "visitante": "St Louis City",
+   "over15": 81.9,
+   "over25": 59.1,
    "marcador": "1-1",
    "goles_esperados": 3.1,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
-    "pj": 7,
-    "gf": 16,
-    "gc": 13
+    "pj": 17,
+    "gf": 32,
+    "gc": 23
    },
    "fuera_visitante": {
-    "pj": 6,
-    "gf": 11,
-    "gc": 5
+    "pj": 17,
+    "gf": 23,
+    "gc": 25
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 20,
-   "hora_ecuador": "11:15",
-   "liga": "Ligue 1",
-   "local": "Lille",
-   "visitante": "Auxerre",
-   "over15": 81.4,
-   "over25": 58.3,
+   "puesto": 12,
+   "hora_ecuador": "09:00",
+   "liga": "Serie A",
+   "local": "Lazio",
+   "visitante": "Atalanta",
+   "over15": 81.2,
+   "over25": 58.1,
    "marcador": "1-1",
    "goles_esperados": 3.0,
    "categoria": "GOLES ESTÁNDAR",
    "senal_over25": "informativa",
    "casa_local": {
     "pj": 6,
-    "gf": 7,
+    "gf": 13,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 8,
+    "gc": 10
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 13,
+   "hora_ecuador": "12:00",
+   "liga": "Serie A",
+   "local": "Juventus",
+   "visitante": "Udinese",
+   "over15": 81.0,
+   "over25": 57.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 6,
+    "gf": 11,
     "gc": 4
    },
    "fuera_visitante": {
     "pj": 6,
     "gf": 9,
-    "gc": 19
+    "gc": 12
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 14,
+   "hora_ecuador": "11:15",
+   "liga": "Ligue 1",
+   "local": "Rennes",
+   "visitante": "Brest",
+   "over15": 79.8,
+   "over25": 55.9,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 6,
+    "gf": 14,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 9,
+    "gc": 6
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 15,
+   "hora_ecuador": "21:07",
+   "liga": "Liga MX",
+   "local": "Guadalajara",
+   "visitante": "Monterrey",
+   "over15": 79.5,
+   "over25": 55.5,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 16,
+    "gc": 9
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 13,
+    "gc": 14
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 16,
+   "hora_ecuador": "09:00",
+   "liga": "Premier League",
+   "local": "Newcastle",
+   "visitante": "Sunderland",
+   "over15": 79.3,
+   "over25": 55.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 10,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 7,
+    "gc": 15
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 17,
+   "hora_ecuador": "10:15",
+   "liga": "LaLiga",
+   "local": "Athletic Club",
+   "visitante": "Real Madrid",
+   "over15": 77.2,
+   "over25": 52.1,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 11,
+    "gc": 6
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 18,
+    "gc": 7
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 18,
+   "hora_ecuador": "16:00",
+   "liga": "Liga de Primera",
+   "local": "U. de Chile",
+   "visitante": "Union La Calera",
+   "over15": 76.9,
+   "over25": 51.9,
+   "marcador": "2-0",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 14,
+    "gf": 33,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 14,
+    "gf": 7,
+    "gc": 25
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 19,
+   "hora_ecuador": "10:30",
+   "liga": "Liga Portugal",
+   "local": "Estrela Amadora",
+   "visitante": "Gil Vicente",
+   "over15": 76.6,
+   "over25": 51.3,
+   "marcador": "1-1",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 6,
+    "gf": 8,
+    "gc": 12
+   },
+   "fuera_visitante": {
+    "pj": 5,
+    "gf": 6,
+    "gc": 5
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 20,
+   "hora_ecuador": "15:00",
+   "liga": "LaLiga",
+   "local": "Atlético de Madrid",
+   "visitante": "Real Betis",
+   "over15": 76.6,
+   "over25": 51.3,
+   "marcador": "1-1",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 6,
+    "gf": 12,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 9,
+    "gc": 8
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 21,
-   "hora_ecuador": "10:30",
-   "liga": "Liga Portugal",
-   "local": "Nacional",
-   "visitante": "Benfica",
-   "over15": 80.8,
-   "over25": 57.4,
+   "hora_ecuador": "16:00",
+   "liga": "Liga de Primera",
+   "local": "U. Concepcion",
+   "visitante": "U. Catolica",
+   "over15": 76.2,
+   "over25": 50.8,
    "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 6,
-    "gf": 7,
-    "gc": 10
+    "pj": 14,
+    "gf": 13,
+    "gc": 18
    },
    "fuera_visitante": {
-    "pj": 6,
-    "gf": 20,
-    "gc": 6
+    "pj": 14,
+    "gf": 22,
+    "gc": 23
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
    "puesto": 22,
-   "hora_ecuador": "10:00",
-   "liga": "Premier League",
-   "local": "Manchester United",
-   "visitante": "Coventry City",
-   "over15": 80.7,
-   "over25": 57.4,
+   "hora_ecuador": "06:30",
+   "liga": "Serie A",
+   "local": "Genoa",
+   "visitante": "Torino",
+   "over15": 76.0,
+   "over25": 50.5,
    "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 6,
-    "gf": 10,
-    "gc": 15
+    "pj": 7,
+    "gf": 8,
+    "gc": 10
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 3,
-    "gc": 13
+    "gf": 7,
+    "gc": 7
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
@@ -1144,242 +884,8 @@
    "puesto": 23,
    "hora_ecuador": "16:00",
    "liga": "Liga de Primera",
-   "local": "Huachipato",
-   "visitante": "Nublense",
-   "over15": 80.7,
-   "over25": 57.3,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 14,
-    "gf": 23,
-    "gc": 22
-   },
-   "fuera_visitante": {
-    "pj": 14,
-    "gf": 16,
-    "gc": 24
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 24,
-   "hora_ecuador": "16:00",
-   "liga": "Liga de Primera",
-   "local": "Palestino",
-   "visitante": "Everton",
-   "over15": 80.7,
-   "over25": 57.2,
-   "marcador": "1-1",
-   "goles_esperados": 3.0,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 14,
-    "gf": 27,
-    "gc": 15
-   },
-   "fuera_visitante": {
-    "pj": 14,
-    "gf": 25,
-    "gc": 19
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 25,
-   "hora_ecuador": "14:45",
-   "liga": "Ligue 1",
-   "local": "Monaco",
-   "visitante": "Angers",
-   "over15": 79.9,
-   "over25": 56.1,
-   "marcador": "1-1",
-   "goles_esperados": 2.9,
-   "categoria": "GOLES ESTÁNDAR",
-   "senal_over25": "informativa",
-   "casa_local": {
-    "pj": 5,
-    "gf": 8,
-    "gc": 5
-   },
-   "fuera_visitante": {
-    "pj": 5,
-    "gf": 4,
-    "gc": 12
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 26,
-   "hora_ecuador": "14:45",
-   "liga": "Serie A",
-   "local": "Napoli",
-   "visitante": "Lecce",
-   "over15": 79.1,
-   "over25": 54.9,
-   "marcador": "1-1",
-   "goles_esperados": 2.9,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 6,
-    "gf": 10,
-    "gc": 6
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 7,
-    "gc": 13
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 27,
-   "hora_ecuador": "10:00",
-   "liga": "Premier League",
-   "local": "Leeds United",
-   "visitante": "Ipswich Town",
-   "over15": 78.4,
-   "over25": 54.0,
-   "marcador": "1-1",
-   "goles_esperados": 2.8,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 6,
-    "gf": 10,
-    "gc": 3
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 9,
-    "gc": 17
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 28,
-   "hora_ecuador": "15:00",
-   "liga": "Premier League",
-   "local": "Brentford",
-   "visitante": "Manchester City",
-   "over15": 78.1,
-   "over25": 53.4,
-   "marcador": "1-1",
-   "goles_esperados": 2.8,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 7,
-    "gf": 15,
-    "gc": 4
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 12,
-    "gc": 8
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 29,
-   "hora_ecuador": "15:00",
-   "liga": "LaLiga",
-   "local": "Barcelona",
-   "visitante": "Celta de Vigo",
-   "over15": 77.6,
-   "over25": 52.8,
-   "marcador": "1-1",
-   "goles_esperados": 2.8,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 8,
-    "gf": 29,
-    "gc": 10
-   },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 2,
-    "gc": 6
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 30,
-   "hora_ecuador": "16:00",
-   "liga": "Liga de Primera",
-   "local": "La Serena",
-   "visitante": "Audax Italiano",
-   "over15": 76.3,
-   "over25": 51.0,
-   "marcador": "1-1",
-   "goles_esperados": 2.7,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 14,
-    "gf": 23,
-    "gc": 19
-   },
-   "fuera_visitante": {
-    "pj": 14,
-    "gf": 10,
-    "gc": 24
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 31,
-   "hora_ecuador": "10:00",
-   "liga": "Premier League",
-   "local": "Aston Villa",
-   "visitante": "Crystal Palace",
-   "over15": 75.8,
-   "over25": 50.3,
-   "marcador": "1-1",
-   "goles_esperados": 2.7,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 7,
-    "gf": 8,
-    "gc": 8
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 6,
-    "gc": 16
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 32,
-   "hora_ecuador": "16:00",
-   "liga": "Liga de Primera",
-   "local": "D. Limache",
-   "visitante": "Concepcion",
+   "local": "OHiggins",
+   "visitante": "Coquimbo Unido",
    "over15": 74.6,
    "over25": 48.6,
    "marcador": "1-1",
@@ -1388,128 +894,154 @@
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 14,
-    "gf": 28,
-    "gc": 17
+    "gf": 13,
+    "gc": 16
    },
    "fuera_visitante": {
     "pj": 14,
-    "gf": 12,
-    "gc": 16
+    "gf": 20,
+    "gc": 24
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 33,
-   "hora_ecuador": "13:00",
-   "liga": "Liga Portugal",
-   "local": "Santa Clara",
-   "visitante": "FC Porto",
-   "over15": 73.6,
-   "over25": 47.3,
+   "puesto": 24,
+   "hora_ecuador": "09:00",
+   "liga": "Ligue 1",
+   "local": "Troyes",
+   "visitante": "Lyon",
+   "over15": 74.5,
+   "over25": 48.4,
    "marcador": "1-1",
    "goles_esperados": 2.6,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 6,
-    "gf": 9,
+    "gf": 8,
+    "gc": 12
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 4,
     "gc": 6
    },
-   "fuera_visitante": {
-    "pj": 6,
-    "gf": 14,
-    "gc": 3
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 34,
-   "hora_ecuador": "10:15",
-   "liga": "LaLiga",
-   "local": "Rayo Vallecano",
-   "visitante": "Levante",
-   "over15": 72.6,
-   "over25": 46.0,
+   "puesto": 25,
+   "hora_ecuador": "10:30",
+   "liga": "Liga Portugal",
+   "local": "Rio Ave",
+   "visitante": "Casa Pia",
+   "over15": 73.8,
+   "over25": 47.6,
    "marcador": "1-1",
-   "goles_esperados": 2.5,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 6,
-    "gf": 9,
-    "gc": 8
-   },
-   "fuera_visitante": {
-    "pj": 7,
-    "gf": 3,
-    "gc": 9
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 35,
-   "hora_ecuador": "12:30",
-   "liga": "Premier League",
-   "local": "Nottingham Forest",
-   "visitante": "Brighton",
-   "over15": 72.3,
-   "over25": 45.7,
-   "marcador": "1-1",
-   "goles_esperados": 2.5,
+   "goles_esperados": 2.6,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 6,
     "gf": 6,
-    "gc": 6
+    "gc": 16
    },
    "fuera_visitante": {
-    "pj": 7,
-    "gf": 11,
-    "gc": 8
+    "pj": 6,
+    "gf": 5,
+    "gc": 5
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 36,
-   "hora_ecuador": "14:45",
-   "liga": "Ligue 1",
-   "local": "Strasbourg",
-   "visitante": "Lorient",
+   "puesto": 26,
+   "hora_ecuador": "14:00",
+   "liga": "LigaPro",
+   "local": "Técnico Universitario",
+   "visitante": "Orense",
+   "over15": 72.4,
+   "over25": 45.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 19,
+    "gf": 25,
+    "gc": 24
+   },
+   "fuera_visitante": {
+    "pj": 19,
+    "gf": 18,
+    "gc": 30
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 27,
+   "hora_ecuador": "15:30",
+   "liga": "Liga Portugal",
+   "local": "Famalicao",
+   "visitante": "Academico Viseu",
    "over15": 72.2,
-   "over25": 45.4,
+   "over25": 45.5,
    "marcador": "1-1",
    "goles_esperados": 2.5,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 5,
-    "gf": 9,
+    "gf": 4,
     "gc": 7
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 4,
-    "gc": 4
+    "gf": 9,
+    "gc": 6
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 37,
-   "hora_ecuador": "19:00",
+   "puesto": 28,
+   "hora_ecuador": "18:30",
    "liga": "Liga BetPlay",
-   "local": "Bucaramanga",
-   "visitante": "Millonarios",
+   "local": "Independiente Medellín",
+   "visitante": "Atlético Nacional",
+   "over15": 71.4,
+   "over25": 44.5,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 11,
+    "gf": 14,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 11,
+    "gf": 19,
+    "gc": 11
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 29,
+   "hora_ecuador": "08:30",
+   "liga": "Bundesliga",
+   "local": "Schalke 04",
+   "visitante": "Borussia Dortmund",
    "over15": 70.9,
    "over25": 43.9,
    "marcador": "1-1",
@@ -1517,103 +1049,207 @@
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 12,
-    "gf": 20,
-    "gc": 12
+    "pj": 5,
+    "gf": 0,
+    "gc": 3
    },
    "fuera_visitante": {
-    "pj": 12,
-    "gf": 15,
-    "gc": 12
+    "pj": 5,
+    "gf": 7,
+    "gc": 4
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 38,
-   "hora_ecuador": "10:00",
-   "liga": "Premier League",
-   "local": "Bournemouth",
-   "visitante": "Hull City",
-   "over15": 69.6,
-   "over25": 42.3,
+   "puesto": 30,
+   "hora_ecuador": "12:30",
+   "liga": "LaLiga",
+   "local": "Getafe",
+   "visitante": "Valencia",
+   "over15": 70.5,
+   "over25": 43.5,
    "marcador": "1-1",
    "goles_esperados": 2.4,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 7,
-    "gf": 9,
-    "gc": 4
+    "gf": 8,
+    "gc": 7
    },
    "fuera_visitante": {
     "pj": 6,
-    "gf": 7,
-    "gc": 8
+    "gf": 6,
+    "gc": 6
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 39,
+   "puesto": 31,
+   "hora_ecuador": "20:00",
+   "liga": "Liga Profesional",
+   "local": "Rosario Central",
+   "visitante": "Boca Juniors",
+   "over15": 70.3,
+   "over25": 43.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.4,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 12,
+    "gc": 4
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 11
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 32,
+   "hora_ecuador": "11:30",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visitante": "Arsenal",
+   "over15": 70.2,
+   "over25": 43.0,
+   "marcador": "1-1",
+   "goles_esperados": 2.4,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 10,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 6
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 33,
+   "hora_ecuador": "13:00",
+   "liga": "Liga Portugal",
+   "local": "Estoril",
+   "visitante": "Guimaraes",
+   "over15": 69.2,
+   "over25": 41.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.4,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 5,
+    "gf": 3,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 5,
+    "gf": 3,
+    "gc": 8
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 34,
+   "hora_ecuador": "08:00",
+   "liga": "LaLiga",
+   "local": "Osasuna",
+   "visitante": "Elche",
+   "over15": 68.2,
+   "over25": 40.6,
+   "marcador": "1-1",
+   "goles_esperados": 2.3,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 6,
+    "gc": 4
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 11,
+    "gc": 7
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 35,
+   "hora_ecuador": "09:00",
+   "liga": "Premier League",
+   "local": "Everton",
+   "visitante": "Fulham",
+   "over15": 67.6,
+   "over25": 39.9,
+   "marcador": "1-1",
+   "goles_esperados": 2.3,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 6,
+    "gf": 9,
+    "gc": 6
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 5,
+    "gc": 6
+   },
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 36,
    "hora_ecuador": "16:30",
    "liga": "LigaPro",
-   "local": "LDU Quito",
-   "visitante": "Independiente del Valle",
-   "over15": 68.4,
-   "over25": 40.9,
+   "local": "Barcelona SC",
+   "visitante": "Macará",
+   "over15": 67.6,
+   "over25": 39.9,
    "marcador": "1-1",
    "goles_esperados": 2.3,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 19,
-    "gf": 18,
+    "gf": 26,
     "gc": 16
    },
    "fuera_visitante": {
     "pj": 19,
-    "gf": 43,
-    "gc": 23
+    "gf": 24,
+    "gc": 21
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 40,
+   "puesto": 37,
    "hora_ecuador": "14:00",
    "liga": "LigaPro",
-   "local": "Manta",
-   "visitante": "Mushuc Runa",
-   "over15": 67.4,
-   "over25": 39.8,
-   "marcador": "1-1",
-   "goles_esperados": 2.3,
-   "categoria": "GOLES OPTIMISTAS",
-   "senal_over25": "sin señal",
-   "casa_local": {
-    "pj": 19,
-    "gf": 12,
-    "gc": 19
-   },
-   "fuera_visitante": {
-    "pj": 19,
-    "gf": 25,
-    "gc": 33
-   },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
-   "estado": "por jugar",
-   "resultado": null
-  },
-  {
-   "puesto": 41,
-   "hora_ecuador": "16:30",
-   "liga": "LigaPro",
-   "local": "Aucas",
-   "visitante": "Universidad Católica",
+   "local": "Deportivo Cuenca",
+   "visitante": "Delfín",
    "over15": 67.0,
    "over25": 39.3,
    "marcador": "1-1",
@@ -1623,66 +1259,66 @@
    "casa_local": {
     "pj": 19,
     "gf": 23,
-    "gc": 27
+    "gc": 20
    },
    "fuera_visitante": {
     "pj": 19,
-    "gf": 18,
-    "gc": 18
+    "gf": 13,
+    "gc": 30
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 42,
-   "hora_ecuador": "15:30",
-   "liga": "Liga Portugal",
-   "local": "Sporting Braga",
-   "visitante": "Arouca",
-   "over15": 66.0,
-   "over25": 38.2,
+   "puesto": 38,
+   "hora_ecuador": "18:30",
+   "liga": "Liga BetPlay",
+   "local": "Once Caldas",
+   "visitante": "Santa Fe",
+   "over15": 65.1,
+   "over25": 37.2,
    "marcador": "1-1",
    "goles_esperados": 2.2,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 5,
-    "gf": 7,
-    "gc": 5
+    "pj": 11,
+    "gf": 14,
+    "gc": 9
    },
    "fuera_visitante": {
-    "pj": 6,
-    "gf": 4,
-    "gc": 5
+    "pj": 11,
+    "gf": 12,
+    "gc": 11
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   },
   {
-   "puesto": 43,
-   "hora_ecuador": "19:00",
-   "liga": "Liga BetPlay",
-   "local": "Deportivo Cali",
-   "visitante": "América de Cali",
-   "over15": 62.6,
-   "over25": 34.5,
+   "puesto": 39,
+   "hora_ecuador": "17:00",
+   "liga": "Liga Profesional",
+   "local": "River Plate",
+   "visitante": "Independiente",
+   "over15": 62.4,
+   "over25": 34.3,
    "marcador": "1-1",
    "goles_esperados": 2.1,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
-    "pj": 11,
-    "gf": 18,
+    "pj": 8,
+    "gf": 10,
     "gc": 7
    },
    "fuera_visitante": {
-    "pj": 11,
-    "gf": 13,
-    "gc": 7
+    "pj": 8,
+    "gf": 10,
+    "gc": 5
    },
-   "sellado": "2026-12-05 05:42 ECU (UTC-5)",
+   "sellado": "2026-12-06 05:37 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   }

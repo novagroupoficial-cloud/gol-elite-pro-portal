@@ -1768,3 +1768,142 @@ LLEGAN={
   "Fuente: Sports Mole y tablas oficiales de la liga"
  ]
 }
+
+
+# titular (en español), medio, url — domingo 6-dic-2026 (rutina diaria). Previas abiertas recopiladas el 6-dic (publicadas entre el 30-nov y el 5-dic, algunas actualizadas después); titulares redactados en español a partir de cada medio.
+LINK={
+ 'Heerenveen|Cambuur':('Heerenveen suma seis victorias seguidas en liga y recibe al Cambuur en el derbi frisón', 'Sports Mole', 'https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-cambuur-prediction-team-news-lineups_610499.html'),
+ 'Genoa|Torino':('Genoa y Torino llegan con dos derrotas seguidas; el Toro solo sumó 1 de sus últimos 15 puntos', 'Sports Mole', 'https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-torino-prediction-team-news-lineups_610502.html'),
+ 'Osasuna|Elche':('Osasuna (12º, 16 pts) recibe a un Elche 19º con 11 puntos y sin Thomas Lemar', 'Sports Mole', 'https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-elche-prediction-team-news-lineups_610561.html'),
+ 'Schalke 04|Borussia Dortmund':('Derbi del Ruhr: el líder Dortmund (24 pts) visita a un Schalke 16º con solo 7 puntos', 'Sports Mole', 'https://www.sportsmole.co.uk/football/schalke-04/bundesliga-title-race/preview/schalke-vs-dortmund-prediction-team-news-lineups_610545.html'),
+ 'Ajax|FC Utrecht':('Ajax, sin Ter Stegen, recibe a un Utrecht que no pierde ante él en sus últimos cuatro duelos de liga', 'Sports Mole', 'https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html'),
+ 'Go Ahead Eagles|Twente':('Twente, segundo con 30 puntos y Weghorst en racha, visita a Go Ahead Eagles tras dos derrotas de liga', 'Sportsgambler', 'https://www.sportsgambler.com/betting-tips/football/go-ahead-eagles-vs-twente-prediction-lineups-odds-2026-12-06/'),
+ 'Everton|Fulham':('Everton suma tres sin ganar y el Fulham seis; los toffees, sin Tarkowski por sanción', 'Sports Mole', 'https://www.sportsmole.co.uk/football/everton/preview/everton-vs-fulham-prediction-team-news-lineups_610516.html'),
+ 'Newcastle|Sunderland':('Newcastle llega con dos triunfos seguidos; Sunderland, en descenso con 9 puntos y nueve bajas', 'Sports Mole', 'https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-sunderland-prediction-team-news-lineups_610519.html'),
+ 'Lazio|Atalanta':('La Lazio de Gattuso, líder invicta con 35 puntos, recibe a la Atalanta de Sarri, su exentrenador', 'Sports Mole', 'https://www.sportsmole.co.uk/football/lazio/preview/lazio-vs-atalanta-prediction-team-news-lineups_610518.html'),
+ 'Troyes|Lyon':('Troyes, 15º con 11 puntos, recibe a un Lyon 7º con 20; la previa apuesta por más de 2,5 goles', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/ligue1predictions/troyes-vs-lyon-prediction-06-12-2026/'),
+ 'Athletic Club|Real Madrid':('El Madrid, a seis puntos del Barça, visita San Mamés; Athletic sin Vivian ni Guruzeta', 'Sports Mole', 'https://www.sportsmole.co.uk/football/real-madrid/preview/athletic-bilbao-vs-real-madrid-prediction-team-news-lineups_610510.html'),
+ 'Elversberg|VfB Stuttgart':('Elversberg, con tres derrotas seguidas y un 0-5 en Colonia, recibe a un Stuttgart sin Chabot ni Spalt', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/bundesligapredictions/elversberg-vs-stuttgart-prediction-06-12-2026/'),
+ 'Estrela Amadora|Gil Vicente':('Estrela encadena cuatro derrotas y un empate; Gil Vicente llega 5º con 21 puntos', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/estrela-vs-gil-vicente-prediction-06-12-2026/'),
+ 'Rio Ave|Casa Pia':('Duelo de colistas: Rio Ave (8 pts) no gana en liga desde el 11 de octubre; Casa Pia sin Khaly', 'Sports Mole', 'https://www.sportsmole.co.uk/football/rio-ave/preview/rio-ave-vs-casa-pia-prediction-team-news-lineups_610558.html'),
+ 'ADO Den Haag|Excelsior':('ADO, penúltimo con 9 puntos, recibe a un Excelsior que viene de ganar a Feyenoord y Telstar', 'Sportsgambler', 'https://www.sportsgambler.com/betting-tips/football/ado-den-haag-vs-excelsior-prediction-lineups-odds-2026-12-06/'),
+ 'Rennes|Brest':('Rennes, sin entrenador fijo y sin Samba, recibe a un Brest con cuatro triunfos y valla invicta seguidos', 'Sports Mole', 'https://www.sportsmole.co.uk/football/rennes/preview/rennes-vs-brest-prediction-team-news-lineups_610488.html'),
+ 'Tottenham|Arsenal':('Derbi del norte de Londres: el líder Arsenal, sin Saka ni Zubimendi, puede irse a siete puntos', 'Sports Mole', 'https://www.sportsmole.co.uk/football/spurs/north-london-derby/preview/spurs-vs-arsenal-prediction-team-news-lineups_610554.html'),
+ 'Juventus|Udinese':('Juventus, sin Yildiz, Thuram ni el sancionado Kolo Muani, recibe a la Udinese del nuevo DT Zanetti', 'Sports Mole', 'https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-udinese-prediction-team-news-lineups_610538.html'),
+ 'Charlotte FC|FC Cincinnati':('Cincinnati, noveno sembrado, llega invicto en playoffs y sin goles recibidos ante Nashville; Charlotte busca su primera final del Este', 'MLS', 'https://www.mlssoccer.com/playoffs/2026/news/charlotte-fc-vs-fc-cincinnati-5-biggest-storylines-for-eastern-conference-semifinal'),
+ 'Getafe|Valencia':('Getafe y Valencia, empatados a 13 puntos en zona baja; el Valencia, sin Sergi Canós (cruzado)', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/primeradivisionpredictions/getafe-vs-valencia-prediction-06-12-2026/'),
+ 'Estoril|Guimaraes':('Estoril, colista y sin victorias en liga, suma seis derrotas seguidas ante el Vitória', 'Sports Mole', 'https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html'),
+ 'Deportivo Cuenca|Delfín':('Deportivo Cuenca cierra de local el hexagonal del descenso ante Delfín con promoción 2x1 en entradas', 'El Mercurio', 'https://elmercurio.com.ec/?p=1295425'),
+ 'Técnico Universitario|Orense':('Técnico (43 pts) y Orense (42) se juegan la permanencia en Ambato: el que gane se salva del descenso', 'El Comercio', 'https://www.elcomercio.com/deportes/futbol/delfin-orense-tecnico-descenso-ecuador-escenarios/'),
+ 'AC Milan|Parma':('El Milan de Amorim recupera a Modric y Pavlovic ante un Parma penúltimo con solo 8 puntos', 'Sports Mole', 'https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html'),
+ 'Marseille|Nice':('Gouiri, que marcó en seis partidos seguidos, lidera al Marsella ante un Niza con Wahi en racha', 'Sports Mole', 'https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-nice-prediction-team-news-lineups_610489.html'),
+ 'Atlético de Madrid|Real Betis':('Duelo de 3º contra 4º: Atlético (34 pts) recibe al Betis (27) sin Sorloth ni Lookman', 'FootballPredictions.com', 'https://footballpredictions.com/footballpredictions/primeradivisionpredictions/atletico-madrid-vs-betis-prediction-06-12-2026/'),
+ 'FC Dallas|St Louis City':('Petar Musa, con 22 goles, lidera a un Dallas que barrió a Portland ante el St. Louis campeón de la US Open Cup', 'MLS', 'https://www.mlssoccer.com/playoffs/2026/news/fc-dallas-vs-st-louis-city-5-biggest-storylines-for-western-conference-semifinal'),
+ 'Famalicao|Academico Viseu':('Famalicao (11º, 13 pts) recibe al Viseu, 7º con 20, que pierde a Anthony Correia por sanción', 'Sports Mole', 'https://www.sportsmole.co.uk/football/famalicao/preview/famalicao-vs-viseu-prediction-team-news-lineups_610560.html'),
+ 'U. de Chile|Union La Calera':('La Calera, en zona de descenso con 30 puntos, visita en Talca a una U que no le ha ganado en cinco duelos de 2026', 'PrensaFútbol', 'https://www.prensafutbol.cl/u-de-chile-vs-la-calera-hora-los-xi-donde-ver/'),
+ 'Cobresal|Colo-Colo':('Cobresal, igualado en 30 puntos con La Calera en la lucha por no descender, recibe al campeón Colo-Colo en El Salvador', 'PrensaFútbol', 'https://www.prensafutbol.cl/cobresal-vs-colo-colo-hora-los-xi-donde-verlo/'),
+ 'OHiggins|Coquimbo Unido':("O'Higgins, obligado a ganar para no descender, recibe en El Teniente a un Coquimbo ya clasificado a Libertadores", 'PrensaFútbol', 'https://www.prensafutbol.cl/ohiggins-coquimb-hor-ver-liga-de-primera/'),
+ 'U. Concepcion|U. Catolica':('La UdeC, 16.ª con 26 puntos, recibe a una Católica tercera que llega con bajas de Cuevas, García Basso y Mena', 'PrensaFútbol', 'https://www.prensafutbol.cl/univ-concepcion-vs-universidad-catolica-pronostico-apuestas-primera/'),
+ 'Barcelona SC|Macará':('Barcelona, último del hexagonal con 53 puntos, despide la temporada en el Monumental ante el subcampeón Macará', 'El Universo', 'https://www.eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-vs-macara-precios-de-las-entradas-para-el-partido-de-la-penultima-fecha-del-hexagonal-principal-de-la-liga-ecuabet-nota/'),
+ 'River Plate|Independiente':('River recibe a Independiente en el Monumental con Driussi en duda por un esguince de tobillo', 'La Página Millonaria', 'https://lapaginamillonaria.com/torneo-clausura/ponzio-mantiene-dos-dudas-la-probable-formacion-de-river-vs-independiente-por-el-torneo-clausura'),
+ 'Once Caldas|Santa Fe':('Once Caldas, último del Grupo A con 4 puntos, recibe en Palogrande a un Santa Fe que suma 5', 'Claro Sports', 'https://www.clarosports.com/colombia/liga-bet-play/nacional-obligado-a-sumar-en-el-clasico-ante-medellin-las-cuentas-con-las-que-quedaria-eliminado-en-la-fecha-5/'),
+ 'Independiente Medellín|Atlético Nacional':('Nacional y Medellín llegan igualados con 6 puntos al clásico de la fecha 5 del Grupo A; una derrota puede eliminar al verde', 'Claro Sports', 'https://www.clarosports.com/colombia/liga-bet-play/nacional-obligado-a-sumar-en-el-clasico-ante-medellin-las-cuentas-con-las-que-quedaria-eliminado-en-la-fecha-5/'),
+ 'Vancouver Whitecaps|San Jose Earthquakes':('Los Whitecaps de récord (74 goles a favor, 34 en contra) reciben en BC Place a un San José que no pasaba de ronda desde 2010', 'MLS', 'https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-san-jose-earthquakes-5-biggest-storylines-for-western-conference-semifinal'),
+ 'Rosario Central|Boca Juniors':('Boca, en busca de su cuarto título de 2026, visita a Central en el Gigante de Arroyito con arbitraje de Facundo Tello', 'Canal 26', 'https://www.canal26.com/deportes/2026/12/03/boca-va-por-su-cuarto-titulo-del-2026-cuando-juega-la-semifinal-del-torneo-clausura-ante-rosario-central/'),
+ 'Guadalajara|Monterrey':('Tras el 0-0 en el BBVA, a Chivas le basta el empate en el Akron; Rayados está obligado a ganar', 'Claro Sports', 'https://www.clarosports.com/us/chivas-vs-monterrey-lo-que-debes-saber-para-el-partido-de-vuelta-y-donde-ver-en-ee-uu/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Tottenham|Arsenal','Athletic Club|Real Madrid','Barcelona SC|Macará','Newcastle|Sunderland']
+ACIERTOS=[
+ ('AZ vs PSV', '1-2', '91 % · sáb 5', 'NL Times', 'https://nltimes.nl/2026/12/06/psv-stun-az-last-gasp-winner-91st-minute-equaliser'),
+ ('RB Leipzig vs Mainz', '1-3', '90 % · sáb 5', 'RB Leipzig', 'https://rbleipzig.com/en/match-news/match-report-rb-leipzig-vs-fsv-mainz-05-bundesliga-5th-december-2026'),
+ ('Bayer Leverkusen vs Gladbach', '3-1', '90 % · sáb 5', 'DFB Datencenter', 'https://datencenter.dfb.de/datencenter/bundesliga/2026-27/12-spieltag/bayer-leverkusen-borussia-moenchengladbach-2419458'),
+ ('Sparta Rotterdam vs NEC', '0-3', '90 % · sáb 5', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401875523'),
+ ('Frosinone vs Inter', '4-4', '86 % · sáb 5', 'ESPN', 'https://africa.espn.com/football/match/_/gameId/401875023'),
+]
+LLEGAN={
+ "ADO Den Haag|Excelsior": [
+  "ADO Den Haag es 17.º con 9 puntos en 14 jornadas (2G-3E-9P) y perdió 4 de sus últimos 5 de liga; viene de caer 3-4 en casa ante Utrecht (FootballPredictions.com)",
+  "Excelsior es 10.º con 17 puntos y llega con dos triunfos seguidos en liga: 3-2 en el campo de Feyenoord y 1-0 a Telstar; el martes cayó en penales ante Willem II en la Copa (FootballPredictions.com / Sportsgambler)",
+  "Partido de goles en la historia: el Over 2.5 se dio en 15 de los últimos 20 duelos directos; ADO concede 2,3 goles por partido y KickOff da 71% al Over 2.5 (FootballPredictions.com / KickOff)",
+  "Fuentes: FootballPredictions.com, KickOff, Sportsgambler, Flashscore"
+ ],
+ "Heerenveen|Cambuur": [
+  "Heerenveen ganó sus últimos seis partidos de liga, incluido un 5-3 a Feyenoord, y está a cinco puntos del líder PSV (Sports Mole)",
+  "Cambuur es 8.º, sumó 11 puntos en sus últimos seis partidos y promedia 2,6 goles por juego en sus últimos 10 de liga (Sports Mole / Sportsgambler)",
+  "Ambos ganaron en la Copa a mitad de semana: Heerenveen 3-0 a De Treffers y Cambuur 2-1 en RKC Waalwijk (Sportsgambler)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "Ajax|FC Utrecht": [
+  "Ajax es 3.º con 29 puntos, a tres del líder PSV, e invicto en 10 partidos en todas las competiciones (Sports Mole)",
+  "Utrecht es 13.º con 15 puntos y ha recibido 40 goles en liga, la segunda peor defensa; 9 de sus últimos 10 partidos de liga tuvieron más de 2,5 goles (Sports Mole / Sportsgambler)",
+  "Utrecht no pierde ante Ajax en sus últimos cuatro duelos de liga, con tres victorias (Sports Mole)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "Go Ahead Eagles|Twente": [
+  "Twente es 2.º con 30 puntos y la defensa más sólida del grupo de arriba (13 goles en contra en 14 jornadas) (Sportsgambler)",
+  "Go Ahead Eagles es 9.º con 17 puntos y perdió sus dos últimos partidos de liga: 0-1 con Fortuna Sittard y 0-4 en PSV (Sportsgambler)",
+  "Twente ganó los dos últimos duelos directos, entre ellos un 4-1 en De Adelaarshorst; Weghorst suma 7 goles en sus últimos 10 partidos de liga (Sportsgambler)",
+  "Fuentes: Sportsgambler, FootballPredictions.com"
+ ],
+ "Lazio|Atalanta": [
+  "Lazio es líder con 35 puntos (11G-2E), invicta en la Serie A y con 14 partidos sin perder (Sportsgambler / Sports Mole)",
+  "Atalanta es 10.ª con 18 puntos pero ganó sus dos últimos de liga (2-1 en Lecce y 1-0 en Monza) y empató 4-4 con el Inter (Sports Mole)",
+  "8 de los últimos 10 partidos de la Lazio en casa tuvieron más de 2,5 goles; Krstovic lleva 7 goles en los últimos 10 de liga de la Atalanta (Sportsgambler)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "Juventus|Udinese": [
+  "Juventus es 8.ª con 21 puntos y viene de caer 0-3 en Como, aunque ganó 2-1 a Sassuolo en la Coppa Italia el miércoles (Sportsgambler / Sports Mole)",
+  "Udinese es 17.ª con 9 puntos, su peor arranque del siglo, y estrena entrenador: Paolo Zanetti reemplazó a Kosta Runjaic (Sports Mole)",
+  "Juventus ganó 9 de los últimos 10 duelos y Udinese perdió 8 de sus últimos 9 partidos de liga ante la Juve, marcando solo 2 goles (Sports Mole / Sportsgambler)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "AC Milan|Parma": [
+  "Milan es 4.º con 30 puntos y ganó sus últimos cuatro de liga, incluido un 5-1 a Frosinone (Sportsgambler / Sports Mole)",
+  "Parma es 19.º con 8 puntos y perdió sus últimos tres de liga: 1-2 con Bologna, 1-5 con Roma y 0-3 en Frosinone (Sportsgambler)",
+  "Rabiot suma 6 goles en liga y 10 participaciones de gol en sus últimos ocho partidos; 9 de los últimos 10 partidos del Parma tuvieron más de 2,5 goles (Sports Mole / Sportsgambler)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "Elversberg|VfB Stuttgart": [
+  "Elversberg, debutante en la Bundesliga, perdió sus últimos tres partidos de liga y no marca hace dos (0-1 con Freiburg y 0-5 en Colonia) (The Stats Zone)",
+  "Stuttgart suma 14 puntos, ocho menos que a esta altura la temporada pasada, pero no pierde en liga hace cuatro y el martes pasó a cuartos de la Copa al ganar 2-1 a Dynamo Dresden (The Stats Zone / FootballPredictions.com)",
+  "Elversberg recibió gol en siete partidos seguidos y sus tres victorias en casa tuvieron al menos tres goles; KickOff da 71% al Over 2.5 (The Stats Zone / KickOff)",
+  "Fuentes: The Stats Zone, FootballPredictions.com, KickOff, Bundesliga.com"
+ ],
+ "Rennes|Brest": [
+  "Rennes no tiene entrenador permanente y viene de perder 3-2 en Toulouse, pese al doblete en el descuento de Esteban Lepaul (Sports Mole)",
+  "Brest ganó sus últimos cuatro partidos de liga sin recibir goles; su arquero Egil Selvik suma cuatro vallas invictas seguidas (Sports Mole / Sportsgambler)",
+  "Rennes en casa: 7 victorias, 2 empates y 1 derrota en sus últimos 10, con 2 goles a favor por partido (Sportsgambler)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "Marseille|Nice": [
+  "Marsella ganó 4 de sus últimos 5 partidos, el último 2-0 en Auxerre, y Amine Gouiri marcó en seis partidos oficiales seguidos (Sports Mole / Sportsgambler)",
+  "Niza goleó 4-1 a Troyes con triplete de Elye Wahi, que suma 9 goles en liga (Sports Mole / Sportsgambler)",
+  "Solo un punto separa a ambos en la tabla; el último duelo en el Vélodrome (26-04-2026) terminó 1-1 (Sports Mole / Sportsgambler)",
+  "Fuentes: Sports Mole, Sportsgambler"
+ ],
+ "Charlotte FC|FC Cincinnati": [
+  "Charlotte barrió a Chicago Fire con dos 2-1, ambos con goles en tiempo añadido (Biel al 102' y Toklomati) (MLS)",
+  "Cincinnati llega 3-0 en playoffs: 3-1 a Orlando y dos 1-0 a Nashville; solo 1 gol recibido pese a encajar 75 en liga regular (MLS)",
+  "Cincinnati nunca ganó en Bank of America Stadium (0-2-3); Charlotte es 10-3-4 en casa (FC Cincinnati)",
+  "Fuentes: mlssoccer.com, fccincinnati.com"
+ ],
+ "FC Dallas|St Louis City": [
+  "Dallas (2.º del Oeste) eliminó a Portland en dos partidos; Petar Musa suma 22 goles, segundo en la Bota de Oro (MLS)",
+  "St. Louis (3.º) superó a LAFC en tres partidos con gol decisivo de Alexandru Mățan; Rafael Navarro lleva 9 goles en 15 partidos desde su llegada (MLS)",
+  "St. Louis ganó en octubre la US Open Cup y busca el doblete; Dallas persigue su primera MLS Cup (MLS)",
+  "Fuentes: mlssoccer.com"
+ ],
+ "Vancouver Whitecaps|San Jose Earthquakes": [
+  "Vancouver, 1.º del Oeste, cerró 2026 con récords del club: 64 pts, 74 goles a favor y 34 en contra (MLS / Whitecaps FC)",
+  "Vancouver eliminó a Real Salt Lake 2-0 y 1-0; Brian White lleva 20 goles y Thomas Müller arrastra una lesión en el isquiotibial (Whitecaps FC / MLS)",
+  "San José superó a Houston en tres partidos (2-1, 2-3, 3-1) y pasa de ronda por primera vez desde 2010 (MLS / VAVEL)",
+  "Fuentes: mlssoccer.com, whitecapsfc.com, vavel.com"
+ ],
+ "Guadalajara|Monterrey": [
+  "La ida terminó 0-0 en el BBVA; a Chivas, líder general, le basta el empate y Monterrey está obligado a ganar (Claro Sports / TUDN)",
+  "Chivas no pierde en sus últimos cuatro duelos oficiales con Rayados (4-2, 3-2, 1-0 y 0-0) y eliminó a Pachuca 4-1 en el Akron (Claro Sports)",
+  "Rayados arrastra dudas físicas de Orbelín Pineda, Víctor Guzmán, Ocampos y Rossi; De la Rosa salió con molestias en la ida (Telemundo / Claro Sports)",
+  "Fuentes: clarosports.com, tudn.com, telemundo.com"
+ ]
+}

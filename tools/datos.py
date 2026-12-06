@@ -1,4 +1,4 @@
-# Tablas casa/fuera — sábado 5-dic-2026 (bloque SAB05 al final) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — domingo 6-dic-2026 (bloque DOM06 al final) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -950,6 +950,56 @@ for _lg,_a,_ga,_gb,_b in SAB05:
 for _lg,_a,_ga,_gb,_b in [('ESP','Athletic Club',0,1,'Espanyol'),('ECU','Independiente del Valle',0,1,'Macará')]:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]-1,_c[1]-_ga,_c[2]-_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]-1,_f[1]-_gb,_f[2]-_ga)
+
+# DOM06 (rutina 6-dic-2026): partidos de liga del sábado 5-dic (auditoría en data/2026-12-05/auditoria.json) + PER Universitario-Sport Huancayo (vie 4-dic, ya incluido en SAB05 → NO se repite).
+DOM06=[
+ ('ENG','Chelsea',3,0,'Liverpool'),  # 2026-12-05 https://www.foxsports.com/soccer/premier-league-chelsea-vs-liverpool-dec-05-2026-game-boxscore-891199
+ ('ESP','Racing de Santander',1,2,'Deportivo La Coruña'),  # 2026-12-05 https://www.t-online.de/sport/live-ticker/fussball/la-liga/sdc_fm-59050/r-racing-club-rc-deportivo-la-liga-im-liveticker.html
+ ('ITA','Monza',2,0,'Como'),  # 2026-12-05 https://www.espn.com/soccer/match/_/gameId/401874975
+ ('GER','Augsburg',2,0,'FC Koln'),  # 2026-12-05 https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59386/augsburg-koeln-bundesliga-im-liveticker.html
+ ('GER','Bayer Leverkusen',3,1,'Borussia Monchengladbach'),  # 2026-12-05 https://datencenter.dfb.de/datencenter/bundesliga/2026-27/12-spieltag/bayer-leverkusen-borussia-moenchengladbach-2419458
+ ('GER','Freiburg',1,1,'Hoffenheim'),  # 2026-12-05 https://africa.espn.com/football/match/_/gameId/401884715
+ ('GER','RB Leipzig',1,3,'Mainz'),  # 2026-12-05 https://www.espn.co.uk/football/match/_/gameId/401884717
+ ('GER','Union Berlin',1,2,'Hamburger SV'),  # 2026-12-05 https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59386/augsburg-koeln-bundesliga-im-liveticker.html
+ ('ENG','Aston Villa',3,3,'Crystal Palace'),  # 2026-12-05 https://www.espn.com/soccer/report/_/gameId/401879215
+ ('ENG','Bournemouth',0,2,'Hull City'),  # 2026-12-05 https://www.espn.com/soccer/report/_/gameId/401879216
+ ('ENG','Leeds United',2,1,'Ipswich Town'),  # 2026-12-05 https://www.espn.com/soccer/match/_/gameId/401879211
+ ('ENG','Manchester United',3,1,'Coventry City'),  # 2026-12-05 https://www.espn.com/soccer/report/_/gameId/401879210
+ ('ESP','Rayo Vallecano',2,1,'Levante'),  # 2026-12-05 https://www.espn.com/soccer/match/_/gameId/401882779/levante-rayo-vallecano
+ ('NED','Willem II',1,0,'Feyenoord'),  # 2026-12-05 https://www.doelpunten.nl/competities/eredivisie/uitslagen
+ ('POR','Nacional',0,4,'Benfica'),  # 2026-12-05 https://www.flashscore.pt/noticias/futebol-jornada-ao-vivo-jogos-fim-de-semana/bw1utsO9/
+ ('FRA','Lille',1,1,'Auxerre'),  # 2026-12-05 https://www.espn.com/soccer/match/_/gameId/401876384
+ ('ITA','Frosinone',4,4,'Inter'),  # 2026-12-05 https://africa.espn.com/football/match/_/gameId/401875023
+ ('ENG','Nottingham Forest',0,0,'Brighton'),  # 2026-12-05 https://www.espn.co.uk/football/match/_/gameId/401878747
+ ('ESP','Villarreal',3,1,'Real Sociedad'),  # 2026-12-05 https://www.foxsports.com/soccer/la-liga-villarreal-vs-real-sociedad-dec-05-2026-game-boxscore-909100
+ ('GER','Eintracht Frankfurt',2,1,'Werder Bremen'),  # 2026-12-05 https://www.bundesliga.com/en/bundesliga/news/eintracht-frankfurt-werder-bremen-match-report-highlights-matchday-12-40307
+ ('NED','Sparta Rotterdam',0,3,'NEC'),  # 2026-12-05 https://www.espn.com/soccer/match/_/gameId/401875523
+ ('POR','Santa Clara',2,2,'FC Porto'),  # 2026-12-05 https://www.espn.co.uk/football/match/_/gameId/401885377
+ ('NED','AZ',1,2,'PSV'),  # 2026-12-05 https://www.espn.com/soccer/match/_/gameId/401875527
+ ('FRA','Lens',0,1,'Le Havre'),  # 2026-12-05 https://africa.espn.com/football/match/_/gameId/401876385
+ ('FRA','Monaco',2,1,'Angers'),  # 2026-12-05 https://africa.espn.com/football/match/_/gameId/401876382
+ ('FRA','Paris FC',0,0,'Le Mans'),  # 2026-12-05 https://www.flashscore.com/news/soccer-ligue-1-paris-fc-le-mans-report-december-5th-2026/fuokCFIt/
+ ('FRA','Strasbourg',0,2,'Lorient'),  # 2026-12-05 https://wire.report/article/lorient-wins-2-0-at-strasbourg-with-away-clean-sheet-2026-12-05
+ ('ITA','Napoli',0,1,'Lecce'),  # 2026-12-05 https://virgilio.it/sport/dirette/live/serie-a/5-12-2026/napoli-lecce/2638260
+ ('ENG','Brentford',1,1,'Manchester City'),  # 2026-12-05 https://www.espn.com/soccer/report/_/gameId/401879214
+ ('ESP','Barcelona',4,1,'Celta de Vigo'),  # 2026-12-05 https://www.espn.com/soccer/report/_/gameId/401882783
+ ('NED','Fortuna Sittard',0,0,'PEC Zwolle'),  # 2026-12-05 https://www.doelpunten.nl/competities/eredivisie/uitslagen
+ ('POR','Sporting Braga',3,2,'Arouca'),  # 2026-12-05 https://africa.espn.com/football/match/_/gameId/401885382
+ ('ECU','Manta',3,4,'Mushuc Runa'),  # 2026-12-05 https://www.eldiario.ec/deportes/manta-fc-se-despide-del-estadio-jocay-con-derrota-4-a-3-ante-mushuc-runa-05122026/
+ ('CHI','D. Limache',1,0,'Concepcion'),  # 2026-12-05 https://www.lanacion.com.ar/deportes/canchallena/deportes-limache-vencio-1-0-a-deportes-concepcion-por-la-primera-division-chile-2026-nid05122026/
+ ('CHI','Huachipato',1,1,'Nublense'),  # 2026-12-05 https://www.lanacion.com.ar/deportes/canchallena/huachipato-empato-1-1-con-nublense-por-la-primera-division-chile-2026-nid05122026/
+ ('CHI','La Serena',0,0,'Audax Italiano'),  # 2026-12-05 https://www.lanacion.com.ar/deportes/canchallena/la-serena-empato-0-0-con-audax-italiano-por-la-primera-division-chile-2026-nid05122026/
+ ('CHI','Palestino',0,3,'Everton'),  # 2026-12-05 https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html
+ ('ECU','Aucas',0,0,'Universidad Católica'),  # 2026-12-05 https://www.eluniverso.com/deportes/campeonato-ecuatoriano/asi-marcha-la-tabla-de-posiciones-del-primer-hexagonal-de-liga-pro-tras-el-triunfo-de-liga-de-quito-y-el-empate-de-aucas-nota/
+ ('ECU','LDU Quito',2,1,'Independiente del Valle'),  # 2026-12-05 https://www.eluniverso.com/deportes/campeonato-ecuatoriano/en-vivo-independiente-del-valle-vs-liga-de-quito-por-la-fecha-9-del-hexagonal-de-la-liga-ecuabet-2026-nota/
+ ('COL','Bucaramanga',1,0,'Millonarios'),  # 2026-12-05 https://www.vanguardia.com/deportes/2026/12/05/bucaramanga-derroto-a-millonarios-1-0-y-y-se-ilusiona-para-llegar-a-la-final/
+ ('COL','Deportivo Cali',2,2,'América de Cali'),  # 2026-12-05 https://www.infobae.com/colombia/deportes/2026/12/06/cuadrangulares-de-la-liga-betplay-asi-quedo-el-grupo-b-tras-la-derrota-de-millonarios-y-el-empate-del-clasico-caleno/
+ ('USA','New England Revolution',2,1,'Columbus Crew'),  # 2026-12-05 https://www.espn.com/soccer/report/_/gameId/401937601
+ ('MEX','Cruz Azul',2,0,'Toluca'),  # 2026-12-05 https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607229/cruz-azul-toluca-resultado-semifinal-apertura-2026
+]
+for _lg,_a,_ga,_gb,_b in DOM06:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():

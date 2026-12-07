@@ -1293,5 +1293,41 @@
    "Frosinone 4-4 Inter (Over 1.5 al 85,8 % · hubo 8 goles)"
   ],
   "partidos": 43
+ },
+ {
+  "fecha": "2026-12-06",
+  "titulo": "Domingo 6 de diciembre de 2026",
+  "imagen": "/historial/2026-12-06.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "1/1",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "23/31",
+    "Over 1.5 de 70 % o más (74 %)"
+   ],
+   [
+    "5/6",
+    "Over 2.5 con señal (83 %)"
+   ],
+   [
+    "3/38",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Over 1.5 de 70 % o más: 23/31. Fallaron AC Milan 1-0 Parma (85,5 % · 1 gol), Marseille 1-0 Nice (83,1 % · 1 gol), Cobresal 1-0 Colo-Colo (82,3 % · 1 gol), Newcastle 0-1 Sunderland (79,3 % · 1 gol), U. de Chile 0-1 Union La Calera (76,9 % · 1 gol), Estrela Amadora 1-0 Gil Vicente (76,6 % · 1 gol), Técnico Universitario 1-0 Orense (72,4 % · 1 gol) y Schalke 04 0-1 Borussia Dortmund (70,9 % · 1 gol). Over 2.5 con señal: no llegó AC Milan 1-0 Parma (65,1 %). Total del día: 27/38 con 2 goles o más. 38 partidos auditados, cada uno con fuente; ADO Den Haag-Excelsior se aplazó (anulado).",
+  "aciertos_destacados": [
+   "Ajax 4-0 FC Utrecht (partido del día: Over 1.5 al 90,9 % · hubo 4 goles)",
+   "Go Ahead Eagles 3-2 Twente (Over 1.5 al 87,7 % · hubo 5 goles)",
+   "Charlotte FC 3-1 FC Cincinnati (Over 1.5 al 87,5 % · hubo 4 goles)",
+   "Elversberg 5-2 VfB Stuttgart (Over 1.5 al 87,0 % · hubo 7 goles)",
+   "Rennes 4-3 Brest (Over 1.5 al 79,8 % · hubo 7 goles)"
+  ],
+  "partidos": 38
  }
 ]

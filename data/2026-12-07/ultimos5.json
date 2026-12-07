@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-12-07",
+ "nota": "Fase de medición Kaizen: no entra al modelo. 'sin dato' = no encontrado en fuente abierta.",
+ "partidos": {
+  "Fiorentina|Cagliari": {
+   "local": [
+    {
+     "fecha": "2026-11-29",
+     "rival": "Udinese",
+     "condicion": "fuera",
+     "marcador": "1-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-23",
+     "rival": "Monza",
+     "condicion": "fuera",
+     "marcador": "3-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Juventus",
+     "condicion": "casa",
+     "marcador": "2-2",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-02",
+     "rival": "Sassuolo",
+     "condicion": "fuera",
+     "marcador": "2-4",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-10-29",
+     "rival": "Atalanta",
+     "condicion": "casa",
+     "marcador": "2-2",
+     "competicion": "Serie A"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-11-30",
+     "rival": "AC Milan",
+     "condicion": "casa",
+     "marcador": "0-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Como",
+     "condicion": "fuera",
+     "marcador": "2-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Frosinone",
+     "condicion": "casa",
+     "marcador": "1-0",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "Lazio",
+     "condicion": "fuera",
+     "marcador": "2-1",
+     "competicion": "Serie A"
+    },
+    {
+     "fecha": "2026-10-27",
+     "rival": "Roma",
+     "condicion": "fuera",
+     "marcador": "4-2",
+     "competicion": "Serie A"
+    }
+   ],
+   "fuente": "https://futboltotal.futbol/partido/fiorentina-vs-cagliari-serie-a-1550219",
+   "cuota_over25": 1.73,
+   "cuota_under25": 2.1,
+   "casa_cuotas": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/fiorentina-vs-cagliari-prediction-07-12-2026/"
+  }
+ }
+}

@@ -1907,3 +1907,42 @@ LLEGAN={
   "Fuentes: clarosports.com, tudn.com, telemundo.com"
  ]
 }
+
+# ---- Lunes 7-dic-2026 (rutina diaria): previas reales de cada partido ----
+_FP2='https://footballpredictions.com/footballpredictions/'
+LINK={
+ 'Venezia|Sassuolo':('El colista Venezia (7 pts) recibe a un Sassuolo que lleva 9 jornadas sin ganar', 'FootballPredictions.com', _FP2+'serieapredictions/venezia-vs-sassuolo-prediction-07-12-2026/'),
+ 'Fiorentina|Cagliari':('Fiorentina, 16.ª y con dos derrotas seguidas, recibe al Cagliari en el Artemio Franchi', 'Fútbol Total', 'https://futboltotal.futbol/partido/fiorentina-vs-cagliari-serie-a-1550219'),
+ 'Sevilla|Málaga':('Derbi andaluz: el Sevilla, 5.º con 22 puntos, recibe al colista Málaga, aún sin ganar en liga', 'FootballPredictions.com', _FP2+'primeradivisionpredictions/sevilla-vs-malaga-prediction-07-12-2026/'),
+ 'Alverca|Moreirense':('Duelo parejo entre el 9.º (Alverca, 15 pts) y el 10.º (Moreirense, 14 pts)', 'FootballPredictions.com', _FP2+'portugal-primeira-liga-predictions/alverca-vs-moreirense-prediction-07-12-2026/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Sevilla|Málaga','Venezia|Sassuolo','Alverca|Moreirense']
+COL.update({'Fiorentina':'#5b2a86','Cagliari':'#9b1b30','Venezia':'#111111','Sassuolo':'#00a752','Sevilla':'#f4f4f4','Málaga':'#5ba4d8','Alverca':'#d0021b','Moreirense':'#0b7a3b'})
+ACIERTOS=[
+ ('Ajax vs FC Utrecht', '4-0', '91 % · dom 6', 'Sportschau', 'https://www.sportschau.de/live-und-ergebnisse/fussball/niederlande-eredivisie/ma12126205/ajax-amsterdam_fc-utrecht/blitztabelle'),
+ ('Go Ahead Eagles vs Twente', '3-2', '88 % · dom 6', 'Sportschau', 'https://www.sportschau.de/live-und-ergebnisse/fussball/niederlande-eredivisie/ma12126214/go-ahead-eagles_twente-enschede/blitztabelle'),
+ ('Charlotte FC vs FC Cincinnati', '3-1', '88 % · dom 6', 'FC Cincinnati', 'https://www.fccincinnati.com/news/fc-cincinnati-end-2026-mls-cup-playoffs-run-in-3-1-loss-to-charlotte-fc-as-too-many-moments-just-don-t-go-their-way'),
+ ('Elversberg vs VfB Stuttgart', '5-2', '87 % · dom 6', 'ZDFheute', 'https://www.zdfheute.de/sport/Bundesliga-26-27/12194068'),
+ ('Rennes vs Brest', '4-3', '80 % · dom 6', 'Sportschau', 'https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132295/stade-rennais_stade-brest/blitztabelle'),
+]
+LLEGAN={
+ "Fiorentina|Cagliari": [
+  "Fiorentina es 16.ª con 9 puntos (2G-3E-8D, 17 goles a favor y 29 en contra) y viene de dos derrotas seguidas sin marcar: 0-3 en Monza y 0-1 en Udine (Fútbol Total)",
+  "Cagliari es 12.º con 16 puntos pero solo marcó 10 goles en 13 jornadas y ganó 1 de sus últimos 5 (Fútbol Total)",
+  "Los partidos de la Fiorentina promedian 3,3 goles en sus últimos 10, con ambos marcando en el 70 %; De Gea es duda por una lesión en el gemelo (FootballPredictions.com / Calciomercato)",
+  "Fuentes: Fútbol Total, FootballPredictions.com, Calciomercato"
+ ],
+ "Venezia|Sassuolo": [
+  "Venezia es último con 7 puntos (2G-1E-10D, 8 goles a favor y 25 en contra) y marca 0,6 goles por partido en sus últimos 10 (Fútbol Total / FootballPredictions.com)",
+  "Sassuolo suma 9 puntos en 13 partidos, recibió 31 goles y lleva 9 jornadas sin ganar en liga (Fútbol Total / FootballPredictions.com)",
+  "Venezia viene de 0-0 con Bologna; Sassuolo empató 0-0 con Napoli y cayó 2-1 con Juventus en la Coppa Italia (Fútbol Total)",
+  "Fuentes: Fútbol Total, FootballPredictions.com"
+ ],
+ "Sevilla|Málaga": [
+  "Sevilla es 5.º con 22 puntos y viene de ganar 4-2 a la Real Sociedad y 8-1 al Atlético Paso en la Copa (Fútbol Total / FootballPredictions.com)",
+  "Málaga es colista con 5 puntos, sin victorias en liga (0G-5E-9D) y cuatro derrotas seguidas, la última 3-4 ante el Athletic (FootballPredictions.com / Fútbol Total)",
+  "Bajas: en el Sevilla, Carmona, A. González, Marcão y M. Sierra; en el Málaga, Garrido, Lobete y Ochoa (FootballPredictions.com)",
+  "Fuentes: FootballPredictions.com, Fútbol Total"
+ ],
+}

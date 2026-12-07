@@ -1,0 +1,130 @@
+[
+ {
+  "hora": "12:30",
+  "liga": "ITA",
+  "local": "Venezia",
+  "visita": "Sassuolo",
+  "casa": [
+   7,
+   5,
+   11
+  ],
+  "fuera": [
+   6,
+   6,
+   15
+  ],
+  "HG": 1.69,
+  "AG": 1.4,
+  "lambda_local": 1.52,
+  "lambda_visita": 1.32,
+  "goles_esperados": 2.8,
+  "over15": 78.6,
+  "over25": 54.2,
+  "under25": 45.8,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://www.fantacalcio.it/news/calcio-italia/25_09_2026/serie-a-stabiliti-anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata-498402 + https://www.sport-flash.com/sports/football/it/calendar/2026-12-07 (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py ITA (tablas casa/fuera acumuladas + bloque LUN07 con los resultados del dom 6-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "14:45",
+  "liga": "ITA",
+  "local": "Fiorentina",
+  "visita": "Cagliari",
+  "casa": [
+   6,
+   7,
+   13
+  ],
+  "fuera": [
+   7,
+   7,
+   13
+  ],
+  "HG": 1.69,
+  "AG": 1.4,
+  "lambda_local": 1.57,
+  "lambda_visita": 1.46,
+  "goles_esperados": 3.0,
+  "over15": 81.4,
+  "over25": 58.4,
+  "under25": 41.6,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://www.fantacalcio.it/news/calcio-italia/25_09_2026/serie-a-stabiliti-anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata-498402 + https://www.sport-flash.com/sports/football/it/calendar/2026-12-07 (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py ITA (tablas casa/fuera acumuladas + bloque LUN07 con los resultados del dom 6-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:00",
+  "liga": "ESP",
+  "local": "Sevilla",
+  "visita": "Málaga",
+  "casa": [
+   7,
+   8,
+   8
+  ],
+  "fuera": [
+   7,
+   3,
+   12
+  ],
+  "HG": 1.6,
+  "AG": 1.41,
+  "lambda_local": 1.48,
+  "lambda_visita": 1.03,
+  "goles_esperados": 2.5,
+  "over15": 72.4,
+  "over25": 45.8,
+  "under25": 54.2,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://www.laliga.com/es-PE/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15 (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py ESP (tablas casa/fuera acumuladas + bloque LUN07 con los resultados del dom 6-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:15",
+  "liga": "POR",
+  "local": "Alverca",
+  "visita": "Moreirense",
+  "casa": [
+   6,
+   6,
+   7
+  ],
+  "fuera": [
+   6,
+   6,
+   9
+  ],
+  "HG": 1.32,
+  "AG": 1.36,
+  "lambda_local": 1.27,
+  "lambda_visita": 1.19,
+  "goles_esperados": 2.5,
+  "over15": 71.5,
+  "over25": 44.6,
+  "under25": 55.4,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+  "fuente_calendario": "https://www.sport-flash.com/sports/football/pt/calendar/2026-12-07/liga-portugal-2026-2027 + https://gidstats.com/football/liga-portugal/2026-12-07-1575554-alverca-vs-moreirense/ (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py POR (tablas casa/fuera acumuladas + bloque LUN07 con los resultados del dom 6-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ }
+]

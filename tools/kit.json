@@ -1,37 +1,48 @@
 {
- "local": "Ajax",
- "fecha_larga": "Domingo 6 de diciembre de 2026",
- "desde": "05:37",
+ "local": "Fiorentina",
+ "fecha_larga": "Lunes 7 de diciembre de 2026",
+ "desde": "05:39",
  "contexto": [
-  "Ajax en casa: 3,4 goles por partido (15 a favor y 9 en contra en 7).",
-  "Utrecht de visita: 4,7 goles por partido (14 a favor y 19 en contra en 7).",
-  "Ajax, 3.º con 29 puntos, llega invicto en 10 partidos; Utrecht recibió 40 goles en liga, la segunda peor defensa (Sports Mole)."
+  "Fiorentina en casa: 3,3 goles por partido en sus 6 de local (7 a favor y 13 en contra).",
+  "Cagliari de visita: 2,9 goles por partido (7 a favor y 13 en contra en 7).",
+  "Fiorentina, 16.ª con 9 puntos, tiene 29 goles en contra en 13 jornadas; Cagliari, 12.º, solo marcó 10 (Fútbol Total)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el sábado 5",
-  "titulo": "Sábado 5 · 12 ligas · 43 partidos con fuente",
+  "encabezado": "Así nos fue el domingo 6",
+  "titulo": "Domingo 6 · 13 ligas · 38 partidos con fuente",
   "tiles": [
    [
-    "0/1",
-    "Partido del día (Willem II 1-0 Feyenoord)",
-    "dor"
+    "1/1",
+    "Partido del día (Ajax 4-0 Utrecht)",
+    "verde"
    ],
    [
-    "33/43",
+    "27/38",
     "Over 1.5 en todos los partidos",
     "verde"
    ],
    [
-    "29/38",
+    "23/31",
     "Over 1.5 de 70 % o más",
     "verde"
    ],
    [
-    "4/5",
-    "GOLES PLATINO (90 a 94 %)",
+    "5/6",
+    "Over 2.5 con señal",
     "verde"
    ]
   ],
-  "nota": "Acertamos AZ 1-2 PSV (91 % · 3 goles), Leipzig 1-3 Mainz (90 % · 4), Leverkusen 3-1 Gladbach (90 % · 4) y Frosinone 4-4 Inter (86 % · 8). Fallaron Willem II 1-0 Feyenoord (92 % · 1 gol), Fortuna 0-0 Zwolle (85 %), Lens 0-1 Le Havre (85 %) y Paris FC 0-0 Le Mans (84 %). Marcadores exactos: 3/43. Fuentes: ESPN, Fox Sports, Doelpunten y webs oficiales."
+  "nota": "Acertamos Ajax 4-0 Utrecht (91 % · 4 goles), Go Ahead 3-2 Twente (88 % · 5), Charlotte 3-1 Cincinnati (88 % · 4) y Elversberg 5-2 Stuttgart (87 % · 7). Fallaron Milan 1-0 Parma (86 % · 1 gol), Marsella 1-0 Niza (83 % · 1) y Cobresal 1-0 Colo-Colo (82 % · 1). Marcadores exactos: 3/38. ADO–Excelsior, aplazado."
+ },
+ "acierto": {
+  "encabezado": "Partido del día de ayer",
+  "fecha": "Domingo 6",
+  "local": "Ajax",
+  "visita": "FC Utrecht",
+  "liga": "Eredivisie · jornada 15",
+  "resultado": "4-0",
+  "over15": 90.9,
+  "goles": "4",
+  "sellado": "05:37 ECU del 6-dic"
  }
 }

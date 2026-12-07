@@ -20,18 +20,18 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("ESPN · Resultados del sábado 5-dic (Premier, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga Portugal)","https://www.espn.com/soccer/report/_/gameId/401879215"),
- ("Fox Sports · Chelsea 3-0 Liverpool (5-dic)","https://www.foxsports.com/soccer/premier-league-chelsea-vs-liverpool-dec-05-2026-game-boxscore-891199"),
- ("Doelpunten.nl · Eredivisie, resultados (Willem II 1-0 Feyenoord)","https://www.doelpunten.nl/competities/eredivisie/uitslagen"),
- ("NL Times · AZ 1-2 PSV (5-dic)","https://nltimes.nl/2026/12/06/psv-stun-az-last-gasp-winner-91st-minute-equaliser"),
- ("DFB Datencenter · Leverkusen 3-1 Gladbach (5-dic)","https://datencenter.dfb.de/datencenter/bundesliga/2026-27/12-spieltag/bayer-leverkusen-borussia-moenchengladbach-2419458"),
- ("Eurofootnews · Todos los resultados del sábado 5 de diciembre de 2026","https://www.eurofootnews.net/foot-europeen-chelsea-corrige-liverpool-lorient-simpose-a-strasbourg-lens-chute-face-au-havre-tous-les-resultats-du-samedi-5-decembre-2026/05/12/2026/"),
- ("Flashscore.pt · Jornada de Liga Portugal (Nacional 0-4 Benfica, Santa Clara 2-2 Porto)","https://www.flashscore.pt/noticias/futebol-jornada-ao-vivo-jogos-fim-de-semana/bw1utsO9/"),
- ("El Universo · Tabla del hexagonal de LigaPro tras LDU 2-1 IDV y Aucas 0-0 Católica","https://www.eluniverso.com/deportes/campeonato-ecuatoriano/asi-marcha-la-tabla-de-posiciones-del-primer-hexagonal-de-liga-pro-tras-el-triunfo-de-liga-de-quito-y-el-empate-de-aucas-nota/"),
- ("Cooperativa · Palestino 0-3 Everton (Chile, fecha 30)","https://www.cooperativa.cl/noticias/deportes/futbol/liga-de-primera/everton-vencio-con-autoridad-a-palestino-y-aseguro-pasajes-a-la-copa/2026-12-05/201059.html"),
- ("Infobae · Cuadrangulares de la Liga BetPlay, grupo B (5-dic)","https://www.infobae.com/colombia/deportes/2026/12/06/cuadrangulares-de-la-liga-betplay-asi-quedo-el-grupo-b-tras-la-derrota-de-millonarios-y-el-empate-del-clasico-caleno/"),
- ("ESPN · New England 2-1 Columbus (MLS)","https://www.espn.com/soccer/report/_/gameId/401937601"),
- ("ESPN Deportes · Cruz Azul 2-0 Toluca (Liga MX)","https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607229/cruz-azul-toluca-resultado-semifinal-apertura-2026"),
+ ("Sportschau · Resultados del domingo 6-dic (Premier, LaLiga, Serie A, Ligue 1, Eredivisie)","https://www.sportschau.de/live-und-ergebnisse/fussball/niederlande-eredivisie/ma12126205/ajax-amsterdam_fc-utrecht/blitztabelle"),
+ ("ZDFheute · Elversberg 5-2 Stuttgart y Schalke 0-1 Dortmund (6-dic)","https://www.zdfheute.de/sport/Bundesliga-26-27/12194068"),
+ ("t-online · Atlético de Madrid 5-6 Betis y Getafe 0-3 Valencia (6-dic)","https://www.t-online.de/sport/live-ticker/fussball/primera-division/sdc_fm-59046/atl-madrid-betis-primera-division-im-liveticker.html"),
+ ("Omrop Fryslân · Heerenveen 2-1 Cambuur (6-dic)","https://www.omropfryslan.nl/nl/nieuws/19008645/live-me-actief-door-onrust-in-heerenveen-sc-heerenveen-wint-spectaculaire-derby-van-cambuur"),
+ ("NOS · ADO Den Haag-Excelsior aplazado","https://nos.nl/artikel/2642548-ado-excelsior-afgelast-te-veel-ziektegevallen-bij-ploeg-uit-rotterdam"),
+ ("Rádio Renascença · Estoril 0-0 Vitória SC (6-dic)","https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/06/estoril-empata-sem-golos-e-continua-sem-vencer/496431/"),
+ ("FC Cincinnati · Charlotte 3-1 Cincinnati (MLS, 6-dic)","https://www.fccincinnati.com/news/fc-cincinnati-end-2026-mls-cup-playoffs-run-in-3-1-loss-to-charlotte-fc-as-too-many-moments-just-don-t-go-their-way"),
+ ("El Universo · Tabla del hexagonal de LigaPro tras Barcelona SC 2-1 Macará","https://www.eluniverso.com/deportes/campeonato-ecuatoriano/asi-queda-la-tabla-de-posiciones-del-primer-hexagonal-de-liga-pro-tras-el-triunfo-de-barcelona-sc-el-ultimo-cupo-a-copa-libertadores-se-define-en-la-fecha-10-nota/"),
+ ("En Cancha · Cobresal 1-0 Colo-Colo (Chile, fecha 30)","https://www.encancha.cl/futbol-chileno/primera/2026/12/6/cobresal-vencio-a-colo-colo-y-evito-el-descenso-a-primera-b-328097.html"),
+ ("La Nación · Rosario Central 2-0 Boca Juniors","https://www.lanacion.com.ar/deportes/canchallena/rosario-central-vencio-por-2-0-a-boca-juniors-por-el-torneo-clausura-2026-nid07122026/"),
+ ("Noticias Caracol · Medellín 2-0 Nacional","https://www.noticiascaracol.com/golcaracol/futbol-colombiano/medellin-se-quedo-con-el-clasico-y-suena-con-la-final-2-0-sobre-nacional-en-liga-betplay-2026-ii-rg10"),
+ ("El Informador · Chivas 1-1 Monterrey (Liga MX)","https://www.informador.mx/deportes/chivas-elimina-a-monterrey-y-se-instala-en-la-final-del-apertura-2026-20261206-0090.html"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -187,7 +187,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Copas del día (copas nacionales y torneos de selecciones): sin pronóstico hasta validar el «modo copas» del ciclo Kaizen.','Brasileirão: temporada terminada el 2 de diciembre. Perú: la final se juega el 8 y el 13 de diciembre. Hoy no hay partidos de esas ligas.','Ligas sin tabla de local y visitante verificada en nuestra base (segundas divisiones, Escocia, Bélgica, Turquía y otras): sin pronóstico; no inventamos números.']
+SIN=['Copas del día (copas nacionales y torneos de selecciones): sin pronóstico hasta validar el «modo copas» del ciclo Kaizen.','Lunes sin jornada en Premier, Bundesliga, Ligue 1, Eredivisie, MLS, Liga MX, LigaPro, Argentina, Colombia, Chile y Perú (sus fechas fueron el fin de semana o empiezan mañana). Brasileirão: temporada terminada el 2 de diciembre.','Ligas sin tabla de local y visitante verificada en nuestra base (segundas divisiones, Escocia, Bélgica, Turquía y otras): sin pronóstico; no inventamos números.']
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
 # Ranking del día (tools/refresco.py). Solo se muestra si corresponde a los mismos partidos de pron.json (evita mostrar el de ayer).
@@ -307,30 +307,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Domingo 6 de diciembre de 2026 · 39 partidos con pronóstico en 13 ligas · sellados a las 05:37 (hora de Ecuador). Derbi del norte de Londres (Tottenham–Arsenal), Athletic–Real Madrid, Lazio–Atalanta, semifinales de la MLS, de Argentina y de la Liga MX, la última fecha de Chile y la penúltima de LigaPro.</div>
+<div class="preview">Lunes 7 de diciembre de 2026 · 4 partidos con pronóstico en 3 ligas · sellados a las 05:39 (hora de Ecuador). Cierre de la jornada 14 de la Serie A (Venezia–Sassuolo y Fiorentina–Cagliari), el derbi andaluz Sevilla–Málaga en LaLiga y Alverca–Moreirense en Portugal.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Domingo 6 de diciembre de 2026 · sellado 05:37 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Lunes 7 de diciembre de 2026 · sellado 05:39 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Sábado 5: 33 de 43 partidos con 2 goles o más · AZ 1-2 PSV (dimos Over 1.5 al 91 % · hubo 3 goles), RB Leipzig 1-3 Mainz (90 % · hubo 4 goles), Leverkusen 3-1 Gladbach (90 % · hubo 4 goles), Sparta 0-3 NEC (90 % · hubo 3 goles) y Frosinone 4-4 Inter (86 % · hubo 8 goles) · el partido del día falló: Willem II 1-0 Feyenoord (92 % · hubo 1 gol), y lo publicamos en la auditoría · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Domingo 6: el partido del día cumplió, Ajax 4-0 Utrecht (dimos Over 1.5 al 91 % · hubo 4 goles) · también Go Ahead Eagles 3-2 Twente (88 % · hubo 5 goles), Charlotte 3-1 Cincinnati (88 % · hubo 4 goles), Elversberg 5-2 Stuttgart (87 % · hubo 7 goles) y Rennes 4-3 Brest (80 % · hubo 7 goles) · 27 de 38 partidos con 2 goles o más; los fallos están en la auditoría · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del domingo</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del lunes</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Domingo 6 de diciembre de 2026 · pronósticos sellados a las 05:37 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Lunes 7 de diciembre de 2026 · pronósticos sellados a las 05:39 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: sábado 5 de diciembre</h3><p class="legal">43 partidos terminados en 12 ligas, cada uno con su fuente (ESPN, Fox Sports, webs oficiales de clubes y ligas, Flashscore, El Universo, Infobae, Cooperativa y otros; ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi"><b>✘ 1 gol</b><span>Partido del día: Willem II 1-0 Feyenoord (92 %)</span></div><div class="kpi g"><b>4/5</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>17/20</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi"><b>12/18</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>29/38</b><span>Over 1.5 de 70 % o más (76 %)</span></div><div class="kpi g"><b>5/7</b><span>Over 2.5 con señal (71 %)</span></div><div class="kpi"><b>3/43</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES PLATINO 4/5, GOLES ESTÁNDAR 17/20 y GOLES OPTIMISTAS 12/18 (no hubo GOL ÉLITE). Fallos en Over 1.5 de 70 % o más: Willem II 1-0 Feyenoord (92 %), Fortuna Sittard 0-0 PEC Zwolle (85 %), Lens 0-1 Le Havre (85 %), Paris FC 0-0 Le Mans (84 %), Nápoles 0-1 Lecce (79 %), La Serena 0-0 Audax (76 %), Limache 1-0 Concepción (75 %), Forest 0-0 Brighton (72 %) y Bucaramanga 1-0 Millonarios (71 %). Over 2.5 con señal: Willem II–Feyenoord (78 %) y Friburgo 1-1 Hoffenheim (67 %) no llegaron a 3 goles. Marcadores exactos: Lille 1-1 Auxerre, Brentford 1-1 Man City y Huachipato 1-1 Ñublense. Acumulado de la galería (37 jornadas publicadas): 32/33 GOL ÉLITE y 511/660 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: domingo 6 de diciembre</h3><p class="legal">38 partidos terminados en 13 ligas, cada uno con su fuente (Sportschau, ZDF, t-online, Sky, ESPN, webs oficiales de clubes, El Universo, En Cancha, La Nación, Noticias Caracol y otros; ver fuentes al pie). ADO Den Haag–Excelsior se aplazó: anulado.</p>
+<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Ajax 4-0 Utrecht (91 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>10/13</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi"><b>16/24</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>23/31</b><span>Over 1.5 de 70 % o más (74 %)</span></div><div class="kpi g"><b>5/6</b><span>Over 2.5 con señal (83 %)</span></div><div class="kpi"><b>3/38</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES PLATINO 1/1, GOLES ESTÁNDAR 10/13 y GOLES OPTIMISTAS 16/24 (no hubo GOL ÉLITE). Fallos en Over 1.5 de 70 % o más: Milan 1-0 Parma (86 %), Marsella 1-0 Niza (83 %), Cobresal 1-0 Colo-Colo (82 %), Newcastle 0-1 Sunderland (79 %), U. de Chile 0-1 La Calera (77 %), Estrela 1-0 Gil Vicente (77 %), Técnico Universitario 1-0 Orense (72 %) y Schalke 0-1 Dortmund (71 %). Over 2.5 con señal: Milan–Parma (65 %) no llegó a 3 goles. Marcadores exactos: Athletic 1-1 Real Madrid, Tottenham 1-1 Arsenal y Chivas 1-1 Monterrey. Acumulado de la galería (38 jornadas publicadas): 32/33 GOL ÉLITE y 534/691 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -341,7 +341,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-06"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-07"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

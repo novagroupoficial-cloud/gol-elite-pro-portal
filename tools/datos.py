@@ -1,4 +1,4 @@
-# Tablas casa/fuera — domingo 6-dic-2026 (bloque DOM06 al final) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — lunes 7-dic-2026 (bloque LUN07 al final) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -998,6 +998,51 @@ DOM06=[
  ('MEX','Cruz Azul',2,0,'Toluca'),  # 2026-12-05 https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607229/cruz-azul-toluca-resultado-semifinal-apertura-2026
 ]
 for _lg,_a,_ga,_gb,_b in DOM06:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+# LUN07 (rutina 7-dic-2026): partidos de liga del domingo 6-dic (auditoría en data/2026-12-06/auditoria.json). ADO Den Haag-Excelsior aplazado (https://nos.nl/artikel/2642548) → no se suma.
+LUN07=[
+ ('NED','Heerenveen',2,1,'Cambuur'),  # 2026-12-06 https://www.omropfryslan.nl/nl/nieuws/19008645/live-me-actief-door-onrust-in-heerenveen-sc-heerenveen-wint-spectaculaire-derby-van-cambuur
+ ('ITA','Genoa',2,2,'Torino'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131206/fc-genua_fc-turin/blitztabelle
+ ('ESP','Osasuna',2,0,'Elche'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188218/ca-osasuna_elche-cf/blitztabelle
+ ('GER','Schalke 04',0,1,'Borussia Dortmund'),  # 2026-12-06 https://www.zdfheute.de/sport/Bundesliga-26-27/12193588
+ ('NED','Ajax',4,0,'FC Utrecht'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/niederlande-eredivisie/ma12126205/ajax-amsterdam_fc-utrecht/blitztabelle
+ ('NED','Go Ahead Eagles',3,2,'Twente'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/niederlande-eredivisie/ma12126214/go-ahead-eagles_twente-enschede/blitztabelle
+ ('ENG','Everton',2,2,'Fulham'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153550/everton-fc_fulham-fc/blitztabelle
+ ('ENG','Newcastle',0,1,'Sunderland'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153559/newcastle-united_sunderland-afc/blitztabelle
+ ('ITA','Lazio',2,2,'Atalanta'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131221/lazio-rom_atalanta/blitztabelle
+ ('FRA','Troyes',1,2,'Lyon'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132274/es-troyes-ac_olympique-lyon/blitztabelle
+ ('ESP','Athletic Club',1,1,'Real Madrid'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188212/athletic-club_real-madrid/blitztabelle
+ ('GER','Elversberg',5,2,'VfB Stuttgart'),  # 2026-12-06 https://www.zdfheute.de/sport/Bundesliga-26-27/12194068
+ ('POR','Estrela Amadora',1,0,'Gil Vicente'),  # 2026-12-06 https://sport.sky.de/fussball/estrela-vs-gil-vicente/564273
+ ('POR','Rio Ave',2,2,'Casa Pia'),  # 2026-12-06 https://www.voetbalkrant.com/portugal/primeira-liga/2026-2027/kalender/speeldag-13/rio-ave/casa-pia-ac/reacties
+ ('FRA','Rennes',4,3,'Brest'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132295/stade-rennais_stade-brest/blitztabelle
+ ('ENG','Tottenham',1,1,'Arsenal'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153565/tottenham-hotspur_arsenal-fc/blitztabelle
+ ('ITA','Juventus',4,0,'Udinese'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131218/juventus-turin_udinese-calcio/blitztabelle
+ ('USA','Charlotte FC',3,1,'FC Cincinnati'),  # 2026-12-06 https://www.fccincinnati.com/news/fc-cincinnati-end-2026-mls-cup-playoffs-run-in-3-1-loss-to-charlotte-fc-as-too-many-moments-just-don-t-go-their-way
+ ('ESP','Getafe',0,3,'Valencia'),  # 2026-12-06 https://www.t-online.de/sport/live-ticker/fussball/primera-division/sdc_fm-59048/getafe-valencia-primera-division-im-liveticker.html
+ ('POR','Estoril',0,0,'Guimaraes'),  # 2026-12-06 https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/06/estoril-empata-sem-golos-e-continua-sem-vencer/496431/
+ ('ECU','Deportivo Cuenca',1,0,'Delfín'),  # 2026-12-06 https://www.eldiario.ec/deportes/delfin-cae-en-cuenca-y-llega-con-minimas-opciones-de-salvacion-a-la-ultima-fecha-06122026/
+ ('ECU','Técnico Universitario',1,0,'Orense'),  # 2026-12-06 https://www.eluniverso.com/deportes/campeonato-ecuatoriano/orense-pierde-0-1-contra-tecnico-universitario-y-en-la-ultima-fecha-un-empate-ante-manta-fc-le-bastara-para-salvar-la-categoria-nota/
+ ('ITA','AC Milan',1,0,'Parma'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131200/ac-mailand_parma-calcio-1913/blitztabelle
+ ('FRA','Marseille',1,0,'Nice'),  # 2026-12-06 https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132283/olympique-marseille_ogc-nizza/blitztabelle
+ ('ESP','Atlético de Madrid',5,6,'Real Betis'),  # 2026-12-06 https://www.t-online.de/sport/live-ticker/fussball/primera-division/sdc_fm-59046/atl-madrid-betis-primera-division-im-liveticker.html
+ ('USA','FC Dallas',0,2,'St Louis City'),  # 2026-12-06 https://www.espn.com/soccer/match/_/gameId/401937600/st-louis-city-sc-fc-dallas
+ ('POR','Famalicao',3,1,'Academico Viseu'),  # 2026-12-06 https://www.thescore.com/ptpl/event/100605
+ ('CHI','U. de Chile',0,1,'Union La Calera'),  # 2026-12-06 https://duplos.cl/deportes/futbol-chileno-tabla-posiciones-final-liga-primera-2026-descenso-clasificados/291291/2026/12/06/
+ ('CHI','Cobresal',1,0,'Colo-Colo'),  # 2026-12-06 https://www.encancha.cl/futbol-chileno/primera/2026/12/6/cobresal-vencio-a-colo-colo-y-evito-el-descenso-a-primera-b-328097.html
+ ('CHI','OHiggins',2,1,'Coquimbo Unido'),  # 2026-12-06 https://duplos.cl/deportes/futbol-chileno-tabla-posiciones-final-liga-primera-2026-descenso-clasificados/291291/2026/12/06/
+ ('CHI','U. Concepcion',0,3,'U. Catolica'),  # 2026-12-06 https://www.encancha.cl/futbol-chileno/primera/2026/12/6/tabla-de-posiciones-de-la-ultima-fecha-de-la-liga-de-primera-327938.html
+ ('ECU','Barcelona SC',2,1,'Macará'),  # 2026-12-06 https://www.eluniverso.com/deportes/campeonato-ecuatoriano/asi-queda-la-tabla-de-posiciones-del-primer-hexagonal-de-liga-pro-tras-el-triunfo-de-barcelona-sc-el-ultimo-cupo-a-copa-libertadores-se-define-en-la-fecha-10-nota/
+ ('ARG','River Plate',6,1,'Independiente'),  # 2026-12-06 https://www.ambito.com/deportes/river-vs-independiente-las-semifinales-del-torneo-clausura-horario-tv-y-posibles-formaciones-n6352969
+ ('COL','Once Caldas',0,1,'Santa Fe'),  # 2026-12-06 https://www.espn.com.co/futbol/colombia/nota/_/id/17611161/once-caldas-vs-santa-fe-liga-betplay-cuadrangulares
+ ('COL','Independiente Medellín',2,0,'Atlético Nacional'),  # 2026-12-06 https://www.noticiascaracol.com/golcaracol/futbol-colombiano/medellin-se-quedo-con-el-clasico-y-suena-con-la-final-2-0-sobre-nacional-en-liga-betplay-2026-ii-rg10
+ ('USA','Vancouver Whitecaps',4,2,'San Jose Earthquakes'),  # 2026-12-06 https://africa.espn.com/football/match/_/gameId/401937447
+ ('ARG','Rosario Central',2,0,'Boca Juniors'),  # 2026-12-06 https://www.lanacion.com.ar/deportes/canchallena/rosario-central-vencio-por-2-0-a-boca-juniors-por-el-torneo-clausura-2026-nid07122026/
+ ('MEX','Guadalajara',1,1,'Monterrey'),  # 2026-12-06 https://www.informador.mx/deportes/chivas-elimina-a-monterrey-y-se-instala-en-la-final-del-apertura-2026-20261206-0090.html
+]
+for _lg,_a,_ga,_gb,_b in LUN07:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 

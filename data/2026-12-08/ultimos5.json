@@ -1,0 +1,16 @@
+{
+ "partidos": {
+  "Universitario|Alianza Lima": {
+   "Universitario": {
+    "ultimos5": "sin dato",
+    "nota": "La ficha del partido (Fútbol Total) no fue accesible desde la rutina; dato parcial con fuente: 2026-12-04 Universitario 3-1 Sport Huancayo (casa, semifinal)",
+    "fuente": "https://ahora.com.pe/deportes/universitario-vencio-sport-huancayo-final-alianza-lima"
+   },
+   "Alianza Lima": {
+    "ultimos5": "sin dato",
+    "nota": "Ficha no accesible desde la rutina"
+   },
+   "cuotas": "sin dato"
+  }
+ }
+}

@@ -1946,3 +1946,39 @@ LLEGAN={
   "Fuentes: FootballPredictions.com, Fútbol Total"
  ],
 }
+
+# ---- Martes 8-dic-2026 (rutina diaria): previas reales de cada partido ----
+LINK={
+ 'Universitario|Alianza Lima':('Final de la Liga 1: Universitario recibe a Alianza Lima en el Monumental; en 2026 la U ganó los dos clásicos (1-0 y 2-1)', 'Caretas', 'https://caretas.pe/deportes/universitario-alianza-lima-final-liga-1/'),
+ 'América de Cali|Bucaramanga':('América necesita ganarle a Bucaramanga y esperar lo que pase en Bogotá para llegar a la final', 'Semana', 'https://www.semana.com/deportes/articulo/millonarios-vs-cali-y-america-vs-bucaramanga-hora-y-canal-para-ver-los-partidos-decisivos/202639/'),
+ 'Millonarios|Deportivo Cali':('Millonarios, líder del grupo B con 8 puntos, recibe al eliminado Deportivo Cali: ganar lo acerca a la final', 'Infobae', 'https://www.infobae.com/colombia/deportes/2026/12/07/millonarios-vs-deportivo-cali-hora-y-donde-ver-uno-de-los-partidos-que-definira-un-clasificado-a-la-final-de-la-liga-betplay-2026-ii/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Universitario|Alianza Lima','Millonarios|Deportivo Cali','América de Cali|Bucaramanga']
+COL.update({'Universitario':'#f2e6c9','Alianza Lima':'#0a1f5c','América de Cali':'#c8102e','Bucaramanga':'#f5c400','Millonarios':'#0a2a66','Deportivo Cali':'#0b7a3a'})
+ACIERTOS=[
+ ('Fiorentina vs Cagliari', '3-1', '81 % · lun 7', 'AGI', 'https://www.agi.it/sport/news/2026-12-07/fiorentina-cagliari-serie-a-calcio-40341982/'),
+ ('Venezia vs Sassuolo', '2-1', '79 % · lun 7', 't-online', 'https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57558/venezia-fc-sassuolo-serie-a-im-liveticker.html'),
+ ('Sevilla vs Málaga', '6-1', '72 % · lun 7', 'GidStats', 'https://gidstats.com/es/futbol/la-liga/2026-12-07-1570481-sevilla-malaga/'),
+ ('Alverca vs Moreirense', '4-2', '72 % · lun 7', 'Observador', 'https://observador.pt/2026/12/07/alverca-vence-moreirense-por-4-2-na-13-a-jornada-e-sobe-ao-nono-lugar-da-i-liga/'),
+]
+LLEGAN={
+ "Universitario|Alianza Lima": [
+  "Final de ida de la Liga 1 2026 en el Monumental (martes 8, 6:00 p. m.); la vuelta es el domingo 13 en Matute (Caretas)",
+  "En 2026 Universitario ganó los dos clásicos: 1-0 en el Apertura (gol de Martín Pérez Guedes) y 2-1 en Matute en el Clausura (Valera y Alzugaray; Girotti para Alianza) (Caretas)",
+  "Universitario llegó a la final tras vencer 3-1 a Sport Huancayo el 4 de diciembre (Ahora)",
+  "Fuentes: Caretas, Ahora"
+ ],
+ "Millonarios|Deportivo Cali": [
+  "Grupo B tras la fecha 5: Millonarios 8 pts (+3), Bucaramanga 8 (+1), América 6 y Cali 3, ya eliminado (Infobae / Publimetro)",
+  "Millonarios viene de perder 1-0 en Bucaramanga (gol de Luciano Pons al 50') (Infobae)",
+  "Cali pelea un cupo a la Copa Sudamericana por la reclasificación: es 8.º con 65 puntos (Semana)",
+  "Fuentes: Infobae, Publimetro, Semana"
+ ],
+ "América de Cali|Bucaramanga": [
+  "América (6 pts) debe ganar y esperar que Millonarios no gane; tiene el «punto invisible» por terminar 2.º en la fase regular (Semana / Infobae)",
+  "Bucaramanga (8 pts) clasifica si gana y Millonarios no supera su diferencia de gol (Semana)",
+  "América viene de empatar 2-2 con Deportivo Cali en Palmaseca (Publimetro)",
+  "Fuentes: Semana, Infobae, Publimetro"
+ ],
+}

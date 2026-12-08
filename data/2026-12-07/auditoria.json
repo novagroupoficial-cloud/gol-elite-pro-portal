@@ -1,0 +1,174 @@
+{
+ "fecha": "2026-12-07",
+ "auditado": "2026-12-08 05:5x ECU (rutina diaria)",
+ "partidos": 4,
+ "terminados": 4,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   3,
+   3
+  ],
+  "Total >=70": [
+   4,
+   4
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   0,
+   4
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   3,
+   3
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Fiorentina vs Cagliari",
+  "over15": 81.4,
+  "resultado": "3-1",
+  "goles": 4,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.agi.it/sport/news/2026-12-07/fiorentina-cagliari-serie-a-calcio-40341982/"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "12:30",
+   "liga": "ITA",
+   "local": "Venezia",
+   "visita": "Sassuolo",
+   "resultado": "2-1",
+   "estado": "terminado",
+   "over15": 78.6,
+   "over25": 54.2,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57558/venezia-fc-sassuolo-serie-a-im-liveticker.html"
+  },
+  {
+   "hora": "14:45",
+   "liga": "ITA",
+   "local": "Fiorentina",
+   "visita": "Cagliari",
+   "resultado": "3-1",
+   "estado": "terminado",
+   "over15": 81.4,
+   "over25": 58.4,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.agi.it/sport/news/2026-12-07/fiorentina-cagliari-serie-a-calcio-40341982/"
+  },
+  {
+   "hora": "15:00",
+   "liga": "ESP",
+   "local": "Sevilla",
+   "visita": "Málaga",
+   "resultado": "6-1",
+   "estado": "terminado",
+   "over15": 72.4,
+   "over25": 45.8,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+   "goles": 7,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://gidstats.com/es/futbol/la-liga/2026-12-07-1570481-sevilla-malaga/"
+  },
+  {
+   "hora": "15:15",
+   "liga": "POR",
+   "local": "Alverca",
+   "visita": "Moreirense",
+   "resultado": "4-2",
+   "estado": "terminado",
+   "over15": 71.5,
+   "over25": 44.6,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-07 05:39 ECU (UTC-5)",
+   "goles": 6,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://observador.pt/2026/12/07/alverca-vence-moreirense-por-4-2-na-13-a-jornada-e-sobe-ao-nono-lugar-da-i-liga/"
+  }
+ ],
+ "fuentes_adicionales": [
+  "https://www.sportmediaset.mediaset.it/calcio/seriea/serie-a-fiorentina-cagliari-3-1-la-doppietta-di-pellegrino-e-oulai-salvano-i-viola_119876729-202602k.shtml",
+  "https://gidstats.com/football/serie-a/2026-12-07-1550226-venezia-vs-sassuolo/",
+  "https://www.thescore.com/ptpl/event/100609"
+ ],
+ "nota": "Lunes 7 con solo 4 partidos sellados: los 4 cumplieron Over 1.5 (14 goles). Ninguno tenía señal de Over 2.5 ≥65 %, aunque los 4 terminaron con 3+ goles. Marcadores exactos 0/4.",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   20.7,
+   100.0
+  ],
+  "GOLES OPTIMISTAS": [
+   43.8,
+   100.0
+  ],
+  "Total >=70": [
+   51.0,
+   100.0
+  ]
+ }
+}

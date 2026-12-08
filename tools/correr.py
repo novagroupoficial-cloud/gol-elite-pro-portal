@@ -1,11 +1,10 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — lunes 7-dic-2026 (rutina diaria 05:2x ECU). Calendario: fantacalcio.it + sport-flash IT + t-online (ITA), laliga.com (ESP), sport-flash PT/CH + gidstats (POR). SportyTrader no accesible desde la rutina.
- ('12:30','ITA','Venezia','Sassuolo'),
- ('14:45','ITA','Fiorentina','Cagliari'),
- ('15:00','ESP','Sevilla','Málaga'),
- ('15:15','POR','Alverca','Moreirense'),
+P=[ # hora (Ecuador), liga, local, visita — martes 8-dic-2026 (rutina diaria 05:2x ECU). Calendario: noticiasrcn.com + clarosports.com (COL, fecha 6 cuadrangulares grupo B: 8:15 p. m. COL = ECU según semana.com, infobae y bogota.gov.co; la hora original 5:15 p. m. fue movida por Dimayor), caretas.pe (PER, final de ida, 6:00 p. m. PER = ECU). SportyTrader no accesible desde la rutina. Champions League: sin pronóstico (copas).
+ ('18:00','PER','Universitario','Alianza Lima'),
+ ('20:15','COL','América de Cali','Bucaramanga'),
+ ('20:15','COL','Millonarios','Deportivo Cali'),
 ]
 out=[]
 for h,lg,a,b in P:

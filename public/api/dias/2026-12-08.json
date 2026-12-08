@@ -1,0 +1,131 @@
+{
+ "fecha": "2026-12-08",
+ "actualizado": "2026-12-08 05:37 ECU (UTC-5)",
+ "zona_horaria": "America/Guayaquil (UTC-5)",
+ "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
+ "fuente_sellada": "data/2026-12-08/pronosticos.json",
+ "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
+ "orden": "de mayor a menor Over 1.5",
+ "resumen_del_dia": {
+  "terminados": 0,
+  "total": 3,
+  "over15_70": [
+   0,
+   0
+  ],
+  "over25_senal": [
+   0,
+   0
+  ],
+  "marcadores_exactos": 0
+ },
+ "rango_80_90": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "18:00",
+   "liga": "Liga 1",
+   "local": "Universitario",
+   "visitante": "Alianza Lima",
+   "over15": 81.1,
+   "over25": 57.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 20,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 10
+   },
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "18:00",
+   "liga": "Liga 1",
+   "local": "Universitario",
+   "visitante": "Alianza Lima",
+   "over15": 81.1,
+   "over25": 57.8,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 20,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 10
+   },
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "20:15",
+   "liga": "Liga BetPlay",
+   "local": "América de Cali",
+   "visitante": "Bucaramanga",
+   "over15": 74.6,
+   "over25": 48.7,
+   "marcador": "1-1",
+   "goles_esperados": 2.6,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 12,
+    "gf": 24,
+    "gc": 9
+   },
+   "fuera_visitante": {
+    "pj": 11,
+    "gf": 18,
+    "gc": 13
+   },
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "20:15",
+   "liga": "Liga BetPlay",
+   "local": "Millonarios",
+   "visitante": "Deportivo Cali",
+   "over15": 63.4,
+   "over25": 35.3,
+   "marcador": "1-0",
+   "goles_esperados": 2.1,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 11,
+    "gf": 17,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 12,
+    "gf": 13,
+    "gc": 12
+   },
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "sin_pronostico": []
+}

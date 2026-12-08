@@ -1,0 +1,100 @@
+[
+ {
+  "hora": "18:00",
+  "liga": "PER",
+  "local": "Universitario",
+  "visita": "Alianza Lima",
+  "casa": [
+   9,
+   20,
+   11
+  ],
+  "fuera": [
+   8,
+   11,
+   10
+  ],
+  "HG": 1.83,
+  "AG": 1.21,
+  "lambda_local": 1.74,
+  "lambda_visita": 1.27,
+  "goles_esperados": 3.0,
+  "over15": 81.1,
+  "over25": 57.8,
+  "under25": 42.2,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+  "fuente_calendario": "https://caretas.pe/deportes/universitario-alianza-lima-final-liga-1/ + https://larepublica.pe/deportes/2026/12/08/partidos-de-hoy-martes-8-de-diciembre-horarios-y-canales-para-ver-futbol-en-vivo-553273 (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py PER (tablas casa/fuera acumuladas con fuente por resultado; bloque MAR08) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "20:15",
+  "liga": "COL",
+  "local": "América de Cali",
+  "visita": "Bucaramanga",
+  "casa": [
+   12,
+   24,
+   9
+  ],
+  "fuera": [
+   11,
+   18,
+   13
+  ],
+  "HG": 1.4,
+  "AG": 1.05,
+  "lambda_local": 1.51,
+  "lambda_visita": 1.11,
+  "goles_esperados": 2.6,
+  "over15": 74.6,
+  "over25": 48.7,
+  "under25": 51.3,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+  "fuente_calendario": "https://www.semana.com/deportes/articulo/millonarios-vs-cali-y-america-vs-bucaramanga-hora-y-canal-para-ver-los-partidos-decisivos/202639/ + https://bogota.gov.co/mi-ciudad/gobierno/2026-12/millonarios-vs-deportivo-cali-en-bogota-martes-8-de-diciembre-de-2026 + https://www.infobae.com/colombia/deportes/2026/12/07/millonarios-vs-deportivo-cali-hora-y-donde-ver-uno-de-los-partidos-que-definira-un-clasificado-a-la-final-de-la-liga-betplay-2026-ii/ (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py COL (tablas casa/fuera acumuladas con fuente por resultado; bloque MAR08) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública",
+  "nota_hora": "Hora corregida antes de publicar: 17:15 → 20:15 ECU (Dimayor movió la fecha 6 del grupo B a las 8:15 p. m.; fuentes: https://bogota.gov.co/mi-ciudad/gobierno/2026-12/millonarios-vs-deportivo-cali-en-bogota-martes-8-de-diciembre-de-2026 y https://www.semana.com/deportes/articulo/millonarios-vs-cali-y-america-vs-bucaramanga-hora-y-canal-para-ver-los-partidos-decisivos/202639/). El pronóstico no cambia."
+ },
+ {
+  "hora": "20:15",
+  "liga": "COL",
+  "local": "Millonarios",
+  "visita": "Deportivo Cali",
+  "casa": [
+   11,
+   17,
+   5
+  ],
+  "fuera": [
+   12,
+   13,
+   12
+  ],
+  "HG": 1.4,
+  "AG": 1.05,
+  "lambda_local": 1.29,
+  "lambda_visita": 0.82,
+  "goles_esperados": 2.1,
+  "over15": 63.4,
+  "over25": 35.3,
+  "under25": 64.7,
+  "marcador": "1-0",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+  "fuente_calendario": "https://www.semana.com/deportes/articulo/millonarios-vs-cali-y-america-vs-bucaramanga-hora-y-canal-para-ver-los-partidos-decisivos/202639/ + https://bogota.gov.co/mi-ciudad/gobierno/2026-12/millonarios-vs-deportivo-cali-en-bogota-martes-8-de-diciembre-de-2026 + https://www.infobae.com/colombia/deportes/2026/12/07/millonarios-vs-deportivo-cali-hora-y-donde-ver-uno-de-los-partidos-que-definira-un-clasificado-a-la-final-de-la-liga-betplay-2026-ii/ (SportyTrader no accesible desde la rutina)",
+  "fuente_datos": "manual: tools/datos.py COL (tablas casa/fuera acumuladas con fuente por resultado; bloque MAR08) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública",
+  "nota_hora": "Hora corregida antes de publicar: 17:15 → 20:15 ECU (Dimayor movió la fecha 6 del grupo B a las 8:15 p. m.; fuentes: https://bogota.gov.co/mi-ciudad/gobierno/2026-12/millonarios-vs-deportivo-cali-en-bogota-martes-8-de-diciembre-de-2026 y https://www.semana.com/deportes/articulo/millonarios-vs-cali-y-america-vs-bucaramanga-hora-y-canal-para-ver-los-partidos-decisivos/202639/). El pronóstico no cambia."
+ }
+]

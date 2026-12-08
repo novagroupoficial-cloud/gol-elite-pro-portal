@@ -1,48 +1,48 @@
 {
- "local": "Fiorentina",
- "fecha_larga": "Lunes 7 de diciembre de 2026",
- "desde": "05:39",
+ "local": "Universitario",
+ "fecha_larga": "Martes 8 de diciembre de 2026",
+ "desde": "05:28",
  "contexto": [
-  "Fiorentina en casa: 3,3 goles por partido en sus 6 de local (7 a favor y 13 en contra).",
-  "Cagliari de visita: 2,9 goles por partido (7 a favor y 13 en contra en 7).",
-  "Fiorentina, 16.ª con 9 puntos, tiene 29 goles en contra en 13 jornadas; Cagliari, 12.º, solo marcó 10 (Fútbol Total)."
+  "Universitario en casa: 3,4 goles por partido (20 a favor y 11 en contra en 9).",
+  "Alianza Lima de visita: 2,6 goles por partido (11 y 10 en 8).",
+  "Final de ida; en 2026 la U ganó los 2 clásicos: 1-0 y 2-1 (Caretas)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el domingo 6",
-  "titulo": "Domingo 6 · 13 ligas · 38 partidos con fuente",
+  "encabezado": "Así nos fue el lunes 7",
+  "titulo": "Lunes 7 · 3 ligas · 4 partidos con fuente",
   "tiles": [
    [
     "1/1",
-    "Partido del día (Ajax 4-0 Utrecht)",
+    "Partido del día (Fiorentina 3-1 Cagliari)",
     "verde"
    ],
    [
-    "27/38",
+    "4/4",
     "Over 1.5 en todos los partidos",
     "verde"
    ],
    [
-    "23/31",
+    "4/4",
     "Over 1.5 de 70 % o más",
     "verde"
    ],
    [
-    "5/6",
-    "Over 2.5 con señal",
-    "verde"
+    "0/4",
+    "Marcadores exactos",
+    ""
    ]
   ],
-  "nota": "Acertamos Ajax 4-0 Utrecht (91 % · 4 goles), Go Ahead 3-2 Twente (88 % · 5), Charlotte 3-1 Cincinnati (88 % · 4) y Elversberg 5-2 Stuttgart (87 % · 7). Fallaron Milan 1-0 Parma (86 % · 1 gol), Marsella 1-0 Niza (83 % · 1) y Cobresal 1-0 Colo-Colo (82 % · 1). Marcadores exactos: 3/38. ADO–Excelsior, aplazado."
+  "nota": "Acertamos Fiorentina 3-1 Cagliari (81 % · 4 goles), Venezia 2-1 Sassuolo (79 % · 3), Sevilla 6-1 Málaga (72 % · 7) y Alverca 4-2 Moreirense (72 % · 6). Sin fallos en Over 1.5. No hubo señales de Over 2.5 de 65 % o más. Marcadores exactos: 0/4."
  },
  "acierto": {
   "encabezado": "Partido del día de ayer",
-  "fecha": "Domingo 6",
-  "local": "Ajax",
-  "visita": "FC Utrecht",
-  "liga": "Eredivisie · jornada 15",
-  "resultado": "4-0",
-  "over15": 90.9,
+  "fecha": "Lunes 7",
+  "local": "Fiorentina",
+  "visita": "Cagliari",
+  "liga": "Serie A · jornada 14",
+  "resultado": "3-1",
+  "over15": 81.4,
   "goles": "4",
-  "sellado": "05:37 ECU del 6-dic"
+  "sellado": "05:39 ECU del 7-dic"
  }
 }

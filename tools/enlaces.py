@@ -1982,3 +1982,29 @@ LLEGAN={
   "Fuentes: Semana, Infobae, Publimetro"
  ],
 }
+
+# ---- Miércoles 9-dic-2026 (rutina diaria): previas reales de cada partido ----
+LINK={
+ 'Atlético Nacional|Once Caldas':('Duelo de eliminados en el Atanasio: Nacional cierra un 2026 sin títulos ante Once Caldas', 'ESPN', 'https://espndeportes.espn.com/futbol/colombia/nota/_/id/17615880/nacional-vs-once-caldas-fecha-6-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo'),
+ 'Santa Fe|Independiente Medellín':('Medellín llega con un empate a favor y Santa Fe está obligado a ganar en El Campín para ir a la final', 'Diario Occidente', 'https://occidente.co/deportes/medellin-vs-santa-fe-fase-final-grupo-a/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Santa Fe|Independiente Medellín','Atlético Nacional|Once Caldas']
+COL.update({'Santa Fe':'#c8102e','Independiente Medellín':'#0a3d91','Atlético Nacional':'#0b8a3c','Once Caldas':'#f2f2f2'})
+ACIERTOS=[
+ ('América de Cali vs Bucaramanga', '1-2', '75 % · mar 8', 'Gol Caracol', 'https://www.noticiascaracol.com/golcaracol/futbol-colombiano/tabla-de-posiciones-del-grupo-b-de-liga-betplay-2026-ii-bucaramanga-clasifico-a-la-final-so35'),
+]
+LLEGAN={
+ "Santa Fe|Independiente Medellín": [
+  "Grupo A tras la fecha 5: Medellín 9 puntos (+1), Santa Fe 8 (+3), Nacional 6 y Once Caldas 4, ya eliminados (Minuto60 / Diario Occidente)",
+  "Santa Fe debe ganar en El Campín; a Medellín le alcanza el empate (Win Sports / Diario Occidente)",
+  "Santa Fe viene de ganar 1-0 en Manizales (gol de Ómar Fernández Frasica al 38'); Medellín, de ganarle 2-0 el clásico a Nacional con goles de Quintero y Simarra (Minuto60)",
+  "Fuentes: Minuto60, Diario Occidente, Win Sports"
+ ],
+ "Atlético Nacional|Once Caldas": [
+  "Los dos ya están eliminados; el partido cuenta para la reclasificación (ESPN / ClaroSports)",
+  "Goleadores del semestre: Alfredo Morelos 9 goles en Nacional y Jefry Zapata 6 en Once Caldas (ESPN)",
+  "En los cuadrangulares empataron 0-0 en Manizales el 21 de noviembre (ESPN / ClaroSports)",
+  "Fuentes: ESPN, ClaroSports"
+ ],
+}

@@ -1,0 +1,159 @@
+{
+ "fecha": "2026-12-08",
+ "auditado": "2026-12-09 05:3x ECU (rutina diaria)",
+ "partidos": 3,
+ "terminados": 3,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ],
+  "Total >=70": [
+   1,
+   2
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   0,
+   3
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Universitario vs Alianza Lima",
+  "over15": 81.1,
+  "resultado": "0-1",
+  "goles": 1,
+  "acierto": false,
+  "estado": "terminado",
+  "fuente": "https://www.americatv.com.pe/deportes/futbol-peruano/alianza-lima-vencio-1-0-universitario-primera-final-liga-1-2026-resumen-y-goles-paolo-guerrero-pablo-guede-alex-valera-eryc-castillo-n457438"
+ },
+ "fallos_over15_70": [
+  "Universitario 0-1 Alianza Lima (Over 1,5 al 81,1 % · hubo 1 gol)"
+ ],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [
+  "Millonarios 2-2 Deportivo Cali (Over 1,5 al 63,4 % · hubo 4 goles)"
+ ],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "18:00",
+   "liga": "PER",
+   "local": "Universitario",
+   "visita": "Alianza Lima",
+   "resultado": "0-1",
+   "estado": "terminado",
+   "over15": 81.1,
+   "over25": 57.8,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "goles": 1,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.americatv.com.pe/deportes/futbol-peruano/alianza-lima-vencio-1-0-universitario-primera-final-liga-1-2026-resumen-y-goles-paolo-guerrero-pablo-guede-alex-valera-eryc-castillo-n457438"
+  },
+  {
+   "hora": "20:15",
+   "liga": "COL",
+   "local": "América de Cali",
+   "visita": "Bucaramanga",
+   "resultado": "1-2",
+   "estado": "terminado",
+   "over15": 74.6,
+   "over25": 48.7,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/tabla-de-posiciones-del-grupo-b-de-liga-betplay-2026-ii-bucaramanga-clasifico-a-la-final-so35"
+  },
+  {
+   "hora": "20:15",
+   "liga": "COL",
+   "local": "Millonarios",
+   "visita": "Deportivo Cali",
+   "resultado": "2-2",
+   "estado": "terminado",
+   "over15": 63.4,
+   "over25": 35.3,
+   "marcador": "1-0",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-08 05:28 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/tabla-de-posiciones-del-grupo-b-de-liga-betplay-2026-ii-bucaramanga-clasifico-a-la-final-so35"
+  }
+ ],
+ "fuentes_adicionales": [
+  "https://www.infobae.com/peru/deportes/2026/12/08/universitario-vs-alianza-lima-en-vivo-hoy-minuto-a-minuto-partido-estadio-monumental-final-ida-liga-1-2026-goles-resumen-resultado/",
+  "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-millonarios-vs-cali-minuto-a-minuto-y-goles-grupo-b-484357"
+ ],
+ "nota": "Universitario 0-1 Alianza Lima (gol de Paolo Guerrero, final de ida de la Liga 1; América TV e Infobae). América 1-2 Bucaramanga (gol de Emerson Batalla al 86') y Millonarios 2-2 Deportivo Cali (Gol Caracol, Win Sports): Bucaramanga clasificó a la final. Pronósticos sellados el 8-dic a las 05:28 ECU, sin modificar. No había resultados-en-vivo.json de ese día.",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   0.0,
+   79.3
+  ],
+  "GOLES OPTIMISTAS": [
+   20.7,
+   100.0
+  ],
+  "Total >=70": [
+   9.5,
+   90.5
+  ]
+ }
+}

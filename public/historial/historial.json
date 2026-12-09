@@ -1364,5 +1364,38 @@
    "Alverca 4-2 Moreirense (Over 1.5 al 71,5 % · hubo 6 goles)"
   ],
   "partidos": 4
+ },
+ {
+  "fecha": "2026-12-08",
+  "titulo": "Martes 8 de diciembre de 2026",
+  "imagen": "/historial/2026-12-08.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/0",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "1/2",
+    "Over 1.5 de 70 % o más (50 %)"
+   ],
+   [
+    "0/0",
+    "Over 2.5 con señal (sin señales)"
+   ],
+   [
+    "0/3",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Falló el partido del día: Universitario 0-1 Alianza Lima, final de ida de la Liga 1 (dimos Over 1.5 al 81,1 % · hubo 1 gol, de Paolo Guerrero). Cumplió América 1-2 Bucaramanga (Over 1.5 al 74,6 % · hubo 3 goles). Informativo, por debajo de 70 %: Millonarios 2-2 Deportivo Cali (63,4 % · hubo 4 goles). Over 2.5 con señal: ninguna señal de 65 % o más ese día. Marcadores exactos: 0/3. 3 partidos auditados, cada uno con fuente (América TV, Gol Caracol).",
+  "aciertos_destacados": [
+   "América de Cali 1-2 Bucaramanga (Over 1.5 al 74,6 % · hubo 3 goles; Bucaramanga, finalista)",
+   "Millonarios 2-2 Deportivo Cali (Over 1.5 al 63,4 %, informativo · hubo 4 goles)"
+  ],
+  "partidos": 3
  }
 ]

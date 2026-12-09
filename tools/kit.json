@@ -1,48 +1,37 @@
 {
- "local": "Universitario",
- "fecha_larga": "Martes 8 de diciembre de 2026",
- "desde": "05:28",
+ "local": "Santa Fe",
+ "fecha_larga": "Miércoles 9 de diciembre de 2026",
+ "desde": "05:34",
  "contexto": [
-  "Universitario en casa: 3,4 goles por partido (20 a favor y 11 en contra en 9).",
-  "Alianza Lima de visita: 2,6 goles por partido (11 y 10 en 8).",
-  "Final de ida; en 2026 la U ganó los 2 clásicos: 1-0 y 2-1 (Caretas)."
+  "Santa Fe en casa: 2,8 goles por partido (23 a favor y 10 en contra en 12).",
+  "Medellín de visita: 3,2 goles por partido (19 a favor y 19 en contra en 12).",
+  "Grupo A: Medellín 9 pts y Santa Fe 8; Santa Fe debe ganar para ir a la final (Minuto60)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el lunes 7",
-  "titulo": "Lunes 7 · 3 ligas · 4 partidos con fuente",
+  "encabezado": "Así nos fue el martes 8",
+  "titulo": "Martes 8 · 2 ligas · 3 partidos con fuente",
   "tiles": [
    [
-    "1/1",
-    "Partido del día (Fiorentina 3-1 Cagliari)",
-    "verde"
+    "0/1",
+    "Partido del día (Universitario 0-1 Alianza)",
+    ""
    ],
    [
-    "4/4",
+    "2/3",
     "Over 1.5 en todos los partidos",
     "verde"
    ],
    [
-    "4/4",
+    "1/2",
     "Over 1.5 de 70 % o más",
-    "verde"
+    ""
    ],
    [
-    "0/4",
+    "0/3",
     "Marcadores exactos",
     ""
    ]
   ],
-  "nota": "Acertamos Fiorentina 3-1 Cagliari (81 % · 4 goles), Venezia 2-1 Sassuolo (79 % · 3), Sevilla 6-1 Málaga (72 % · 7) y Alverca 4-2 Moreirense (72 % · 6). Sin fallos en Over 1.5. No hubo señales de Over 2.5 de 65 % o más. Marcadores exactos: 0/4."
- },
- "acierto": {
-  "encabezado": "Partido del día de ayer",
-  "fecha": "Lunes 7",
-  "local": "Fiorentina",
-  "visita": "Cagliari",
-  "liga": "Serie A · jornada 14",
-  "resultado": "3-1",
-  "over15": 81.4,
-  "goles": "4",
-  "sellado": "05:39 ECU del 7-dic"
+  "nota": "Falló el partido del día: Universitario 0-1 Alianza Lima (81 % · 1 gol). Acertamos América 1-2 Bucaramanga (75 % · 3 goles); Millonarios 2-2 Cali (63 %, informativo · 4 goles). Sin señales de Over 2.5 de 65 % o más. Marcadores exactos: 0/3."
  }
 }

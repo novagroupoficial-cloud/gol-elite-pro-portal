@@ -1,10 +1,9 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — martes 8-dic-2026 (rutina diaria 05:2x ECU). Calendario: noticiasrcn.com + clarosports.com (COL, fecha 6 cuadrangulares grupo B: 8:15 p. m. COL = ECU según semana.com, infobae y bogota.gov.co; la hora original 5:15 p. m. fue movida por Dimayor), caretas.pe (PER, final de ida, 6:00 p. m. PER = ECU). SportyTrader no accesible desde la rutina. Champions League: sin pronóstico (copas).
- ('18:00','PER','Universitario','Alianza Lima'),
- ('20:15','COL','América de Cali','Bucaramanga'),
- ('20:15','COL','Millonarios','Deportivo Cali'),
+P=[ # hora (Ecuador), liga, local, visita — miércoles 9-dic-2026 (rutina diaria 05:2x ECU). Calendario: rpp.pe y libero.pe (agendas del 9-dic, hora Perú = ECU): COL cuadrangulares fecha 6, grupo A, 7:30 p. m. SportyTrader no accesible desde la rutina. Champions League y Copa Intercontinental: sin pronóstico (copas). Rayo Vallecano–Athletic (LaLiga): reanudación de un partido suspendido, ya empezado → sin pronóstico.
+ ('19:30','COL','Atlético Nacional','Once Caldas'),
+ ('19:30','COL','Santa Fe','Independiente Medellín'),
 ]
 out=[]
 for h,lg,a,b in P:

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 05:37 ECU",
+ "actualizado": "2026-12-09 05:39 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -39,9 +39,10 @@
   "2026-12-01",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
- "partidos": 824,
+ "partidos": 827,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -54,11 +55,11 @@
   },
   "GOLES ESTÁNDAR": {
    "aciertos": 241,
-   "partidos": 307
+   "partidos": 308
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 344,
-   "partidos": 453
+   "aciertos": 346,
+   "partidos": 455
   }
  },
  "over90": {
@@ -69,7 +70,7 @@
  },
  "over80": {
   "aciertos": 297,
-  "partidos": 371
+  "partidos": 372
  },
  "over25_senal": {
   "aciertos": 98,
@@ -77,8 +78,8 @@
  },
  "partido_del_dia": {
   "aciertos": 29,
-  "dias": 38,
-  "racha_actual": 2,
+  "dias": 39,
+  "racha_actual": 0,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -383,6 +384,14 @@
     "goles": 4,
     "acierto": true,
     "over15": 81.4
+   },
+   {
+    "fecha": "2026-12-08",
+    "partido": "Universitario vs Alianza Lima",
+    "resultado": "0-1",
+    "goles": 1,
+    "acierto": false,
+    "over15": 81.1
    }
   ]
  },
@@ -413,60 +422,51 @@
   },
   {
    "franja": "80 a 89 %",
-   "partidos": 307,
+   "partidos": 308,
    "aciertos": 241,
    "prometido": 83.8
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 316,
-   "aciertos": 234,
+   "partidos": 317,
+   "aciertos": 235,
    "prometido": 74.8
   },
   {
    "franja": "menos de 70 %",
-   "partidos": 137,
-   "aciertos": 110,
+   "partidos": 138,
+   "aciertos": 111,
    "prometido": 63.9
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "partidos": [
    {
-    "hora": "14:45",
-    "local": "Fiorentina",
-    "visita": "Cagliari",
-    "over15": 81.4,
-    "resultado": "3-1",
-    "goles": 4,
-    "acierto": true
+    "hora": "18:00",
+    "local": "Universitario",
+    "visita": "Alianza Lima",
+    "over15": 81.1,
+    "resultado": "0-1",
+    "goles": 1,
+    "acierto": false
    },
    {
-    "hora": "12:30",
-    "local": "Venezia",
-    "visita": "Sassuolo",
-    "over15": 78.6,
-    "resultado": "2-1",
+    "hora": "20:15",
+    "local": "América de Cali",
+    "visita": "Bucaramanga",
+    "over15": 74.6,
+    "resultado": "1-2",
     "goles": 3,
     "acierto": true
    },
    {
-    "hora": "15:00",
-    "local": "Sevilla",
-    "visita": "Málaga",
-    "over15": 72.4,
-    "resultado": "6-1",
-    "goles": 7,
-    "acierto": true
-   },
-   {
-    "hora": "15:15",
-    "local": "Alverca",
-    "visita": "Moreirense",
-    "over15": 71.5,
-    "resultado": "4-2",
-    "goles": 6,
+    "hora": "20:15",
+    "local": "Millonarios",
+    "visita": "Deportivo Cali",
+    "over15": 63.4,
+    "resultado": "2-2",
+    "goles": 4,
     "acierto": true
    }
   ]

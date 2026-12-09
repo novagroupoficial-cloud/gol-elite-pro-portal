@@ -1,0 +1,64 @@
+[
+ {
+  "hora": "19:30",
+  "liga": "COL",
+  "local": "Atlético Nacional",
+  "visita": "Once Caldas",
+  "casa": [
+   12,
+   24,
+   10
+  ],
+  "fuera": [
+   12,
+   11,
+   15
+  ],
+  "HG": 1.4,
+  "AG": 1.06,
+  "lambda_local": 1.54,
+  "lambda_visita": 0.92,
+  "goles_esperados": 2.5,
+  "over15": 71.5,
+  "over25": 44.7,
+  "under25": 55.3,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+  "fuente_calendario": "rpp.pe y libero.pe (agendas del 9-dic, 7:30 p. m. hora Perú/Colombia = ECU); SportyTrader no accesible desde la rutina"
+ },
+ {
+  "hora": "19:30",
+  "liga": "COL",
+  "local": "Santa Fe",
+  "visita": "Independiente Medellín",
+  "casa": [
+   12,
+   23,
+   10
+  ],
+  "fuera": [
+   12,
+   19,
+   19
+  ],
+  "HG": 1.4,
+  "AG": 1.06,
+  "lambda_local": 1.66,
+  "lambda_visita": 1.14,
+  "goles_esperados": 2.8,
+  "over15": 77.7,
+  "over25": 52.9,
+  "under25": 47.1,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+  "fuente_calendario": "rpp.pe y libero.pe (agendas del 9-dic, 7:30 p. m. hora Perú/Colombia = ECU); SportyTrader no accesible desde la rutina"
+ }
+]

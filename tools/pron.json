@@ -1,89 +1,64 @@
 [
  {
-  "hora": "18:00",
-  "liga": "PER",
-  "local": "Universitario",
-  "visita": "Alianza Lima",
-  "casa": [
-   9,
-   20,
-   11
-  ],
-  "fuera": [
-   8,
-   11,
-   10
-  ],
-  "HG": 1.83,
-  "AG": 1.21,
-  "lambda_local": 1.74,
-  "lambda_visita": 1.27,
-  "goles_esperados": 3.0,
-  "over15": 81.1,
-  "over25": 57.8,
-  "under25": 42.2,
-  "marcador": "1-1",
-  "categoria": "GOLES ESTÁNDAR",
-  "senal_o25": "informativa",
-  "aviso_mercado": null,
-  "modelo_version": "4.1"
- },
- {
-  "hora": "20:15",
+  "hora": "19:30",
   "liga": "COL",
-  "local": "América de Cali",
-  "visita": "Bucaramanga",
+  "local": "Atlético Nacional",
+  "visita": "Once Caldas",
   "casa": [
    12,
    24,
-   9
+   10
   ],
   "fuera": [
+   12,
    11,
-   18,
-   13
+   15
   ],
   "HG": 1.4,
-  "AG": 1.05,
-  "lambda_local": 1.51,
-  "lambda_visita": 1.11,
-  "goles_esperados": 2.6,
-  "over15": 74.6,
-  "over25": 48.7,
-  "under25": 51.3,
+  "AG": 1.06,
+  "lambda_local": 1.54,
+  "lambda_visita": 0.92,
+  "goles_esperados": 2.5,
+  "over15": 71.5,
+  "over25": 44.7,
+  "under25": 55.3,
   "marcador": "1-1",
   "categoria": "GOLES OPTIMISTAS",
   "senal_o25": "sin señal",
   "aviso_mercado": null,
-  "modelo_version": "4.1"
+  "modelo_version": "4.1",
+  "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+  "fuente_calendario": "rpp.pe y libero.pe (agendas del 9-dic, 7:30 p. m. hora Perú/Colombia = ECU); SportyTrader no accesible desde la rutina"
  },
  {
-  "hora": "20:15",
+  "hora": "19:30",
   "liga": "COL",
-  "local": "Millonarios",
-  "visita": "Deportivo Cali",
+  "local": "Santa Fe",
+  "visita": "Independiente Medellín",
   "casa": [
-   11,
-   17,
-   5
+   12,
+   23,
+   10
   ],
   "fuera": [
    12,
-   13,
-   12
+   19,
+   19
   ],
   "HG": 1.4,
-  "AG": 1.05,
-  "lambda_local": 1.29,
-  "lambda_visita": 0.82,
-  "goles_esperados": 2.1,
-  "over15": 63.4,
-  "over25": 35.3,
-  "under25": 64.7,
-  "marcador": "1-0",
+  "AG": 1.06,
+  "lambda_local": 1.66,
+  "lambda_visita": 1.14,
+  "goles_esperados": 2.8,
+  "over15": 77.7,
+  "over25": 52.9,
+  "under25": 47.1,
+  "marcador": "1-1",
   "categoria": "GOLES OPTIMISTAS",
   "senal_o25": "sin señal",
   "aviso_mercado": null,
-  "modelo_version": "4.1"
+  "modelo_version": "4.1",
+  "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+  "fuente_calendario": "rpp.pe y libero.pe (agendas del 9-dic, 7:30 p. m. hora Perú/Colombia = ECU); SportyTrader no accesible desde la rutina"
  }
 ]

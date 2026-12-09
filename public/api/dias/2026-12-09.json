@@ -1,0 +1,78 @@
+{
+ "fecha": "2026-12-09",
+ "actualizado": "2026-12-09 05:39 ECU (UTC-5)",
+ "zona_horaria": "America/Guayaquil (UTC-5)",
+ "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
+ "fuente_sellada": "data/2026-12-09/pronosticos.json",
+ "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
+ "orden": "de mayor a menor Over 1.5",
+ "resumen_del_dia": {
+  "terminados": 0,
+  "total": 2,
+  "over15_70": [
+   0,
+   0
+  ],
+  "over25_senal": [
+   0,
+   0
+  ],
+  "marcadores_exactos": 0
+ },
+ "rango_80_90": [],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "19:30",
+   "liga": "Liga BetPlay",
+   "local": "Santa Fe",
+   "visitante": "Independiente Medellín",
+   "over15": 77.7,
+   "over25": 52.9,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 12,
+    "gf": 23,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 12,
+    "gf": 19,
+    "gc": 19
+   },
+   "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "19:30",
+   "liga": "Liga BetPlay",
+   "local": "Atlético Nacional",
+   "visitante": "Once Caldas",
+   "over15": 71.5,
+   "over25": 44.7,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 12,
+    "gf": 24,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 12,
+    "gf": 11,
+    "gc": 15
+   },
+   "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "sin_pronostico": []
+}

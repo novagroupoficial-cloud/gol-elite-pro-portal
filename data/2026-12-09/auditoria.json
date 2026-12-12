@@ -1,0 +1,133 @@
+{
+ "fecha": "2026-12-09",
+ "auditado": "2026-12-12 05:4x ECU (rutina diaria; las rutinas del 10 y 11-dic no corrieron → auditoría de relleno, regla histórico sin huecos)",
+ "partidos": 2,
+ "terminados": 2,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   0
+  ],
+  "GOLES OPTIMISTAS": [
+   2,
+   2
+  ],
+  "Total >=70": [
+   2,
+   2
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   0,
+   2
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   0
+  ],
+  "GOLES OPTIMISTAS": [
+   2,
+   2
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Santa Fe vs Independiente Medellín",
+  "over15": 77.7,
+  "resultado": "2-0",
+  "goles": 2,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.clarosports.com/colombia/liga-bet-play/santa-fe-vs-independiente-medellin-en-vivo-la-liga-betplay-2026-ii-goles-al-momento-resultado-y-minuto-a-minuto-de-la-fecha-6-de-cuadrangulares/"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "19:30",
+   "liga": "COL",
+   "local": "Atlético Nacional",
+   "visita": "Once Caldas",
+   "resultado": "2-2",
+   "estado": "terminado",
+   "over15": 71.5,
+   "over25": 44.7,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://occidente.co/deportes/james-rodriguez-salvo-a-nacional-con-empate-2-2/"
+  },
+  {
+   "hora": "19:30",
+   "liga": "COL",
+   "local": "Santa Fe",
+   "visita": "Independiente Medellín",
+   "resultado": "2-0",
+   "estado": "terminado",
+   "over15": 77.7,
+   "over25": 52.9,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-09 05:34 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.clarosports.com/colombia/liga-bet-play/santa-fe-vs-independiente-medellin-en-vivo-la-liga-betplay-2026-ii-goles-al-momento-resultado-y-minuto-a-minuto-de-la-fecha-6-de-cuadrangulares/"
+  }
+ ],
+ "fuentes_adicionales": [
+  "https://clarosports.com/colombia/liga-bet-play/nacional-vs-once-caldas-en-vivo-la-liga-betplay-2026-ii-goles-al-momento-resultado-y-minuto-a-minuto-de-la-fecha-6-de-los-cuadrangulares",
+  "https://www.bluradio.com/deportes/futbol-colombiano/con-otro-empate-contra-once-caldas-atletico-nacional-cerro-un-mal-ano-deportivo-so35"
+ ],
+ "nota": "Atlético Nacional 2-2 Once Caldas (James Rodríguez y Román; Dayro Moreno y Michael Barrios — Occidente, Claro Sports, Blu Radio). Santa Fe 2-0 Independiente Medellín (Fagúndez y Rodallega; Santa Fe finalista contra Bucaramanga — Claro Sports). Pronósticos sellados el 9-dic a las 05:34 ECU, sin modificar. No había resultados-en-vivo.json de ese día.",
+ "intervalo_wilson_95": {
+  "GOLES OPTIMISTAS": [
+   34.2,
+   100.0
+  ],
+  "Total >=70": [
+   34.2,
+   100.0
+  ]
+ }
+}

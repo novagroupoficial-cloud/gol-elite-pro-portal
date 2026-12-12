@@ -20,16 +20,18 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("América TV · Universitario 0-1 Alianza Lima (final de ida Liga 1, 8-dic)","https://www.americatv.com.pe/deportes/futbol-peruano/alianza-lima-vencio-1-0-universitario-primera-final-liga-1-2026-resumen-y-goles-paolo-guerrero-pablo-guede-alex-valera-eryc-castillo-n457438"),
- ("Infobae · Universitario vs Alianza Lima, final de ida","https://www.infobae.com/peru/deportes/2026/12/08/universitario-vs-alianza-lima-en-vivo-hoy-minuto-a-minuto-partido-estadio-monumental-final-ida-liga-1-2026-goles-resumen-resultado/"),
- ("Gol Caracol · América 1-2 Bucaramanga y Millonarios 2-2 Cali (grupo B, 8-dic)","https://www.noticiascaracol.com/golcaracol/futbol-colombiano/tabla-de-posiciones-del-grupo-b-de-liga-betplay-2026-ii-bucaramanga-clasifico-a-la-final-so35"),
- ("Win Sports · Millonarios empató y no llegó a la final","https://www.winsports.co/futbol-colombiano/noticias/en-vivo-millonarios-vs-cali-minuto-a-minuto-y-goles-grupo-b-484357"),
- ("RPP · Partidos del miércoles 9 de diciembre","https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-miercoles-9-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-amistosos-y-champions-league-noticia-1721912"),
- ("Líbero · Programación del miércoles 9 de diciembre","https://libero.pe/futbol-internacional/2026/12/08/partidos-de-hoy-miercoles-9-de-diciembre-programacion-de-champions-mundial-de-clubes-de-voley-real-madrid-vs-arsenal-nec-red-rockets-vs-alianza-lima-peru-vs-panama-534672"),
- ("Diario Occidente · Santa Fe vs Medellín, grupo A","https://occidente.co/deportes/medellin-vs-santa-fe-fase-final-grupo-a/"),
- ("Minuto60 · Tabla y cuentas del grupo A","https://minuto60.com/deportes/tabla-posiciones-grupo-a-cuentas-medellin-santa-fe-nacional/20364"),
- ("ESPN · Nacional vs Once Caldas, fecha 6","https://espndeportes.espn.com/futbol/colombia/nota/_/id/17615880/nacional-vs-once-caldas-fecha-6-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo"),
- ("Comuniate · Rayo Vallecano-Athletic se reanuda el 9 de diciembre","https://www.comuniate.com/noticias/38751/el-rayo-vallecano-athletic-ya-tiene-fecha-de-reanudacion"),
+ ("Claro Sports · Santa Fe 2-0 Independiente Medellín (9-dic)","https://www.clarosports.com/colombia/liga-bet-play/santa-fe-vs-independiente-medellin-en-vivo-la-liga-betplay-2026-ii-goles-al-momento-resultado-y-minuto-a-minuto-de-la-fecha-6-de-cuadrangulares/"),
+ ("Diario Occidente · James Rodríguez salvó a Nacional con empate 2-2 (9-dic)","https://occidente.co/deportes/james-rodriguez-salvo-a-nacional-con-empate-2-2/"),
+ ("Blu Radio · Nacional empató otra vez con Once Caldas","https://www.bluradio.com/deportes/futbol-colombiano/con-otro-empate-contra-once-caldas-atletico-nacional-cerro-un-mal-ano-deportivo-so35"),
+ ("Sky Sports · Partidos de la Premier del sábado 12","https://www.skysports.com/football-scores-fixtures/2026-12-12"),
+ ("La Grada · LaLiga, jornada 16","https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-viernes/"),
+ ("hessenschau · Bundesliga, jornada 13","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-13.html"),
+ ("Fantacalcio · Serie A, jornada 15","https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"),
+ ("Ligue 1 · Programación TV J13-J18","https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"),
+ ("Football Web Pages · Eredivisie y Liga Portugal (diciembre)","https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december"),
+ ("Teleamazonas · Horarios de la última fecha de los hexagonales","https://www.teleamazonas.com/deportes/futbol/ligapro/ligapro-2026-horarios-define-partidos-ultima-fecha-hexagonales-135312/"),
+ ("MLSsoccer.com · Finales de conferencia 2026","https://www.mlssoccer.com/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule"),
+ ("Canal 26 · River y Rosario Central juegan la final el sábado 12","https://www.canal26.com/deportes/2026/12/07/confirmado-por-la-liga-profesional-river-y-rosario-central-jugaran-la-final-del-torneo-clausura-el-sabado-12-de-diciembre-a-las-19/"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -185,7 +187,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Champions League (Betis–Como, Slovan Bratislava–Shakhtar, Arsenal–Real Madrid, Dortmund–Inter, LASK–Fenerbahçe, Lens–Bodø/Glimt, Liverpool–Oporto, PSV–Atlético de Madrid y Stuttgart–Lille) y Copa Intercontinental (Palmeiras–Toluca): copas con equipos de ligas distintas, sin tabla común de local y visitante; sin pronóstico hasta validar el «modo copas» del ciclo Kaizen.','LaLiga: Rayo Vallecano–Athletic Club no es un partido nuevo, es la reanudación a puerta cerrada de un partido suspendido que ya había empezado; solo pronosticamos partidos que no han empezado.','Championship y LaLiga 2 (segundas divisiones), Primera B de Chile (Antofagasta–San Luis) y playoffs de Costa Rica (Alajuelense–Saprissa): ligas sin tabla de local y visitante verificada en nuestra base.','Miércoles sin jornada en Premier, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga Portugal, MLS, Liga MX (la final empieza el jueves 10), LigaPro, Argentina, Perú (la vuelta de la final es el domingo 13) y Chile.']
+SIN=['Liga Profesional (Argentina): la final River Plate–Rosario Central (17:00 ECU) se juega en cancha neutral (Estadio Diego Maradona, La Plata); el modelo exige estadísticas del local en su casa, así que no la pronosticamos.','Championship, LaLiga 2, 2. Bundesliga y otras segundas divisiones: sin tabla de local y visitante verificada en nuestra base.','Sábado sin partidos de Liga BetPlay (la final Santa Fe–Bucaramanga es el domingo 13), Liga 1 de Perú (vuelta de la final el domingo 13), Liga MX (vuelta de la final pendiente), Brasileirão y Chile (temporadas terminadas). En LigaPro, el hexagonal por el título cierra el domingo 13.']
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
 # Ranking del día (tools/refresco.py). Solo se muestra si corresponde a los mismos partidos de pron.json (evita mostrar el de ayer).
@@ -305,30 +307,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Miércoles 9 de diciembre de 2026 · 2 partidos con pronóstico en 1 liga · sellados a las 05:34 (hora de Ecuador). Última fecha del grupo A de los cuadrangulares en Colombia: Santa Fe–Medellín define al rival de Bucaramanga en la final; Nacional–Once Caldas, entre eliminados. Hoy ningún partido llega a 80 % en Over 1.5 y lo decimos tal cual.</div>
+<div class="preview">Sábado 12 de diciembre de 2026 · 31 partidos con pronóstico en 9 ligas · sellados a las 05:32 (hora de Ecuador). Gran sábado europeo: Manchester City–Chelsea, Málaga–Barcelona y el líder Dortmund ante el Augsburgo; en la noche, las finales de conferencia de la MLS. 19 partidos con Over 1.5 de 80 % o más y 1 GOLES PLATINO.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Miércoles 9 de diciembre de 2026 · sellado 05:34 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Sábado 12 de diciembre de 2026 · sellado 05:32 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Martes 8: 1 de 2 partidos de 70 % o más con 2 goles o más. Cumplió América 1-2 Bucaramanga (dimos Over 1.5 al 75 % · hubo 3 goles). Falló el partido del día, Universitario 0-1 Alianza Lima (dimos Over 1.5 al 81 % · hubo 1 gol): lo publicamos igual. Millonarios 2-2 Deportivo Cali (63 %, informativo) tuvo 4 goles · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos en la última jornada!</h2><p>Miércoles 9 (el jueves y el viernes no publicamos pronósticos): 2 de 2 partidos con 2 goles o más. Cumplió el partido del día, Santa Fe 2-0 Independiente Medellín (dimos Over 1.5 al 78 % · hubo 2 goles), y Atlético Nacional 2-2 Once Caldas (dimos Over 1.5 al 72 % · hubo 4 goles) · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del miércoles</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del sábado</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Miércoles 9 de diciembre de 2026 · pronósticos sellados a las 05:34 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Sábado 12 de diciembre de 2026 · pronósticos sellados a las 05:32 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: martes 8 de diciembre</h3><p class="legal">3 partidos terminados en 2 ligas, cada uno con su fuente (América TV y Gol Caracol; ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi"><b>✘ 1 gol</b><span>Partido del día: Universitario 0-1 Alianza Lima (81 %)</span></div><div class="kpi"><b>0/1</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES OPTIMISTAS (70 a 79 %)</span></div><div class="kpi"><b>1/2</b><span>Over 1.5 de 70 % o más (50 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (no hubo)</span></div><div class="kpi"><b>0/3</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES ESTÁNDAR 0/1 y GOLES OPTIMISTAS 1/1 (no hubo GOL ÉLITE ni GOLES PLATINO). Fallo: Universitario 0-1 Alianza Lima, final de ida de la Liga 1 (Over 1.5 al 81 % · hubo 1 gol). Acierto: América 1-2 Bucaramanga (75 % · hubo 3 goles). Informativo: Millonarios 2-2 Deportivo Cali (63 % · hubo 4 goles). Ninguno tenía señal de Over 2.5 de 65 % o más. Marcadores exactos: 0/3. Acumulado de la galería (40 jornadas publicadas): 32/33 GOL ÉLITE y 539/697 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: miércoles 9 de diciembre</h3><p class="legal">Última jornada publicada (el jueves 10 y el viernes 11 no hubo pronósticos). 2 partidos terminados en 1 liga, cada uno con su fuente (Claro Sports y Diario Occidente; ver fuentes al pie).</p>
+<div class="kpis"><div class="kpi g"><b>✔ 2 goles</b><span>Partido del día: Santa Fe 2-0 Independiente Medellín (78 %)</span></div><div class="kpi g"><b>2/2</b><span>GOLES OPTIMISTAS (70 a 79 %)</span></div><div class="kpi g"><b>2/2</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (no hubo)</span></div><div class="kpi"><b>0/2</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES OPTIMISTAS 2/2 (no hubo GOL ÉLITE, GOLES PLATINO ni GOLES ESTÁNDAR). Aciertos: Santa Fe 2-0 Independiente Medellín (Over 1.5 al 78 % · hubo 2 goles; Santa Fe, finalista) y Atlético Nacional 2-2 Once Caldas (72 % · hubo 4 goles). Ninguno tenía señal de Over 2.5 de 65 % o más. Marcadores exactos: 0/2. Acumulado de la galería (41 jornadas publicadas): 32/33 GOL ÉLITE y 541/699 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -339,7 +341,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-09"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-12"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

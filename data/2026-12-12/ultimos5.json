@@ -1,0 +1,405 @@
+{
+ "fecha": "2026-12-12",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Últimos 5 resultados oficiales (todas las competiciones salvo indicación) de cada equipo tomados de la previa o ficha citada; \"s/f\" = la fuente no da la fecha; \"sin dato\" donde no se encontraron. Cuotas Over/Under 2.5 solo si una fuente abierta las muestra (fraccionarias pasadas a decimal).",
+ "partidos": {
+  "FC Utrecht|Fortuna Sittard": {
+   "local": [
+    "06-12 Ajax 4-0 Utrecht (fuera)",
+    "03-12 Emmen 2-5 Utrecht (fuera, Copa KNVB)",
+    "29-11 ADO Den Haag 3-4 Utrecht (fuera)",
+    "21-11 Utrecht 2-3 Cambuur (casa)",
+    "08-11 Utrecht 2-3 NEC (casa)"
+   ],
+   "visita": [
+    "05-12 Sittard 0-0 PEC Zwolle (casa)",
+    "02-12 Sittard 1-0 Twente (casa, Copa KNVB)",
+    "29-11 Sittard 1-2 Heerenveen (casa)",
+    "22-11 Go Ahead Eagles 0-1 Sittard (fuera)",
+    "07-11 Sittard 2-2 Telstar (casa)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/utrecht-vs-fortuna-sittard-prediction-lineups-odds-2026-12-12/",
+   "cuota_over25": 1.57,
+   "cuota_under25": 2.35,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-sittard-prediction-12-12-2026/"
+  },
+  "Borussia Monchengladbach|Eintracht Frankfurt": {
+   "local": [
+    "31-10 Gladbach 0-0 Paderborn (casa)",
+    "s/f Hamburger SV 3-1 Gladbach (fuera)",
+    "21-11 Gladbach 0-1 Dortmund (casa)",
+    "s/f Werder Bremen 3-3 Gladbach (fuera)",
+    "s/f Leverkusen 3-1 Gladbach (fuera)"
+   ],
+   "visita": [
+    "07-11 Paderborn 2-2 Frankfurt (fuera)",
+    "s/f Frankfurt 1-0 Hoffenheim (casa)",
+    "s/f Stuttgart 2-2 Frankfurt (fuera)",
+    "s/f Frankfurt 2-1 Werder Bremen (casa)",
+    "s/f Frankfurt 3-1 Hamburger SV (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/borussia-monchengladbach/preview/borussia-mbach-vs-frankfurt-prediction-team-news-lineups_610968.html",
+   "cuota_over25": 1.4,
+   "cuota_under25": 3.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/monchengladbach-vs-frankfurt-prediction-12-12-2026/"
+  },
+  "Borussia Dortmund|Augsburg": {
+   "local": [
+    "09-12 Dortmund 2-1 Inter (casa, Champions)",
+    "06-12 Schalke 0-1 Dortmund (fuera)",
+    "29-11 Dortmund 1-2 Leverkusen (casa según footballwebpages)",
+    "24-11 Arsenal 1-1 Dortmund (fuera, Champions)",
+    "21-11 Gladbach 0-1 Dortmund (fuera)"
+   ],
+   "visita": [
+    "05-12 Augsburg 2-0 Colonia (casa)",
+    "s/f RB Leipzig 5-2 Augsburg (fuera)",
+    "sin dato",
+    "sin dato",
+    "sin dato"
+   ],
+   "fuente": "https://www.footballwebpages.co.uk/borussia-dortmund/fixtures-results",
+   "cuota_over25": 1.36,
+   "cuota_under25": 3.2,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/borussia-dortmund-vs-augsburg-prediction-12-12-2026/"
+  },
+  "Heerenveen|Go Ahead Eagles": {
+   "local": [
+    "06-12 Heerenveen 2-1 Cambuur (casa)",
+    "s/f Heerenveen 3-0 De Treffers (casa, Copa KNVB)",
+    "29-11 Sittard 1-2 Heerenveen (fuera)",
+    "s/f Groningen 1-3 Heerenveen (fuera)",
+    "s/f Heerenveen 5-3 Feyenoord (casa)"
+   ],
+   "visita": [
+    "06-12 GA Eagles 3-2 Twente (casa)",
+    "s/f GA Eagles 3-0 Oss (casa, Copa KNVB)",
+    "s/f PSV 4-0 GA Eagles (fuera)",
+    "22-11 GA Eagles 0-1 Sittard (casa)",
+    "s/f Excelsior 0-1 GA Eagles (fuera)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/eredivisie/heerenveen-vs-go-ahead-eagles_game_264370.html",
+   "cuota_over25": 1.4,
+   "cuota_under25": 2.88,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/heerenveen-vs-go-ahead-eagles-prediction-12-12-2026/"
+  },
+  "FC Koln|RB Leipzig": {
+   "local": [
+    "s/f Union Berlin 1-1 Colonia (fuera)",
+    "s/f Colonia 1-2 Leverkusen (casa)",
+    "s/f Bayern 1-1 Colonia (fuera)",
+    "28-11 Colonia 3-0 Elversberg (casa)",
+    "05-12 Augsburg 2-0 Colonia (fuera)"
+   ],
+   "visita": [
+    "s/f Schalke 0-2 Leipzig (fuera)",
+    "s/f Leipzig 5-2 Augsburg (casa)",
+    "s/f Union Berlin 1-5 Leipzig (fuera)",
+    "s/f Freiburg 2-2 Leipzig (fuera)",
+    "05-12 Leipzig 1-3 Mainz (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/fc-koln/preview/fc-koln-vs-rb-leipzig-prediction-team-news-lineups_610963.html",
+   "cuota_over25": 1.4,
+   "cuota_under25": 3.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/koln-vs-leipzig-prediction-12-12-2026/"
+  },
+  "PEC Zwolle|Excelsior": {
+   "local": [
+    "05-12 Sittard 0-0 Zwolle (fuera)",
+    "s/f Zwolle 1-1 AZ (casa)",
+    "s/f Telstar 1-3 Zwolle (fuera)",
+    "s/f Willem II 1-1 Zwolle (fuera)",
+    "s/f Zwolle 1-0 ADO Den Haag (casa)"
+   ],
+   "visita": [
+    "06-12 ADO Den Haag-Excelsior aplazado (la fuente lo da 0-0; no se jugó)",
+    "s/f Willem II 1-1 Excelsior (fuera, Copa KNVB)",
+    "s/f Excelsior 1-0 Telstar (casa)",
+    "s/f Feyenoord 2-3 Excelsior (fuera)",
+    "s/f Excelsior 0-1 GA Eagles (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/eredivisie/pec-zwolle-vs-sbv-excelsior_game_264385.html",
+   "cuota_over25": 1.7,
+   "cuota_under25": 2.1,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/zwolle-vs-excelsior-prediction-12-12-2026/"
+  },
+  "Málaga|Barcelona": {
+   "local": [
+    "s/f Betis 2-1 Málaga (fuera)",
+    "s/f Málaga 1-2 Racing (casa)",
+    "s/f Osasuna 1-0 Málaga (fuera)",
+    "s/f Málaga 3-4 Athletic (casa)",
+    "07-12 Sevilla 6-1 Málaga (fuera)"
+   ],
+   "visita": [
+    "s/f Atlético 1-2 Barcelona (fuera)",
+    "22-11 Barcelona 3-2 Villarreal (casa)",
+    "s/f Deportivo 1-5 Barcelona (fuera)",
+    "s/f Barcelona 2-1 Atlético (casa)",
+    "05-12 Barcelona 4-1 Celta (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/malaga-vs-barcelona-prediction-team-news-lineups_610947.html",
+   "cuota_over25": 1.18,
+   "cuota_under25": "sin dato",
+   "casa": "Ladbrokes (vía ToffeeWeb)",
+   "url_cuotas": "https://www.toffeeweb.com/malaga-v-fc-barcelona-betting-tips-la-liga-12-12-2026/"
+  },
+  "Paderborn|Elversberg": {
+   "local": [
+    "04-12 Bayern 1-0 Paderborn (fuera)",
+    "28-11 Paderborn 8-1 Schalke (casa)",
+    "21-11 Leverkusen 4-0 Paderborn (fuera)",
+    "07-11 Paderborn 2-2 Frankfurt (casa)",
+    "31-10 Gladbach 0-0 Paderborn (fuera)"
+   ],
+   "visita": [
+    "06-12 Elversberg 5-2 Stuttgart (casa)",
+    "28-11 Colonia 3-0 Elversberg (fuera)",
+    "sin dato",
+    "sin dato",
+    "sin dato"
+   ],
+   "fuente": "https://www.footballwebpages.co.uk/sc-paderborn-07/fixtures-results",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Angers|Strasbourg": {
+   "local": [
+    "05-12 Mónaco 2-1 Angers (fuera)",
+    "s/f Angers 2-5 Lens (casa)",
+    "s/f Paris FC 4-0 Angers (fuera)",
+    "s/f Angers 0-2 Niza (casa)",
+    "s/f Lyon 2-0 Angers (fuera)"
+   ],
+   "visita": [
+    "05-12 Estrasburgo 0-2 Lorient (casa)",
+    "s/f Le Havre 1-3 Estrasburgo (fuera)",
+    "s/f Estrasburgo 0-1 Brest (casa)",
+    "s/f Toulouse 3-1 Estrasburgo (fuera)",
+    "s/f Estrasburgo 5-1 Auxerre (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/angers/preview/angers-vs-strasbourg-prediction-team-news-lineups_610954.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "VfB Stuttgart|Union Berlin": {
+   "local": [
+    "s/f Leverkusen 2-4 Stuttgart (fuera)",
+    "s/f Stuttgart 1-0 Werder Bremen (casa)",
+    "s/f Schalke 0-0 Stuttgart (fuera)",
+    "s/f Stuttgart 2-2 Frankfurt (casa)",
+    "06-12 Elversberg 5-2 Stuttgart (fuera)"
+   ],
+   "visita": [
+    "s/f Union 1-1 Colonia (casa)",
+    "s/f Freiburg 2-0 Union (fuera)",
+    "s/f Union 1-5 Leipzig (casa)",
+    "s/f Mainz 2-1 Union (fuera)",
+    "05-12 Union 1-2 Hamburger SV (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/stuttgart/preview/stuttgart-vs-union-berlin-prediction-team-news-lineups_610966.html",
+   "cuota_over25": 1.4,
+   "cuota_under25": 3.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/stuttgart-vs-union-berlin-prediction-12-12-2026/"
+  },
+  "Nice|Lens": {
+   "local": [
+    "06-12 Marsella 1-0 Niza (fuera)",
+    "s/f Niza 4-1 Troyes (casa)",
+    "s/f Niza 2-3 PSG (casa)",
+    "s/f Angers 0-2 Niza (fuera)",
+    "s/f Niza 5-2 Rennes (casa)"
+   ],
+   "visita": [
+    "s/f Lens 4-0 Bodø/Glimt (casa, Champions)",
+    "05-12 Lens 0-1 Le Havre (casa)",
+    "s/f Angers 2-5 Lens (fuera)",
+    "s/f Leipzig 3-1 Lens (fuera, Champions)",
+    "s/f Lens 1-1 Toulouse (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/ligue-1/nice-vs-lens_game_264379.html",
+   "cuota_over25": 1.62,
+   "cuota_under25": 2.3,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/ligue1predictions/nice-vs-lens-prediction-12-12-2026/"
+  },
+  "Real Betis|Racing de Santander": {
+   "local": [
+    "s/f Slovan 0-2 Betis (fuera, Champions)",
+    "s/f Betis 0-1 Rayo (casa)",
+    "s/f Extremadura 1-3 Betis (fuera, Copa)",
+    "06-12 Atlético 5-6 Betis (fuera)",
+    "09-12 Betis 0-0 Como (casa, Champions)"
+   ],
+   "visita": [
+    "s/f Málaga 1-2 Racing (fuera)",
+    "s/f Racing 3-2 Real Sociedad (casa)",
+    "s/f Levante 1-3 Racing (fuera)",
+    "s/f Reus 3-1 Racing (fuera, Copa)",
+    "s/f Racing 1-2 Deportivo (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/betis/preview/betis-vs-racing-prediction-team-news-lineups_610914.html",
+   "cuota_over25": 1.28,
+   "cuota_under25": "sin dato",
+   "casa": "Ladbrokes (vía ToffeeWeb)",
+   "url_cuotas": "https://www.toffeeweb.com/real-betis-v-racing-santander-betting-tips-la-liga-12-12-2026/"
+  },
+  "New England Revolution|Charlotte FC": {
+   "local": [
+    "05-12 NE 2-1 Columbus (casa)",
+    "02-12 NE 2-1 Philadelphia (casa)",
+    "28-11 Philadelphia 1-0 NE (fuera)",
+    "21-11 NE 2-0 Philadelphia (casa)",
+    "07-11 Orlando 1-0 NE (fuera)"
+   ],
+   "visita": [
+    "06-12 Charlotte 3-1 Cincinnati (casa)",
+    "28-11 Charlotte 2-1 Chicago Fire (casa)",
+    "22-11 Chicago Fire 1-2 Charlotte (fuera)",
+    "07-11 Inter Miami 3-3 Charlotte (fuera)",
+    "31-10 vs Orlando: sin dato"
+   ],
+   "fuente": "https://www.mlssoccer.com/playoffs/2026/news/new-england-revolution-how-they-reached-the-eastern-conference-final-2026",
+   "cuota_over25": 1.79,
+   "cuota_under25": 2.17,
+   "casa": "BetMGM (vía Covers)",
+   "url_cuotas": "https://www.covers.com/soccer/new-england-revolution-vs-charlotte-fc-prediction-picks-dec-12-2026"
+  },
+  "Levante|Alavés": {
+   "local": [
+    "05-12 Rayo 2-1 Levante (fuera)",
+    "s/f Antequera 2-0 Levante (fuera, Copa)",
+    "s/f Levante 1-3 Racing (casa)",
+    "s/f Levante 1-1 Elche (casa)",
+    "s/f Tarancón 1-2 Levante (fuera, Copa)"
+   ],
+   "visita": [
+    "04-12 Alavés 2-2 Espanyol (casa)",
+    "s/f Gimnástica 0-2 Alavés (fuera, Copa)",
+    "s/f Real Madrid 1-2 Alavés (fuera)",
+    "s/f Alavés 3-1 Deportivo (casa)",
+    "s/f Anaitasuna 1-6 Alavés (fuera, Copa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/la-liga/levante-vs-alaves_game_264391.html",
+   "cuota_over25": 1.91,
+   "cuota_under25": 1.91,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/levante-vs-alaves-prediction-12-12-2026/"
+  },
+  "Lecce|Sassuolo": {
+   "local": [
+    "s/f Lecce 1-2 Genoa (casa)",
+    "s/f Torino 1-1 Lecce (fuera)",
+    "s/f Lazio 3-0 Lecce (fuera)",
+    "s/f Lecce 1-2 Atalanta (casa)",
+    "05-12 Napoli 0-1 Lecce (fuera)"
+   ],
+   "visita": [
+    "s/f Sassuolo 2-4 Fiorentina (casa)",
+    "s/f Roma 3-0 Sassuolo (fuera)",
+    "s/f Sassuolo 0-2 Genoa (casa)",
+    "s/f Sassuolo 0-0 Napoli (casa)",
+    "07-12 Venezia 2-1 Sassuolo (fuera)"
+   ],
+   "fuente": "https://sportsmole.co.uk/football/news/lecce-vs-sassuolo-prediction-team-news-lineups_610920.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Vancouver Whitecaps|St Louis City": {
+   "local": [
+    "06-12 Vancouver 4-2 San Jose (casa)",
+    "27-11 Real Salt Lake 0-1 Vancouver (fuera)",
+    "22-11 Vancouver 2-0 Real Salt Lake (casa)",
+    "07-11 CF Montréal 0-2 Vancouver (fuera)",
+    "01-11 Vancouver 5-1 Seattle (casa)"
+   ],
+   "visita": [
+    "06-12 FC Dallas 0-2 St. Louis (fuera)",
+    "02-12 St. Louis 1-0 LAFC (casa)",
+    "28-11 LAFC 4-1 St. Louis (fuera)",
+    "23-11 St. Louis 3-2 LAFC (casa)",
+    "07-11 Houston 0-1 St. Louis (fuera)"
+   ],
+   "fuente": "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-fc-how-they-reached-the-western-conference-final-2026",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "casa": "sin dato",
+   "url_cuotas": "sin dato"
+  },
+  "Manchester City|Chelsea": {
+   "local": [
+    "s/f Forest 3-1 City (fuera)",
+    "s/f City 1-1 Fulham (casa)",
+    "s/f Arsenal 2-2 City (fuera)",
+    "s/f City 2-0 Leeds (casa)",
+    "05-12 Brentford 1-1 City (fuera)"
+   ],
+   "visita": [
+    "s/f Sunderland 1-0 Chelsea (fuera)",
+    "s/f Chelsea 1-4 Leeds (casa)",
+    "s/f Forest 3-2 Chelsea (fuera)",
+    "s/f Chelsea 2-1 Palace (casa)",
+    "s/f Chelsea 3-0 Liverpool (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-chelsea-prediction-team-news-lineups_610876.html",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.75,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/man-city-vs-chelsea-prediction-12-12-2026/"
+  },
+  "Villarreal|Rayo Vallecano": {
+   "local": [
+    "s/f Slavia Praga 0-1 Villarreal (fuera, Europa)",
+    "s/f Celta 1-2 Villarreal (fuera)",
+    "s/f Sestao 1-2 Villarreal (fuera, Copa)",
+    "05-12 Villarreal 3-1 Real Sociedad (casa)",
+    "08-12 Villarreal 4-2 Sabah (casa, Europa)"
+   ],
+   "visita": [
+    "s/f Rayo 0-1 Valencia (casa)",
+    "s/f Betis 0-1 Rayo (fuera)",
+    "s/f Europa FC 4-4 Rayo (Conference)",
+    "05-12 Rayo 2-1 Levante (casa)",
+    "09-12 Rayo 0-5 Athletic (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-rayo-vallecano-prediction-team-news-lineups_610921.html",
+   "cuota_over25": 1.5,
+   "cuota_under25": "sin dato",
+   "casa": "7bet (vía ToffeeWeb)",
+   "url_cuotas": "https://www.toffeeweb.com/villarreal-v-rayo-vallecano-betting-tips-la-liga-12-12-2026/"
+  },
+  "Fulham|Brentford": {
+   "local": [
+    "s/f Fulham 1-1 Newcastle (casa)",
+    "s/f City 1-1 Fulham (fuera)",
+    "s/f Fulham 1-2 Bournemouth (casa)",
+    "s/f Tottenham 1-1 Fulham (fuera)",
+    "06-12 Everton 2-2 Fulham (fuera)"
+   ],
+   "visita": [
+    "s/f Brighton 2-0 Brentford (fuera)",
+    "s/f Brentford 4-0 Everton (casa)",
+    "s/f Man United 0-4 Brentford (fuera)",
+    "s/f Brentford 1-1 Arsenal (casa)",
+    "05-12 Brentford 1-1 City (casa)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/fulham/west-london-derby/preview/fulham-vs-brentford-prediction-team-news-lineups_610875.html",
+   "cuota_over25": 1.8,
+   "cuota_under25": 2.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/fulham-vs-brentford-prediction-12-12-2026/"
+  }
+ }
+}

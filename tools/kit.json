@@ -1,37 +1,48 @@
 {
- "local": "Santa Fe",
- "fecha_larga": "Miércoles 9 de diciembre de 2026",
- "desde": "05:34",
+ "local": "FC Utrecht",
+ "fecha_larga": "Sábado 12 de diciembre de 2026",
+ "desde": "05:32",
  "contexto": [
-  "Santa Fe en casa: 2,8 goles por partido (23 a favor y 10 en contra en 12).",
-  "Medellín de visita: 3,2 goles por partido (19 a favor y 19 en contra en 12).",
-  "Grupo A: Medellín 9 pts y Santa Fe 8; Santa Fe debe ganar para ir a la final (Minuto60)."
+  "Utrecht en casa: 4,9 goles por partido (13 a favor y 21 en contra en 7).",
+  "Fortuna Sittard de visita: 3,1 goles por partido (13 a favor y 9 en contra en 7).",
+  "Utrecht, 14.º, encajó 44 goles en 15 jornadas; Sittard es 7.º con 24 puntos (FootballPredictions.com)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el martes 8",
-  "titulo": "Martes 8 · 2 ligas · 3 partidos con fuente",
+  "encabezado": "Así nos fue el miércoles 9",
+  "titulo": "Miércoles 9 · Liga BetPlay · 2 partidos con fuente",
   "tiles": [
    [
-    "0/1",
-    "Partido del día (Universitario 0-1 Alianza)",
-    ""
+    "1/1",
+    "Partido del día (Santa Fe 2-0 Medellín)",
+    "verde"
    ],
    [
-    "2/3",
+    "2/2",
     "Over 1.5 en todos los partidos",
     "verde"
    ],
    [
-    "1/2",
+    "2/2",
     "Over 1.5 de 70 % o más",
-    ""
+    "verde"
    ],
    [
-    "0/3",
+    "0/2",
     "Marcadores exactos",
     ""
    ]
   ],
-  "nota": "Falló el partido del día: Universitario 0-1 Alianza Lima (81 % · 1 gol). Acertamos América 1-2 Bucaramanga (75 % · 3 goles); Millonarios 2-2 Cali (63 %, informativo · 4 goles). Sin señales de Over 2.5 de 65 % o más. Marcadores exactos: 0/3."
+  "nota": "Acertamos el partido del día: Santa Fe 2-0 Medellín (78 % · 2 goles) y Nacional 2-2 Once Caldas (72 % · 4 goles). Sin señales de Over 2.5 de 65 % o más. Marcadores exactos: 0/2. Jueves y viernes sin pronósticos."
+ },
+ "acierto": {
+  "encabezado": "Partido del día del miércoles",
+  "fecha": "9 de diciembre",
+  "local": "Santa Fe",
+  "visita": "Independiente Medellín",
+  "liga": "Liga BetPlay · cuadrangulares, fecha 6",
+  "resultado": "2-0",
+  "over15": 77.7,
+  "goles": "2",
+  "sellado": "05:34 ECU del 9-dic"
  }
 }

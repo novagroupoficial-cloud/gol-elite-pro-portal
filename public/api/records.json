@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 05:39 ECU",
+ "actualizado": "2026-12-12 05:48 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -40,9 +40,10 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
- "partidos": 827,
+ "partidos": 829,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -58,8 +59,8 @@
    "partidos": 308
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 346,
-   "partidos": 455
+   "aciertos": 348,
+   "partidos": 457
   }
  },
  "over90": {
@@ -77,9 +78,9 @@
   "partidos": 158
  },
  "partido_del_dia": {
-  "aciertos": 29,
-  "dias": 39,
-  "racha_actual": 0,
+  "aciertos": 30,
+  "dias": 40,
+  "racha_actual": 1,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -392,6 +393,14 @@
     "goles": 1,
     "acierto": false,
     "over15": 81.1
+   },
+   {
+    "fecha": "2026-12-09",
+    "partido": "Santa Fe vs Independiente Medellín",
+    "resultado": "2-0",
+    "goles": 2,
+    "acierto": true,
+    "over15": 77.7
    }
   ]
  },
@@ -428,8 +437,8 @@
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 317,
-   "aciertos": 235,
+   "partidos": 319,
+   "aciertos": 237,
    "prometido": 74.8
   },
   {
@@ -440,31 +449,22 @@
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "partidos": [
    {
-    "hora": "18:00",
-    "local": "Universitario",
-    "visita": "Alianza Lima",
-    "over15": 81.1,
-    "resultado": "0-1",
-    "goles": 1,
-    "acierto": false
-   },
-   {
-    "hora": "20:15",
-    "local": "América de Cali",
-    "visita": "Bucaramanga",
-    "over15": 74.6,
-    "resultado": "1-2",
-    "goles": 3,
+    "hora": "19:30",
+    "local": "Santa Fe",
+    "visita": "Independiente Medellín",
+    "over15": 77.7,
+    "resultado": "2-0",
+    "goles": 2,
     "acierto": true
    },
    {
-    "hora": "20:15",
-    "local": "Millonarios",
-    "visita": "Deportivo Cali",
-    "over15": 63.4,
+    "hora": "19:30",
+    "local": "Atlético Nacional",
+    "visita": "Once Caldas",
+    "over15": 71.5,
     "resultado": "2-2",
     "goles": 4,
     "acierto": true

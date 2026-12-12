@@ -1,0 +1,120 @@
+{
+ "fecha": "2026-12-12",
+ "nota": "Noticia de cada partido con Over 1.5 de 80 % o más (hechos de la previa citada; texto propio). Recopiladas por la rutina diaria del 12-dic a partir de previas abiertas.",
+ "partidos": {
+  "FC Utrecht|Fortuna Sittard": {
+   "titular": "El Utrecht, en crisis en la liga, recibe a un Sittard que casi no pierde",
+   "texto": "El Utrecht es 14.º con 15 puntos (4 victorias, 3 empates y 8 derrotas), ha encajado 44 goles y perdió 4 de sus últimos 5 de liga, el último 4-0 en Ajax. El Fortuna Sittard es 7.º con 24 puntos y solo 3 derrotas en 15 jornadas. Bajas: Engwanda, Jensen, Jonathans y Ohio en el Utrecht; Bayram, Michut y Sinkgraven, entre seis, en el Sittard. Conclusión: con estos datos, el modelo Nova Gol espera 3,9 goles en total (Over 1.5 al 91 %, Over 2.5 al 74 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-sittard-prediction-12-12-2026/"
+  },
+  "Borussia Monchengladbach|Eintracht Frankfurt": {
+   "titular": "El Gladbach, colista, busca reaccionar ante un Frankfurt invicto",
+   "texto": "El Gladbach es último con 5 puntos (1 victoria, 2 empates y 9 derrotas), con 16 goles a favor y 32 en contra, y lleva cinco jornadas sin ganar. El Frankfurt es 7.º con 19 puntos y suma siete partidos sin perder en todas las competiciones. Robin Hack vuelve en el Gladbach; el capitán del Frankfurt, Robin Koch, no juega más este año. Conclusión: con estos datos, el modelo Nova Gol espera 3,7 goles en total (Over 1.5 al 89 %, Over 2.5 al 71 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/borussia-monchengladbach/preview/borussia-mbach-vs-frankfurt-prediction-team-news-lineups_610968.html"
+  },
+  "Borussia Dortmund|Augsburg": {
+   "titular": "El Dortmund defiende el liderato ante el Augsburgo más en forma",
+   "texto": "El Dortmund es líder con 27 puntos en 12 jornadas, uno más que el Bayern, y viene de ganar 2-1 al Inter en la Champions. El Augsburgo es 8.º con 18 puntos y encadena cuatro triunfos. El portero Gregor Kobel no jugará hasta enero y Emre Can sigue de baja. Conclusión: con estos datos, el modelo Nova Gol espera 3,6 goles en total (Over 1.5 al 89 %, Over 2.5 al 71 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/borussia-dortmund/bundesliga-title-race/preview/dortmund-vs-augsburg-prediction-team-news-lineups_610935.html"
+  },
+  "Heerenveen|Go Ahead Eagles": {
+   "titular": "El Heerenveen, lanzado, recibe a unos Go Ahead Eagles irregulares",
+   "texto": "El Heerenveen es 4.º con 30 puntos y ganó sus últimos nueve partidos en todas las competiciones, el último 2-1 al Cambuur. Los Go Ahead Eagles son 8.º con 20 puntos, han encajado 34 goles en 15 jornadas y vienen de ganar 3-2 al Twente. Les faltan Margaret y Saathof (ligamento cruzado). Conclusión: con estos datos, el modelo Nova Gol espera 3,6 goles en total (Over 1.5 al 88 %, Over 2.5 al 70 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/heerenveen-vs-go-ahead-eagles-prediction-12-12-2026/"
+  },
+  "FC Koln|RB Leipzig": {
+   "titular": "Colonia, golpeado por las bajas, recibe a un Leipzig quinto",
+   "texto": "El Colonia es 13.º con 13 puntos y solo ganó uno de sus últimos seis partidos; viene de perder 2-0 en Augsburgo. El Leipzig es 5.º con 22 puntos, aunque cayó 1-3 en casa ante el Mainz. Sin Castro-Montes, Hubers, Schmied, Skhiri ni Dallinga en el Colonia; sin Ouedraogo ni Seiwald en el Leipzig. Conclusión: con estos datos, el modelo Nova Gol espera 3,5 goles en total (Over 1.5 al 87 %, Over 2.5 al 68 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/fc-koln/preview/fc-koln-vs-rb-leipzig-prediction-team-news-lineups_610963.html"
+  },
+  "PEC Zwolle|Excelsior": {
+   "titular": "Zwolle y Excelsior, empatados a 17 puntos",
+   "texto": "El PEC Zwolle es 13.º con 17 puntos y lleva siete jornadas de liga sin perder (0-0 en Sittard la última). El Excelsior es 10.º, también con 17 puntos y un partido menos, con 31 goles en contra. El Zwolle no tendrá a Krastev; en el Excelsior, Meissen es duda. Conclusión: con estos datos, el modelo Nova Gol espera 3,5 goles en total (Over 1.5 al 87 %, Over 2.5 al 68 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/zwolle-vs-excelsior-prediction-12-12-2026/"
+  },
+  "Málaga|Barcelona": {
+   "titular": "El colista recibe a un Barça que lidera con ocho puntos de ventaja",
+   "texto": "El Málaga es último con 5 puntos, sin ganar en liga (0-5-10) y viene de perder 6-1 en Sevilla. El Barcelona lidera con 45 puntos, ocho más que el Real Madrid. El Barça no tendrá a Lamine Yamal, Pedri, Frenkie de Jong ni Christensen; en el Málaga faltan Dotor y Lobete. Conclusión: con estos datos, el modelo Nova Gol espera 3,4 goles en total (Over 1.5 al 86 %, Over 2.5 al 67 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/malaga-vs-barcelona-prediction-team-news-lineups_610947.html"
+  },
+  "Paderborn|Elversberg": {
+   "titular": "Paderborn y Elversberg, dos recién ascendidos frente a frente",
+   "texto": "El Paderborn es 14.º con 13 puntos y hace dos semanas goleó 8-1 al Schalke. El Elversberg es 10.º con 16 puntos y viene de golear 5-2 al Stuttgart, aunque perdió sus últimas cuatro salidas con un global de 12-1. Bajas: Curda y Gayret (Paderborn); Cole Campbell (Elversberg). Conclusión: con estos datos, el modelo Nova Gol espera 3,4 goles en total (Over 1.5 al 86 %, Over 2.5 al 66 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/paderborn/preview/sc-paderborn-vs-elversberg-prediction-team-news-lineups_610933.html"
+  },
+  "Angers|Strasbourg": {
+   "titular": "El Angers busca romper su mala racha ante un Estrasburgo con bajas",
+   "texto": "El Angers es 17.º con 8 puntos en 13 jornadas (2-2-9) y no gana desde el 19 de septiembre. El Estrasburgo es 14.º con 13 puntos y cayó 0-2 en casa ante el Lorient. Doukouré, Antwi y Essugo no jugarán en el Estrasburgo. Conclusión: con estos datos, el modelo Nova Gol espera 3,4 goles en total (Over 1.5 al 86 %, Over 2.5 al 65 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/angers/preview/angers-vs-strasbourg-prediction-team-news-lineups_610954.html"
+  },
+  "VfB Stuttgart|Union Berlin": {
+   "titular": "El Stuttgart quiere evitar su tercera derrota seguida ante un Union hundido",
+   "texto": "El Stuttgart es 12.º con 14 puntos y viene de caer 5-2 en Elversberg. El Union Berlin es 17.º con 7 puntos, con 10 goles a favor y 30 en contra, y no gana desde el 10 de octubre. En el Union faltan Nsoki, Uduokhai, Juranovic, Markgraf, Skov y Khedira. Conclusión: con estos datos, el modelo Nova Gol espera 3,3 goles en total (Over 1.5 al 85 %, Over 2.5 al 65 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/stuttgart/preview/stuttgart-vs-union-berlin-prediction-team-news-lineups_610966.html"
+  },
+  "Nice|Lens": {
+   "titular": "Niza y Lens, separados por tres puntos en la mitad de la tabla",
+   "texto": "El Niza es 8.º con 20 puntos y suma 3 victorias en sus últimos 5 (perdió 1-0 en Marsella el 6-dic). El Lens es 11.º con 17 y solo ganó 1 de sus últimos 5 de liga. Bajas: Abergel, Mendy, Bombito y Diop (Niza); Edouard y Nawrocki (Lens). Conclusión: con estos datos, el modelo Nova Gol espera 3,3 goles en total (Over 1.5 al 85 %, Over 2.5 al 65 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/nice-vs-lens-prediction-12-12-2026/"
+  },
+  "Real Betis|Racing de Santander": {
+   "titular": "El Betis, cuarto, recibe a un Racing que llega con dos derrotas seguidas",
+   "texto": "El Betis es 4.º con 30 puntos y ganó 5-6 en el campo del Atlético; el miércoles empató 0-0 con el Como en la Champions. El Racing es 10.º con 20 puntos y perdió cinco de sus siete salidas. En el Betis no estarán Ceballos, Lo Celso, Bellerín, Natan ni Fornals. Conclusión: con estos datos, el modelo Nova Gol espera 3,3 goles en total (Over 1.5 al 85 %, Over 2.5 al 65 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/betis/preview/betis-vs-racing-prediction-team-news-lineups_610914.html"
+  },
+  "New England Revolution|Charlotte FC": {
+   "titular": "Carles Gil guía a un Revolution que busca su primera MLS Cup ante Charlotte",
+   "texto": "New England jugó cinco finales de MLS Cup y nunca la ganó. Carles Gil cerró la temporada regular con 13 goles y 13 asistencias y marcó goles decisivos en playoffs. Charlotte, que nunca había pasado de primera ronda, viene de batir 3-1 al Cincinnati. El ganador juega la MLS Cup el 18 de diciembre. Conclusión: con estos datos, el modelo Nova Gol espera 3,3 goles en total (Over 1.5 al 85 %, Over 2.5 al 65 %).",
+   "fuente": "MLSsoccer.com",
+   "url": "https://www.mlssoccer.com/playoffs/2026/news/new-england-revolution-vs-charlotte-fc-5-biggest-storylines-for-eastern-conference-final"
+  },
+  "Levante|Alavés": {
+   "titular": "Un Levante en caída recibe al Alavés, que lleva cinco partidos sin perder",
+   "texto": "El Levante es 18.º con 12 puntos (2-6-7) y suma tres derrotas seguidas en todas las competiciones. El Alavés es 9.º con 20 puntos, invicto en sus últimos cinco con cuatro victorias, entre ellas 1-2 en el campo del Real Madrid. Manu Sánchez y Oriol Rey son baja en el Levante. Conclusión: con estos datos, el modelo Nova Gol espera 3,3 goles en total (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/levante/preview/levante-vs-alaves-prediction-team-news-lineups_610898.html"
+  },
+  "Lecce|Sassuolo": {
+   "titular": "El Lecce, animado por su triunfo en Nápoles, recibe a un Sassuolo en caída libre",
+   "texto": "El Lecce es 15.º tras ganar 0-1 en Nápoles, pero perdió sus últimos cuatro partidos en casa encajando dos goles en cada uno. El Sassuolo está en descenso con 9 puntos y suma 10 partidos sin ganar. Kieron Bowie (Sassuolo) y Gaspar (Lecce) están sancionados. Conclusión: con estos datos, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 83 %, Over 2.5 al 61 %).",
+   "fuente": "Sports Mole",
+   "url": "https://sportsmole.co.uk/football/news/lecce-vs-sassuolo-prediction-team-news-lineups_610920.html"
+  },
+  "Vancouver Whitecaps|St Louis City": {
+   "titular": "St. Louis busca un doblete histórico en la casa de un Vancouver lanzado",
+   "texto": "Vancouver, primero del Oeste, llega con seis victorias seguidas y cerró la temporada regular con récords del club de 64 puntos y 74 goles; Ryan Gauld marcó un gol y dio tres asistencias en el 4-2 a San Jose. St. Louis ya ganó la US Open Cup 2026 y viene de ganar 2-0 en Dallas. En la temporada regular, St. Louis ganó 3-1 en Vancouver. Conclusión: con estos datos, el modelo Nova Gol espera 3,1 goles en total (Over 1.5 al 83 %, Over 2.5 al 61 %).",
+   "fuente": "MLSsoccer.com",
+   "url": "https://www.mlssoccer.com/playoffs/2026/news/vancouver-whitecaps-vs-st-louis-city-5-biggest-storylines-for-western-conference-final"
+  },
+  "Manchester City|Chelsea": {
+   "titular": "El City busca recortar al Arsenal ante un Chelsea con muchas bajas",
+   "texto": "El City es 2.º con 27 puntos, a cuatro del Arsenal, pero solo ganó uno de sus últimos cinco de Premier (2-0 al Leeds) y viene de empatar 1-1 en Brentford. El Chelsea es 7.º con 22 puntos y no tendrá a Reece James, Hato, Anselmino ni João Pedro. Conclusión: con estos datos, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 81 %, Over 2.5 al 58 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-chelsea-prediction-team-news-lineups_610876.html"
+  },
+  "Villarreal|Rayo Vallecano": {
+   "titular": "Un Villarreal en racha recibe al Rayo, que llega sin Unai López",
+   "texto": "El Villarreal es 8.º con 21 puntos y ganó sus últimos cinco partidos en todas las competiciones (4-2 al Sabah el martes). El Rayo es 12.º con 18 puntos y viene de perder 0-5 en casa con el Athletic. Unai López está sancionado; vuelve Mikautadze en el Villarreal. Conclusión: con estos datos, el modelo Nova Gol espera 2,9 goles en total (Over 1.5 al 80 %, Over 2.5 al 56 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-rayo-vallecano-prediction-team-news-lineups_610921.html"
+  },
+  "Fulham|Brentford": {
+   "titular": "Derbi del oeste de Londres: un Fulham en apuros recibe al Brentford, sexto",
+   "texto": "El Fulham es 16.º con 13 puntos y no gana desde finales de octubre (siete partidos), aunque marcó en sus últimas 10 jornadas. El Brentford es 6.º con 22 puntos y solo perdió dos partidos de Premier; vuelve Igor Thiago tras su sanción. Bassey está sancionado en el Fulham. Conclusión: con estos datos, el modelo Nova Gol espera 2,9 goles en total (Over 1.5 al 80 %, Over 2.5 al 55 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/fulham/west-london-derby/preview/fulham-vs-brentford-prediction-team-news-lineups_610875.html"
+  }
+ }
+}

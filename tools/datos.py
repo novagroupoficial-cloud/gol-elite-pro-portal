@@ -1,4 +1,4 @@
-# Tablas casa/fuera — miércoles 9-dic-2026 (bloque MIE09 al final) · antes: martes 8-dic-2026 (bloque MAR08) · antes: lunes 7-dic-2026 (bloque LUN07) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — sábado 12-dic-2026 (bloque SAB12 al final) · antes: miércoles 9-dic-2026 (bloque MIE09) · antes: martes 8-dic-2026 (bloque MAR08) · antes: lunes 7-dic-2026 (bloque LUN07) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -1064,6 +1064,23 @@ MIE09=[
  ('COL','Millonarios',2,2,'Deportivo Cali'),  # 2026-12-08 idem (Gol Caracol)
 ]
 for _lg,_a,_ga,_gb,_b in MIE09:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+# SAB12 (rutina 12-dic-2026; las rutinas del 10 y 11-dic no corrieron): partidos de liga del mié 9, jue 10 y vie 11-dic. ADO Den Haag-Excelsior sigue aplazado sin fecha.
+SAB12=[
+ ('COL','Atlético Nacional',2,2,'Once Caldas'),  # 2026-12-09 https://occidente.co/deportes/james-rodriguez-salvo-a-nacional-con-empate-2-2/
+ ('COL','Santa Fe',2,0,'Independiente Medellín'),  # 2026-12-09 https://www.clarosports.com/colombia/liga-bet-play/santa-fe-vs-independiente-medellin-en-vivo-la-liga-betplay-2026-ii-goles-al-momento-resultado-y-minuto-a-minuto-de-la-fecha-6-de-cuadrangulares/
+ ('ESP','Rayo Vallecano',0,5,'Athletic Club'),  # 2026-12-09 https://www.espn.com/soccer/match/_/gameId/401882849/athletic-club-rayo-vallecano
+ ('MEX','Cruz Azul',2,1,'Guadalajara'),  # 2026-12-10 final ida https://www.tudn.com/futbol/liga-mx/cruz-azul-vs-guadalajara-liga-mx-ap-2026-12-10
+ ('ESP','Elche',0,0,'Sevilla'),  # 2026-12-11 https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-viernes/
+ ('GER','Hamburger SV',1,3,'Schalke 04'),  # 2026-12-11 https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-13.html
+ ('ITA','Udinese',2,3,'Frosinone'),  # 2026-12-11 https://www.fantacalcio.it/serie-a/calendario/15/2026-27/udinese-frosinone/18104
+ ('FRA','Auxerre',1,1,'Toulouse'),  # 2026-12-11 https://www.sportsmole.co.uk/football/ligue-1/aj-auxerre-vs-toulouse_game_264257.html
+ ('POR','Academico Viseu',1,1,'Arouca'),  # 2026-12-11 https://www.thescore.com/ptpl/event/100618
+ ('ECU','Mushuc Runa',1,1,'Deportivo Cuenca'),  # 2026-12-11 https://www.eldiario.ec/deportes/con-dos-penales-y-revision-del-var-deportivo-cuenca-y-mushuc-runa-cierran-la-ligapro-2026-en-tablas-11122026/ (sumado tras sellar; no juegan hoy)
+]
+for _lg,_a,_ga,_gb,_b in SAB12:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 

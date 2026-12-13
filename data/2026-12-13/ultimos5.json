@@ -1,0 +1,253 @@
+{
+ "fecha": "2026-12-13",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Las previas leídas solo muestran la racha V/E/D de los últimos 5 (forma_local/forma_visita), sin fechas ni marcadores: los resultados detallados quedan \"sin dato\". Cuotas Over/Under 2.5 de bet365 tal como las muestra la previa (fraccionarias pasadas a decimal).",
+ "partidos": {
+  "PSV|Telstar": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WWWWW",
+   "forma_visita": "WDLLD",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-telstar-prediction-13-12-2026/",
+   "cuota_over25": 1.2,
+   "cuota_under25": 4.33,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-telstar-prediction-13-12-2026/"
+  },
+  "Lazio|Roma": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WDWWD",
+   "forma_visita": "WWWWL",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/serieapredictions/lazio-vs-as-roma-prediction-13-12-2026/",
+   "cuota_over25": 1.62,
+   "cuota_under25": 2.3,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/lazio-vs-as-roma-prediction-13-12-2026/"
+  },
+  "Atlético de Madrid|Valencia": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LWWLL",
+   "forma_visita": "WLWDW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/atletico-madrid-vs-valencia-prediction-13-12-2026/",
+   "cuota_over25": 1.67,
+   "cuota_under25": 2.2,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/atletico-madrid-vs-valencia-prediction-13-12-2026/"
+  },
+  "Willem II|ADO Den Haag": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LDLDW",
+   "forma_visita": "LLWLL",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/willem-ii-vs-ado-den-haag-prediction-13-12-2026/",
+   "cuota_over25": 1.67,
+   "cuota_under25": 2.15,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/willem-ii-vs-ado-den-haag-prediction-13-12-2026/"
+  },
+  "Groningen|Feyenoord": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LLLDD",
+   "forma_visita": "DLLDL",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/groningen-vs-feyenoord-prediction-13-12-2026/",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.7,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/groningen-vs-feyenoord-prediction-13-12-2026/"
+  },
+  "Arsenal|Bournemouth": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WDDDD",
+   "forma_visita": "WWWDL",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/arsenal-vs-bournemouth-prediction-13-12-2026/",
+   "cuota_over25": 1.8,
+   "cuota_under25": 2.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/arsenal-vs-bournemouth-prediction-13-12-2026/"
+  },
+  "Inter|Torino": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LWDWD",
+   "forma_visita": "LDLLD",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/serieapredictions/inter-vs-torino-prediction-13-12-2026/",
+   "cuota_over25": 1.4,
+   "cuota_under25": 3.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/inter-vs-torino-prediction-13-12-2026/"
+  },
+  "Mainz|Freiburg": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LLLWW",
+   "forma_visita": "WWWDD",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/bundesligapredictions/mainz-vs-freiburg-prediction-13-12-2026/",
+   "cuota_over25": 1.91,
+   "cuota_under25": 1.91,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/mainz-vs-freiburg-prediction-13-12-2026/"
+  },
+  "Deportivo La Coruña|Athletic Club": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WDLLW",
+   "forma_visita": "DLWDW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-athletic-bilbao-prediction-13-12-2026/",
+   "cuota_over25": 1.91,
+   "cuota_under25": 1.91,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-athletic-bilbao-prediction-13-12-2026/"
+  },
+  "AZ|NEC": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LWWDL",
+   "forma_visita": "LWLLW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/az-vs-nijmegen-prediction-13-12-2026/",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.7,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/az-vs-nijmegen-prediction-13-12-2026/"
+  },
+  "Rennes|Monaco": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LLDLW",
+   "forma_visita": "LDDWW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/ligue1predictions/rennes-vs-monaco-prediction-13-12-2026/",
+   "cuota_over25": 1.62,
+   "cuota_under25": 2.3,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/ligue1predictions/rennes-vs-monaco-prediction-13-12-2026/"
+  },
+  "Coventry City|Aston Villa": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LWLWL",
+   "forma_visita": "DDDWD",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/coventry-vs-aston-villa-prediction-13-12-2026/",
+   "cuota_over25": 1.62,
+   "cuota_under25": 2.3,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/coventry-vs-aston-villa-prediction-13-12-2026/"
+  },
+  "Hoffenheim|Bayern Munich": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LWLLD",
+   "forma_visita": "DWDDW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/bundesligapredictions/hoffenheim-vs-bayern-munich-prediction-13-12-2026/",
+   "cuota_over25": 1.33,
+   "cuota_under25": 3.4,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/hoffenheim-vs-bayern-munich-prediction-13-12-2026/"
+  },
+  "Parma|Fiorentina": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WLLLL",
+   "forma_visita": "WDLLW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/serieapredictions/parma-vs-fiorentina-prediction-13-12-2026/",
+   "cuota_over25": 1.73,
+   "cuota_under25": 2.1,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/parma-vs-fiorentina-prediction-13-12-2026/"
+  },
+  "Werder Bremen|Bayer Leverkusen": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WLWDL",
+   "forma_visita": "LWWWW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/bundesligapredictions/werder-bremen-vs-bayer-leverkusen-prediction-13-12-2026/",
+   "cuota_over25": 1.4,
+   "cuota_under25": 3.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/werder-bremen-vs-bayer-leverkusen-prediction-13-12-2026/"
+  },
+  "Crystal Palace|Manchester United": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LLLLD",
+   "forma_visita": "DLLLW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/crystal-palace-vs-manchester-united-prediction-13-12-2026/",
+   "cuota_over25": 1.53,
+   "cuota_under25": 2.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/crystal-palace-vs-manchester-united-prediction-13-12-2026/"
+  },
+  "Ajax|Cambuur": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WDWDW",
+   "forma_visita": "WLWDL",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/ajax-vs-cambuur-prediction-13-12-2026/",
+   "cuota_over25": 1.3,
+   "cuota_under25": 3.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/ajax-vs-cambuur-prediction-13-12-2026/"
+  },
+  "Real Madrid|Osasuna": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WWLWD",
+   "forma_visita": "LDWDW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/real-madrid-vs-osasuna-prediction-13-12-2026/",
+   "cuota_over25": 1.29,
+   "cuota_under25": 3.75,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/real-madrid-vs-osasuna-prediction-13-12-2026/"
+  },
+  "FC Porto|Estrela Amadora": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "WWWWD",
+   "forma_visita": "LLLDW",
+   "nota_forma": "la previa solo muestra la racha V/E/D (W/D/L) de los últimos 5, sin fechas ni marcadores",
+   "fuente": "https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/porto-vs-estrela-prediction-13-12-2026/",
+   "cuota_over25": 1.5,
+   "cuota_under25": 2.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/porto-vs-estrela-prediction-13-12-2026/"
+  },
+  "Guadalajara|Cruz Azul": {
+   "local": [
+    "10-12 Cruz Azul 2-1 Chivas (fuera, final ida)",
+    "sin dato",
+    "sin dato",
+    "sin dato",
+    "sin dato"
+   ],
+   "visita": [
+    "10-12 Cruz Azul 2-1 Chivas (casa, final ida)",
+    "sin dato",
+    "sin dato",
+    "sin dato",
+    "sin dato"
+   ],
+   "fuente": "https://www.tudn.com/futbol/liga-mx/cruz-azul-vs-chivas-goles-resultado-y-resumen-del-partido-final-ida-apertura-2026-liga-mx-video",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  }
+ }
+}

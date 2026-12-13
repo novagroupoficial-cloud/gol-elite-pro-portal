@@ -1,0 +1,126 @@
+{
+ "fecha": "2026-12-13",
+ "nota": "Noticia de cada partido con Over 1.5 de 80 % o más (hechos de la previa citada; texto propio; posiciones y bajas tomadas de la misma previa). Recopiladas por la rutina diaria del 13-dic a partir de previas abiertas.",
+ "partidos": {
+  "PSV|Telstar": {
+   "titular": "El líder PSV llega con cinco victorias seguidas",
+   "texto": "El PSV (1.º, 35 puntos) llega con cinco victorias seguidas (WWWWW); el Telstar (16.º, 11 puntos) suma WDLLD. Perišić no estará disponible hasta 2027. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-telstar-prediction-13-12-2026/"
+  },
+  "Lazio|Roma": {
+   "titular": "Derbi de Roma entre los dos primeros",
+   "texto": "La Lazio (1.ª, 36 puntos) llega con WDWWD y la Roma (2.ª, 33) con WWWWL. La Roma recupera a Soulé y Malen; la Lazio no tiene a Dele-Bashiru, sancionado. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 83 %, Over 2.5 al 61 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/serieapredictions/lazio-vs-as-roma-prediction-13-12-2026/"
+  },
+  "Atlético de Madrid|Valencia": {
+   "titular": "El Atlético viene de un 6-5 ante el Betis",
+   "texto": "El Atlético (3.º, 34 puntos) perdió 6-5 con el Betis y suma LWWLL; el Valencia (15.º, 16) ganó 3-0 al Getafe y suma WLWDW. Guido Rodríguez vuelve tras sanción. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 81 %, Over 2.5 al 57 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/atletico-madrid-vs-valencia-prediction-13-12-2026/"
+  },
+  "Willem II|ADO Den Haag": {
+   "titular": "Duelo de colistas en Tilburg",
+   "texto": "Willem II (18.º, 7 puntos) ganó 1-0 al Feyenoord en su último partido; ADO (17.º, 9) perdió 4 de sus últimos 5 de liga. Rachas: LDLDW y LLWLL. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 83 %, Over 2.5 al 61 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/willem-ii-vs-ado-den-haag-prediction-13-12-2026/"
+  },
+  "Groningen|Feyenoord": {
+   "titular": "El Groningen no gana desde hace ocho jornadas",
+   "texto": "El Groningen (11.º, 17 puntos) suma ocho jornadas sin ganar (LLLDD); el Feyenoord (6.º, 26) tampoco llega bien (DLLDL). Hadj-Moussa vuelve con el Feyenoord. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 4,1 goles en total (Over 1.5 al 92 %, Over 2.5 al 78 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/groningen-vs-feyenoord-prediction-13-12-2026/"
+  },
+  "Arsenal|Bournemouth": {
+   "titular": "El líder Arsenal encadena cuatro empates",
+   "texto": "El Arsenal (1.º, 31 puntos) suma WDDDD y viene de empatar 1-1 con el Tottenham; el Bournemouth (8.º, 22) perdió 2-0 con el Hull. Saka sigue de baja; Evanilson y Alex Scott vuelven. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 2,9 goles en total (Over 1.5 al 80 %, Over 2.5 al 57 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/arsenal-vs-bournemouth-prediction-13-12-2026/"
+  },
+  "Inter|Torino": {
+   "titular": "El Torino llega sin ganar en cinco",
+   "texto": "El Inter (3.º, 33 puntos) suma LWDWD; el Torino (13.º, 15) LDLLD. El Inter tiene dudas en Calhanoglu, Bastoni y Thuram. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/serieapredictions/inter-vs-torino-prediction-13-12-2026/"
+  },
+  "Mainz|Freiburg": {
+   "titular": "El Friburgo, invicto en sus últimos cinco",
+   "texto": "El Mainz (9.º, 16 puntos) suma LLLWW; el Friburgo (4.º, 24) WWWDD. Bajas: Potulski, Silas y Katompa en el Mainz; Scherhant y Muslija en el Friburgo. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/mainz-vs-freiburg-prediction-13-12-2026/"
+  },
+  "Deportivo La Coruña|Athletic Club": {
+   "titular": "El Athletic recupera a Vivian, Sannadi y Yuri",
+   "texto": "El Deportivo (12.º, 18 puntos) suma WDLLW; el Athletic (6.º, 23) DLWDW y recupera a Vivian, Sannadi y Yuri. Bajas: Carrillo (Depor) y Guruzeta (Athletic). Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 81 %, Over 2.5 al 58 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-athletic-bilbao-prediction-13-12-2026/"
+  },
+  "AZ|NEC": {
+   "titular": "Linssen vuelve de sanción en el NEC",
+   "texto": "El AZ (5.º, 27 puntos) suma LWWDL; el NEC (12.º, 17) LWLLW. Oufkir, lesionado en el AZ; Linssen vuelve en el NEC. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,5 goles en total (Over 1.5 al 87 %, Over 2.5 al 67 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/az-vs-nijmegen-prediction-13-12-2026/"
+  },
+  "Rennes|Monaco": {
+   "titular": "El Mónaco pierde a Vanderson",
+   "texto": "El Rennes (9.º, 20 puntos) suma LLDLW; el Mónaco (5.º, 23) LDDWW y no tendrá a Vanderson (contractura). Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 82 %, Over 2.5 al 59 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/rennes-vs-monaco-prediction-13-12-2026/"
+  },
+  "Coventry City|Aston Villa": {
+   "titular": "El Villa, diez partidos sin perder",
+   "texto": "El Coventry (14.º, 15 puntos) suma LWLWL; el Aston Villa (11.º, 19) lleva diez partidos sin perder (DDDWD) pero empata mucho. Yirenkyi y Amenda, disponibles en el Coventry. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/coventry-vs-aston-villa-prediction-13-12-2026/"
+  },
+  "Hoffenheim|Bayern Munich": {
+   "titular": "El Hoffenheim, sin Kabak por sanción",
+   "texto": "El Hoffenheim (15.º, 13 puntos) suma LWLLD; el Bayern (2.º, 26) DWDDW. Kabak, sancionado en el Hoffenheim; Gnabry cerca de volver en el Bayern. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/hoffenheim-vs-bayern-munich-prediction-13-12-2026/"
+  },
+  "Parma|Fiorentina": {
+   "titular": "El colista Parma, con cuatro derrotas seguidas",
+   "texto": "El Parma (20.º, 8 puntos) suma WLLLL y no tendrá a Fabbian, expulsado; la Fiorentina (16.º, 12) suma WDLLW. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 81 %, Over 2.5 al 58 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/serieapredictions/parma-vs-fiorentina-prediction-13-12-2026/"
+  },
+  "Werder Bremen|Bayer Leverkusen": {
+   "titular": "El Leverkusen llega con cuatro victorias seguidas",
+   "texto": "El Werder (6.º, 19 puntos) suma WLWDL y tiene ocho bajas, entre ellas Topp; el Leverkusen (3.º, 25) LWWWW, sin Medina (sancionado). Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,9 goles en total (Over 1.5 al 91 %, Over 2.5 al 74 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/werder-bremen-vs-bayer-leverkusen-prediction-13-12-2026/"
+  },
+  "Crystal Palace|Manchester United": {
+   "titular": "Duelo en el fondo de la tabla",
+   "texto": "El Palace (20.º, 8 puntos) perdió sus últimos cuatro (LLLLD); el United (19.º, 11) suma DLLLW. Ugarte, baja larga en el United. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 81 %, Over 2.5 al 57 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/crystal-palace-vs-manchester-united-prediction-13-12-2026/"
+  },
+  "Ajax|Cambuur": {
+   "titular": "El Ajax no pierde en cinco",
+   "texto": "El Ajax (2.º, 32 puntos) suma WDWDW; el Cambuur (9.º, 19) WLWDL y no tendrá a Amofa ni a Vink. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,6 goles en total (Over 1.5 al 88 %, Over 2.5 al 70 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/ajax-vs-cambuur-prediction-13-12-2026/"
+  },
+  "Real Madrid|Osasuna": {
+   "titular": "El Real Madrid, sin Tchouaméni",
+   "texto": "El Real Madrid (2.º, 37 puntos) suma WWLWD y no tendrá a Tchouaméni (sanción); Osasuna (11.º, 19) llega con LDWDW. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,6 goles en total (Over 1.5 al 88 %, Over 2.5 al 69 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/real-madrid-vs-osasuna-prediction-13-12-2026/"
+  },
+  "FC Porto|Estrela Amadora": {
+   "titular": "El líder Porto, con cuatro victorias seguidas",
+   "texto": "El Porto (1.º, 37 puntos, invicto: 12 victorias y 1 empate) suma WWWWD; el Estrela (11.º, 14) LLLDW. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 80 %, Over 2.5 al 57 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/porto-vs-estrela-prediction-13-12-2026/"
+  },
+  "Guadalajara|Cruz Azul": {
+   "titular": "Chivas necesita ganar por dos goles",
+   "texto": "Cruz Azul ganó 2-1 la ida en el Azteca (Castillo, Toro Fernández, Ibáñez). En el Akron, a Cruz Azul le basta empatar; Chivas necesita ganar por dos goles en los 90 minutos (por uno, prórroga y penales). Omar Govea, expulsado en la ida, no juega. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,0 goles en total (Over 1.5 al 81 %, Over 2.5 al 58 %).",
+   "fuente": "Claro Sports",
+   "url": "https://www.clarosports.com/futbol/liga-mx/chivas-o-cruz-azul-que-necesitan-para-ser-campeon-o-bicampeon-de-la-liga-mx/"
+  }
+ }
+}

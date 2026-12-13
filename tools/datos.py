@@ -1,4 +1,4 @@
-# Tablas casa/fuera — sábado 12-dic-2026 (bloque SAB12 al final) · antes: miércoles 9-dic-2026 (bloque MIE09) · antes: martes 8-dic-2026 (bloque MAR08) · antes: lunes 7-dic-2026 (bloque LUN07) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — domingo 13-dic-2026 (bloque DOM13 al final) · antes: sábado 12-dic-2026 (bloque SAB12) · antes: miércoles 9-dic-2026 (bloque MIE09) · antes: martes 8-dic-2026 (bloque MAR08) · antes: lunes 7-dic-2026 (bloque LUN07) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -1081,6 +1081,45 @@ SAB12=[
  ('ECU','Mushuc Runa',1,1,'Deportivo Cuenca'),  # 2026-12-11 https://www.eldiario.ec/deportes/con-dos-penales-y-revision-del-var-deportivo-cuenca-y-mushuc-runa-cierran-la-ligapro-2026-en-tablas-11122026/ (sumado tras sellar; no juegan hoy)
 ]
 for _lg,_a,_ga,_gb,_b in SAB12:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+
+# DOM13 (rutina 13-dic-2026): partidos de liga del sábado 12-dic (los 31 pronosticados; resultados con fuente, ver data/2026-12-12/auditoria.json). USA: finales de conferencia (mismo criterio que bloques DOM06/SAB12).
+DOM13=[
+ ('ESP','Levante',3,3,'Alavés'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401882771
+ ('ITA','Cagliari',0,0,'Venezia'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401874820
+ ('GER','FC Koln',4,1,'RB Leipzig'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-cologne
+ ('GER','Borussia Dortmund',4,2,'Augsburg'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401884709
+ ('GER','Paderborn',1,4,'Elversberg'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401884701
+ ('GER','VfB Stuttgart',2,1,'Union Berlin'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401884708
+ ('ENG','Fulham',0,2,'Brentford'),  # 2026-12-12 https://www.fulhamfc.com/news/2026/december/12/fulham-0-2-brentford
+ ('ENG','Ipswich Town',0,3,'Newcastle'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401878744
+ ('ENG','Liverpool',0,0,'Leeds United'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401878743
+ ('ESP','Villarreal',2,0,'Rayo Vallecano'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401882767
+ ('NED','FC Utrecht',1,0,'Fortuna Sittard'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401875516
+ ('POR','Estoril',2,0,'Santa Clara'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401885373
+ ('FRA','Paris Saint-Germain',2,0,'Paris FC'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401876370/paris-fc-paris-saint-germain
+ ('ITA','Lecce',0,1,'Sassuolo'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401874982/sassuolo-lecce
+ ('ENG','Manchester City',3,3,'Chelsea'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401878742
+ ('GER','Borussia Monchengladbach',2,2,'Eintracht Frankfurt'),  # 2026-12-12 https://www.vavel.com/en/football/2026/12/12/1283466-borussia-monchengladbach-vs-eintracht-frankfurt-live-bundesliga-score-lineups-and-match-updates.html
+ ('ESP','Málaga',0,6,'Barcelona'),  # 2026-12-12 https://www.espn.co.uk/football/report/_/gameId/401882770
+ ('NED','Heerenveen',3,0,'Go Ahead Eagles'),  # 2026-12-12 https://www.espn.com.sg/football/match/_/gameId/401875513
+ ('POR','Maritimo',1,2,'Rio Ave'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401885371
+ ('ITA','Como',2,1,'Bologna'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401874821
+ ('FRA','Nice',1,2,'Lens'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401876371/lens-nice
+ ('FRA','Angers',1,0,'Strasbourg'),  # 2026-12-12 https://www.matchendirect.fr/live-score/angers-strasbourg_ae7rtb4zhl55xst3rny3ml9n8.html
+ ('FRA','Brest',0,1,'Troyes'),  # 2026-12-12 https://www.espn.com.sg/football/match/_/gameId/401876374
+ ('FRA','Le Havre',2,0,'Le Mans'),  # 2026-12-12 https://www.matchendirect.fr/live-score/havre-ac-le-mans_af8fksd758d961cklgie5sufo.html
+ ('NED','PEC Zwolle',0,2,'Excelsior'),  # 2026-12-12 https://www.stadindex.nl/zwolle/3644616-lees-terug-excelsior-wint-overtuigend-met-0-2-bij-pec-zwolle
+ ('ESP','Real Betis',1,1,'Racing de Santander'),  # 2026-12-12 https://africa.espn.com/football/match/_/gameId/401882775
+ ('POR','Gil Vicente',0,4,'Sporting CP'),  # 2026-12-12 https://www.espn.co.uk/football/match/_/gameId/401885372
+ ('ECU','Orense',4,0,'Manta'),  # 2026-12-12 https://www.espn.com.ec/futbol/partido/_/juegoId/401921331
+ ('ECU','Delfín',1,0,'Técnico Universitario'),  # 2026-12-12 https://www.espn.com.ec/futbol/partido/_/juegoId/401921356
+ ('USA','New England Revolution',2,0,'Charlotte FC'),  # 2026-12-12 https://www.espn.com/soccer/story/_/id/50765445/new-england-revolution-charlotte-fc-mls-eastern-conference-final
+ ('USA','Vancouver Whitecaps',2,0,'St Louis City'),  # 2026-12-12 https://www.espn.com/soccer/match/_/gameId/401938810/st-louis-city-sc-vancouver-whitecaps
+]
+for _lg,_a,_ga,_gb,_b in DOM13:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 

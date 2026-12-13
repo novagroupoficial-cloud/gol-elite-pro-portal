@@ -1,48 +1,37 @@
 {
- "local": "FC Utrecht",
- "fecha_larga": "Sábado 12 de diciembre de 2026",
- "desde": "05:32",
+ "local": "Groningen",
+ "fecha_larga": "Domingo 13 de diciembre de 2026",
+ "desde": "05:33",
  "contexto": [
-  "Utrecht en casa: 4,9 goles por partido (13 a favor y 21 en contra en 7).",
-  "Fortuna Sittard de visita: 3,1 goles por partido (13 a favor y 9 en contra en 7).",
-  "Utrecht, 14.º, encajó 44 goles en 15 jornadas; Sittard es 7.º con 24 puntos (FootballPredictions.com)."
+  "Groningen en casa: 4,1 goles por partido (8 jugados).",
+  "Feyenoord de visita: 4,6 goles por partido (8 jugados).",
+  "Groningen, ocho jornadas sin ganar (FootballPredictions.com)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el miércoles 9",
-  "titulo": "Miércoles 9 · Liga BetPlay · 2 partidos con fuente",
+  "encabezado": "Así nos fue el sábado 12",
+  "titulo": "Sábado 12 · 9 ligas · 31 partidos con fuente",
   "tiles": [
    [
-    "1/1",
-    "Partido del día (Santa Fe 2-0 Medellín)",
-    "verde"
-   ],
-   [
-    "2/2",
+    "24/31",
     "Over 1.5 en todos los partidos",
     "verde"
    ],
    [
-    "2/2",
-    "Over 1.5 de 70 % o más",
+    "16/18",
+    "GOLES ESTÁNDAR (80 a 89 %)",
     "verde"
    ],
    [
-    "0/2",
-    "Marcadores exactos",
+    "0/1",
+    "Partido del día (Utrecht 1-0 Sittard)",
+    ""
+   ],
+   [
+    "8/13",
+    "Over 2.5 con señal",
     ""
    ]
   ],
-  "nota": "Acertamos el partido del día: Santa Fe 2-0 Medellín (78 % · 2 goles) y Nacional 2-2 Once Caldas (72 % · 4 goles). Sin señales de Over 2.5 de 65 % o más. Marcadores exactos: 0/2. Jueves y viernes sin pronósticos."
- },
- "acierto": {
-  "encabezado": "Partido del día del miércoles",
-  "fecha": "9 de diciembre",
-  "local": "Santa Fe",
-  "visita": "Independiente Medellín",
-  "liga": "Liga BetPlay · cuadrangulares, fecha 6",
-  "resultado": "2-0",
-  "over15": 77.7,
-  "goles": "2",
-  "sellado": "05:34 ECU del 9-dic"
+  "nota": "Cumplieron Málaga 0-6 Barcelona (86 % · 6 goles), Dortmund 4-2 Augsburgo (89 % · 6) y City 3-3 Chelsea (81 % · 6). Fallaron el partido del día, Utrecht 1-0 Sittard (91 % · 1 gol), Angers 1-0 Estrasburgo (86 % · 1), Lecce 0-1 Sassuolo (83 % · 1), Brest 0-1 Troyes, Liverpool 0-0 Leeds y Cagliari 0-0 Venezia. Marcadores exactos: 2/31."
  }
 }

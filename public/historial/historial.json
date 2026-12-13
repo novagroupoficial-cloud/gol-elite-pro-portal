@@ -1430,5 +1430,44 @@
    "Atlético Nacional 2-2 Once Caldas (Over 1.5 al 71,5 % · hubo 4 goles; James Rodríguez salvó el empate)"
   ],
   "partidos": 2
+ },
+ {
+  "fecha": "2026-12-12",
+  "titulo": "Sábado 12 de diciembre de 2026",
+  "imagen": "/historial/2026-12-12.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/1",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "22/28",
+    "Over 1.5 de 70 % o más (79 %)"
+   ],
+   [
+    "8/13",
+    "Over 2.5 con señal (62 %)"
+   ],
+   [
+    "2/31",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Falló el partido del día: FC Utrecht 1-0 Fortuna Sittard (dimos Over 1.5 al 90,5 % · hubo 1 gol), nuestro único GOLES PLATINO. Otros fallos de 70 % o más: Angers 1-0 Strasbourg (85,7 % · 1 gol), Lecce 0-1 Sassuolo (83,3 % · 1 gol), Brest 0-1 Troyes (75,5 % · 1 gol), Liverpool 0-0 Leeds United (71,3 % · 0 goles) y Cagliari 0-0 Venezia (70,5 % · 0 goles). Over 2.5 con señal: 8 de 13. Marcadores exactos: 2/31 (Stuttgart 2-1 Union Berlin y Betis 1-1 Racing). 31 partidos auditados en 9 ligas, cada uno con fuente (ESPN, Yahoo Sports, Flashscore, Sportschau, stadindex).",
+  "aciertos_destacados": [
+   "Málaga 0-6 Barcelona (Over 1.5 al 86,4 % · hubo 6 goles)",
+   "Borussia Dortmund 4-2 Augsburg (Over 1.5 al 88,5 % · hubo 6 goles)",
+   "Manchester City 3-3 Chelsea (Over 1.5 al 80,9 % · hubo 6 goles)",
+   "Levante 3-3 Alavés (Over 1.5 al 84,4 % · hubo 6 goles)",
+   "FC Koln 4-1 RB Leipzig (Over 1.5 al 87,1 % · hubo 5 goles)",
+   "Paderborn 1-4 Elversberg (Over 1.5 al 86,2 % · hubo 5 goles)",
+   "Gil Vicente 0-4 Sporting CP (hubo 4 goles; dimos 70,2 %)",
+   "Orense 4-0 Manta (hubo 4 goles; dimos 77,7 %)"
+  ],
+  "partidos": 31
  }
 ]

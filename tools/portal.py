@@ -20,18 +20,21 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("Claro Sports · Santa Fe 2-0 Independiente Medellín (9-dic)","https://www.clarosports.com/colombia/liga-bet-play/santa-fe-vs-independiente-medellin-en-vivo-la-liga-betplay-2026-ii-goles-al-momento-resultado-y-minuto-a-minuto-de-la-fecha-6-de-cuadrangulares/"),
- ("Diario Occidente · James Rodríguez salvó a Nacional con empate 2-2 (9-dic)","https://occidente.co/deportes/james-rodriguez-salvo-a-nacional-con-empate-2-2/"),
- ("Blu Radio · Nacional empató otra vez con Once Caldas","https://www.bluradio.com/deportes/futbol-colombiano/con-otro-empate-contra-once-caldas-atletico-nacional-cerro-un-mal-ano-deportivo-so35"),
- ("Sky Sports · Partidos de la Premier del sábado 12","https://www.skysports.com/football-scores-fixtures/2026-12-12"),
- ("La Grada · LaLiga, jornada 16","https://lagrada.org/laliga-26-27-jornada-16-resultados-clasificacion-cronica-resumen-partidos-espanyol-celta-viernes/"),
- ("hessenschau · Bundesliga, jornada 13","https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-13.html"),
- ("Fantacalcio · Serie A, jornada 15","https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"),
- ("Ligue 1 · Programación TV J13-J18","https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"),
- ("Football Web Pages · Eredivisie y Liga Portugal (diciembre)","https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december"),
+ ("ESPN · Málaga 0-6 Barcelona (sáb 12)","https://www.espn.co.uk/football/report/_/gameId/401882770"),
+ ("ESPN · Dortmund 4-2 Augsburgo (sáb 12)","https://www.espn.com/soccer/match/_/gameId/401884709"),
+ ("ESPN · FC Utrecht 1-0 Fortuna Sittard (sáb 12)","https://www.espn.co.uk/football/match/_/gameId/401875516"),
+ ("Yahoo Sports · Manchester City 3-3 Chelsea (sáb 12)","https://ca.sports.yahoo.com/soccer/premier-league/chelsea-manchester-city-13595985/"),
+ ("Sportschau · Angers 1-0 Estrasburgo (sáb 12)","https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132313/angers-sco_racing-strasbourg/blitztabelle"),
+ ("Sky Sports · Partidos de la Premier del domingo 13","https://www.skysports.com/football-scores-fixtures/2026-12-13"),
+ ("El Desmarque · Horarios de la jornada 16 de LaLiga","https://www.eldesmarque.com/futbol/liga-1a-division/20261123/fechas-horarios-jornada-16-laliga-ea-sports_18_020784262.html"),
+ ("National Daily Press · Serie A del domingo 13","https://www.nationaldailypress.it/calcio-partite-serie-a-domenica-13-dicembre-2026-orari-dirette-tv-e-dettagli-della-15a-giornata/"),
+ ("Fussballdaten · Bundesliga, jornada 13","https://www.fussballdaten.de/bundesliga/2027/13/"),
+ ("Sport News Africa · Ligue 1, 11-13 de diciembre","https://sportnewsafrica.com/en/news/ligue-1-fixtures-weekend-schedule-and-kick-off-times-11-13-december-2026/"),
+ ("Eredivisie Programma · Partidos de hoy","https://www.eredivisieprogramma.com/"),
+ ("Programme Foot · Domingo 13 de diciembre","https://www.programmefoot.com/dimanche-13-decembre-2026"),
  ("Teleamazonas · Horarios de la última fecha de los hexagonales","https://www.teleamazonas.com/deportes/futbol/ligapro/ligapro-2026-horarios-define-partidos-ultima-fecha-hexagonales-135312/"),
- ("MLSsoccer.com · Finales de conferencia 2026","https://www.mlssoccer.com/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule"),
- ("Canal 26 · River y Rosario Central juegan la final el sábado 12","https://www.canal26.com/deportes/2026/12/07/confirmado-por-la-liga-profesional-river-y-rosario-central-jugaran-la-final-del-torneo-clausura-el-sabado-12-de-diciembre-a-las-19/"),
+ ("Publimetro · Fechas de las finales de la Liga BetPlay","https://www.publimetro.co/deportes/2026/12/10/definidas-las-fechas-y-horarios-de-las-finales-de-liga-betplay-y-copa-betplay-2026/"),
+ ("TUDN · Fechas y horarios de la final Chivas-Cruz Azul","https://www.tudn.com/futbol/liga-mx/final-liga-mx-fechas-horarios-final-apertura-2026-chivas-y-cruz-azul"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -187,7 +190,8 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Liga Profesional (Argentina): la final River Plate–Rosario Central (17:00 ECU) se juega en cancha neutral (Estadio Diego Maradona, La Plata); el modelo exige estadísticas del local en su casa, así que no la pronosticamos.','Championship, LaLiga 2, 2. Bundesliga y otras segundas divisiones: sin tabla de local y visitante verificada en nuestra base.','Sábado sin partidos de Liga BetPlay (la final Santa Fe–Bucaramanga es el domingo 13), Liga 1 de Perú (vuelta de la final el domingo 13), Liga MX (vuelta de la final pendiente), Brasileirão y Chile (temporadas terminadas). En LigaPro, el hexagonal por el título cierra el domingo 13.']
+SIN=['Liga Portugal: solo verificamos con fuente abierta el horario de FC Porto–Estrela Amadora; el resto de la jornada del domingo no tiene hora confirmada en las fuentes que pudimos leer, así que no se pronostica.','Liga 1 de Perú (vuelta de la final): no pudimos confirmar con fuente abierta la hora y la sede del partido de hoy; sin pronóstico.','Championship, LaLiga 2, 2. Bundesliga, Jupiler Pro League, Süper Lig y otras ligas: sin tabla de local y visitante verificada en nuestra base.','Domingo sin partidos de MLS (la MLS Cup es la próxima semana), Liga Profesional de Argentina (final jugada el sábado), Brasileirão y Chile (temporadas terminadas).']
+
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
 # Ranking del día (tools/refresco.py). Solo se muestra si corresponde a los mismos partidos de pron.json (evita mostrar el de ayer).
@@ -307,30 +311,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Sábado 12 de diciembre de 2026 · 31 partidos con pronóstico en 9 ligas · sellados a las 05:32 (hora de Ecuador). Gran sábado europeo: Manchester City–Chelsea, Málaga–Barcelona y el líder Dortmund ante el Augsburgo; en la noche, las finales de conferencia de la MLS. 19 partidos con Over 1.5 de 80 % o más y 1 GOLES PLATINO.</div>
+<div class="preview">Domingo 13 de diciembre de 2026 · 30 partidos con pronóstico en 10 ligas · sellados a las 05:33 (hora de Ecuador). Domingo de clásicos: derbi de Roma (Lazio–Roma), Napoli–Milan, Lyon–Marsella, la final de vuelta Chivas–Cruz Azul, la ida de la final colombiana Santa Fe–Bucaramanga y el cierre del hexagonal de la LigaPro. 20 partidos con Over 1.5 de 80 % o más y 2 GOLES PLATINO.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Sábado 12 de diciembre de 2026 · sellado 05:32 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Domingo 13 de diciembre de 2026 · sellado 05:33 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos en la última jornada!</h2><p>Miércoles 9 (el jueves y el viernes no publicamos pronósticos): 2 de 2 partidos con 2 goles o más. Cumplió el partido del día, Santa Fe 2-0 Independiente Medellín (dimos Over 1.5 al 78 % · hubo 2 goles), y Atlético Nacional 2-2 Once Caldas (dimos Over 1.5 al 72 % · hubo 4 goles) · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Sábado 12: 24 de 31 partidos con 2 goles o más. Málaga 0-6 Barcelona (dimos Over 1.5 al 86 % · hubo 6 goles), Dortmund 4-2 Augsburgo (89 % · 6 goles), Manchester City 3-3 Chelsea (81 % · 6 goles), Levante 3-3 Alavés (84 % · 6 goles) y Colonia 4-1 Leipzig (87 % · 5 goles). Falló el partido del día, FC Utrecht 1-0 Fortuna Sittard (dimos Over 1.5 al 91 % · hubo 1 gol): lo publicamos igual · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del sábado</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del domingo</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Sábado 12 de diciembre de 2026 · pronósticos sellados a las 05:32 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Domingo 13 de diciembre de 2026 · pronósticos sellados a las 05:33 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: miércoles 9 de diciembre</h3><p class="legal">Última jornada publicada (el jueves 10 y el viernes 11 no hubo pronósticos). 2 partidos terminados en 1 liga, cada uno con su fuente (Claro Sports y Diario Occidente; ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi g"><b>✔ 2 goles</b><span>Partido del día: Santa Fe 2-0 Independiente Medellín (78 %)</span></div><div class="kpi g"><b>2/2</b><span>GOLES OPTIMISTAS (70 a 79 %)</span></div><div class="kpi g"><b>2/2</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (no hubo)</span></div><div class="kpi"><b>0/2</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES OPTIMISTAS 2/2 (no hubo GOL ÉLITE, GOLES PLATINO ni GOLES ESTÁNDAR). Aciertos: Santa Fe 2-0 Independiente Medellín (Over 1.5 al 78 % · hubo 2 goles; Santa Fe, finalista) y Atlético Nacional 2-2 Once Caldas (72 % · hubo 4 goles). Ninguno tenía señal de Over 2.5 de 65 % o más. Marcadores exactos: 0/2. Acumulado de la galería (41 jornadas publicadas): 32/33 GOL ÉLITE y 541/699 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: sábado 12 de diciembre</h3><p class="legal">31 partidos terminados en 9 ligas, cada uno con su fuente (ESPN, Yahoo Sports, Flashscore, Sportschau; ver fuentes al pie).</p>
+<div class="kpis"><div class="kpi"><b>✘ 1 gol</b><span>Partido del día: FC Utrecht 1-0 Fortuna Sittard (91 %)</span></div><div class="kpi"><b>0/1</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>16/18</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi"><b>8/12</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>22/28</b><span>Over 1.5 de 70 % o más (79 %)</span></div><div class="kpi"><b>8/13</b><span>Over 2.5 con señal (62 %)</span></div><div class="kpi"><b>2/31</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES PLATINO 0/1, GOLES ESTÁNDAR 16/18 y GOLES OPTIMISTAS 8/12 (no hubo GOL ÉLITE). Fallos de 70 % o más: FC Utrecht 1-0 Fortuna Sittard (Over 1.5 al 91 % · hubo 1 gol), Angers 1-0 Estrasburgo (86 % · 1 gol), Lecce 0-1 Sassuolo (83 % · 1 gol), Brest 0-1 Troyes (76 % · 1 gol), Liverpool 0-0 Leeds (71 % · 0 goles) y Cagliari 0-0 Venezia (71 % · 0 goles). Over 2.5 con señal de 65 % o más: 8 de 13. Marcadores exactos: 2/31 (Stuttgart 2-1 Union Berlin y Betis 1-1 Racing). Acumulado de la galería (42 jornadas publicadas): 32/33 GOL ÉLITE y 563/727 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -341,7 +345,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-12"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-13"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

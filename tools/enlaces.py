@@ -2055,3 +2055,54 @@ LLEGAN={
  'Borussia Dortmund|Augsburg': ['Dortmund líder con 27 puntos (8-3-1) y viene de ganar 2-1 al Inter en la Champions (Sports Mole)', 'El Augsburgo, 8.º con 18 puntos y 29 goles a favor, encadena cuatro victorias (Sports Mole)', 'El Dortmund no tendrá al portero Kobel ni a Emre Can (Sports Mole)', 'Fuentes: Sports Mole, FootballPredictions.com'],
  'Heerenveen|Go Ahead Eagles': ['El Heerenveen ganó sus últimos nueve partidos en todas las competiciones y lleva 31 goles en liga (FootballPredictions.com)', 'Los Go Ahead Eagles han encajado 34 goles en 15 jornadas (FootballPredictions.com)', 'Los Eagles vienen de ganar 3-2 al Twente tras perder 4-0 en el campo del PSV (Sports Mole)', 'Fuentes: FootballPredictions.com, Sports Mole'],
 }
+
+# ---- Domingo 13-dic-2026 (rutina diaria): previas reales de cada partido ----
+_FP='https://footballpredictions.com/footballpredictions/'
+LINK={
+ 'PSV|Telstar':('El líder PSV llega con cinco victorias seguidas; Perišić no volverá hasta 2027', 'FootballPredictions.com', _FP+'netherlands-eredivisie-predictions/psv-vs-telstar-prediction-13-12-2026/'),
+ 'Lazio|Roma':('Derbi de Roma en la cima: la Roma recupera a Soulé y Malen para visitar a la Lazio', 'FootballPredictions.com', _FP+'serieapredictions/lazio-vs-as-roma-prediction-13-12-2026/'),
+ 'Atlético de Madrid|Valencia':('El Atlético viene de perder 6-5 con el Betis; el Valencia, de ganar 3-0 al Getafe', 'FootballPredictions.com', _FP+'primeradivisionpredictions/atletico-madrid-vs-valencia-prediction-13-12-2026/'),
+ 'Willem II|ADO Den Haag':('Duelo de colistas: el Willem II ganó 1-0 al Feyenoord y el ADO perdió 4 de sus últimos 5', 'FootballPredictions.com', _FP+'netherlands-eredivisie-predictions/willem-ii-vs-ado-den-haag-prediction-13-12-2026/'),
+ 'Groningen|Feyenoord':('El Groningen suma ocho jornadas sin ganar; Hadj-Moussa vuelve con el Feyenoord', 'FootballPredictions.com', _FP+'netherlands-eredivisie-predictions/groningen-vs-feyenoord-prediction-13-12-2026/'),
+ 'Arsenal|Bournemouth':('El Arsenal viene de empatar con el Tottenham; Evanilson y Alex Scott vuelven en el Bournemouth', 'FootballPredictions.com', _FP+'premierleaguepredictions/arsenal-vs-bournemouth-prediction-13-12-2026/'),
+ 'Brighton|Everton':('El Brighton, 4.º con 24 puntos, encadena tres empates antes de recibir al Everton', 'ToffeeWeb', 'https://www.toffeeweb.com/brighton-hove-albion-v-everton-betting-tips-premier-league-13-12-2026/'),
+ 'Sunderland|Nottingham Forest':('El Sunderland perdió tres de sus últimos cuatro partidos antes de recibir al Forest', 'FootballPredictions.com', _FP+'premierleaguepredictions/sunderland-vs-nottingham-forest-prediction-13-12-2026/'),
+ 'Inter|Torino':('El Inter recibe a un Torino que no gana en sus últimos cinco partidos de liga', 'FootballPredictions.com', _FP+'serieapredictions/inter-vs-torino-prediction-13-12-2026/'),
+ 'Lorient|Lille':('El Lille pierde a Tiago Santos para el resto de la temporada antes de visitar Lorient', 'FootballPredictions.com', _FP+'ligue1predictions/lorient-vs-lille-prediction-13-12-2026/'),
+ 'Mainz|Freiburg':('El Friburgo, con tres victorias y dos empates en sus últimos cinco, visita al Mainz', 'FootballPredictions.com', _FP+'bundesligapredictions/mainz-vs-freiburg-prediction-13-12-2026/'),
+ 'Deportivo La Coruña|Athletic Club':('Vivian, Sannadi y Yuri vuelven a la convocatoria del Athletic para visitar Riazor', 'FootballPredictions.com', _FP+'primeradivisionpredictions/deportivo-vs-athletic-bilbao-prediction-13-12-2026/'),
+ 'AZ|NEC':('Linssen vuelve de sanción en el NEC; el AZ no tendrá a Oufkir', 'FootballPredictions.com', _FP+'netherlands-eredivisie-predictions/az-vs-nijmegen-prediction-13-12-2026/'),
+ 'Rennes|Monaco':('El Mónaco pierde a Vanderson por una contractura antes de visitar Rennes', 'FootballPredictions.com', _FP+'ligue1predictions/rennes-vs-monaco-prediction-13-12-2026/'),
+ 'Coventry City|Aston Villa':('El Aston Villa llega con diez partidos sin perder; Yirenkyi y Amenda, disponibles en el Coventry', 'FootballPredictions.com', _FP+'premierleaguepredictions/coventry-vs-aston-villa-prediction-13-12-2026/'),
+ 'Hoffenheim|Bayern Munich':('El Bayern visita al Hoffenheim, que no tendrá a Kabak por sanción', 'FootballPredictions.com', _FP+'bundesligapredictions/hoffenheim-vs-bayern-munich-prediction-13-12-2026/'),
+ 'Parma|Fiorentina':('El Parma llega con cuatro derrotas seguidas y sin Fabbian, expulsado', 'FootballPredictions.com', _FP+'serieapredictions/parma-vs-fiorentina-prediction-13-12-2026/'),
+ 'Real Sociedad|Getafe':('La Real Sociedad suma cuatro derrotas seguidas; el Getafe, sin Boselli por sanción', 'FootballPredictions.com', _FP+'primeradivisionpredictions/real-sociedad-vs-getafe-prediction-13-12-2026/'),
+ 'Werder Bremen|Bayer Leverkusen':('El Leverkusen llega con cuatro victorias seguidas; el Werder, con Topp lesionado de rodilla', 'FootballPredictions.com', _FP+'bundesligapredictions/werder-bremen-vs-bayer-leverkusen-prediction-13-12-2026/'),
+ 'Crystal Palace|Manchester United':('Duelo en la zona baja: el Palace perdió sus últimos cuatro y el United solo ganó el último de cinco', 'FootballPredictions.com', _FP+'premierleaguepredictions/crystal-palace-vs-manchester-united-prediction-13-12-2026/'),
+ 'Ajax|Cambuur':('El Ajax no pierde en sus últimos cinco partidos; el Cambuur, sin Amofa ni Vink', 'FootballPredictions.com', _FP+'netherlands-eredivisie-predictions/ajax-vs-cambuur-prediction-13-12-2026/'),
+ 'Independiente del Valle|Barcelona SC':('Independiente, ya campeón, cierra el hexagonal ante un Barcelona que va a la Sudamericana', 'El Mercurio', 'https://elmercurio.com.ec/deportes/2026/12/11/ligapro-ultima-fecha-partidos/'),
+ 'Napoli|AC Milan':('El Milan llega con cinco victorias seguidas a Nápoles; el Napoli, con varias bajas', 'FootballPredictions.com', _FP+'serieapredictions/napoli-vs-milan-prediction-13-12-2026/'),
+ 'Lyon|Marseille':('Olympico en Lyon: el Marsella ganó cuatro de sus últimos cinco partidos', 'FootballPredictions.com', _FP+'ligue1predictions/lyon-vs-marseille-prediction-13-12-2026/'),
+ 'Real Madrid|Osasuna':('El Real Madrid recibe a Osasuna sin Tchouaméni, sancionado', 'FootballPredictions.com', _FP+'primeradivisionpredictions/real-madrid-vs-osasuna-prediction-13-12-2026/'),
+ 'FC Porto|Estrela Amadora':('El Porto, con cuatro victorias seguidas, recibe a un Estrela que perdió tres de sus últimos cinco', 'FootballPredictions.com', _FP+'portugal-primeira-liga-predictions/porto-vs-estrela-prediction-13-12-2026/'),
+ 'Universidad Católica|LDU Quito':('Liga de Quito necesita ganar a Católica y que Aucas no gane para ir a la Libertadores', 'El Comercio', 'https://www.elcomercio.com/deportes/futbol/aucas-liga-quito-ultimo-cupo-copa-libertadores-2027-hora/'),
+ 'Macará|Aucas':('Aucas depende de sí mismo en Ambato para el último cupo a la Libertadores 2027', 'Primicias', 'https://www.primicias.ec/deportes/ligapro/aucas-liga-quito-cupo-copa-libertadores-139160/'),
+ 'Santa Fe|Bucaramanga':('Final de ida en El Campín: Santa Fe llega con tres victorias y dos empates en sus últimos cinco', 'Claro Sports', 'https://www.clarosports.com/colombia/liga-bet-play/posibles-alineaciones-de-santa-fe-vs-bucaramanga-por-la-final-de-ida-de-la-liga-betplay-2026-ii/'),
+ 'Guadalajara|Cruz Azul':('Chivas necesita ganar por dos goles en el Akron tras el 2-1 de Cruz Azul en la ida', 'Claro Sports', 'https://www.clarosports.com/futbol/liga-mx/chivas-o-cruz-azul-que-necesitan-para-ser-campeon-o-bicampeon-de-la-liga-mx/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Lazio|Roma', 'Guadalajara|Cruz Azul', 'Universidad Católica|LDU Quito', 'Crystal Palace|Manchester United']
+ACIERTOS=[
+ ('Málaga vs Barcelona', '0-6', '86 % · sáb 12', 'ESPN', 'https://www.espn.co.uk/football/report/_/gameId/401882770'),
+ ('Borussia Dortmund vs Augsburg', '4-2', '89 % · sáb 12', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401884709'),
+ ('FC Koln vs RB Leipzig', '4-1', '87 % · sáb 12', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401884703/rb-leipzig-fc-cologne'),
+ ('Manchester City vs Chelsea', '3-3', '81 % · sáb 12', 'Yahoo Sports', 'https://ca.sports.yahoo.com/soccer/premier-league/chelsea-manchester-city-13595985/'),
+ ('Levante vs Alavés', '3-3', '84 % · sáb 12', 'Flashscore', 'https://www.flashscore.fr/match/football/alaves-hxt57t2q/levante-G8FL0ShI/'),
+ ('Paderborn vs Elversberg', '1-4', '86 % · sáb 12', 'Flashscore', 'https://www.flashscore.de/spiel/fussball/elversberg-6in2Eknb/sc-paderborn-07-G2Op923t/?mid=fwZNHCJq'),
+]
+LLEGAN={
+ 'Groningen|Feyenoord': ['El Groningen no gana desde hace ocho jornadas de liga (racha LLLDD)', 'El Feyenoord tampoco llega bien: DLLDL en sus últimos cinco', 'Hadj-Moussa vuelve a la convocatoria del Feyenoord', 'Fuente: FootballPredictions.com'],
+ 'Werder Bremen|Bayer Leverkusen': ['El Leverkusen ganó sus últimos cuatro partidos (LWWWW)', 'El Werder alterna: WLWDL en sus últimos cinco', 'Werder sin Topp (rodilla); Leverkusen sin Medina, sancionado', 'Fuente: FootballPredictions.com'],
+ 'Ajax|Cambuur': ['El Ajax no pierde en sus últimos cinco (WDWDW)', 'El Cambuur llega con WLWDL', 'Cambuur sin Amofa ni Vink', 'Fuente: FootballPredictions.com'],
+ 'Real Madrid|Osasuna': ['El Real Madrid suma WWLWD en sus últimos cinco', 'Osasuna llega con LDWDW', 'Tchouaméni, sancionado, no juega', 'Fuente: FootballPredictions.com'],
+}

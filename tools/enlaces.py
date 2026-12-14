@@ -2106,3 +2106,27 @@ LLEGAN={
  'Ajax|Cambuur': ['El Ajax no pierde en sus últimos cinco (WDWDW)', 'El Cambuur llega con WLWDL', 'Cambuur sin Amofa ni Vink', 'Fuente: FootballPredictions.com'],
  'Real Madrid|Osasuna': ['El Real Madrid suma WWLWD en sus últimos cinco', 'Osasuna llega con LDWDW', 'Tchouaméni, sancionado, no juega', 'Fuente: FootballPredictions.com'],
 }
+
+# ---- Lunes 14-dic-2026 (rutina diaria): previas reales de cada partido ----
+_SQ='https://www.squawka.com/en/news/previews/'
+LINK={
+ 'Atalanta|Genoa':('La Atalanta, invicta en cuatro, recibe al Genoa sin Raspadori ni Hien; Krstovic lleva 9 goles', 'Squawka', _SQ+'atalanta-vs-genoa-predictions-betting-tips-14-12-26/'),
+ 'Juventus|Monza':('La Juventus, sin Yildiz ni Kolo Muani, recibe a un Monza que encaja 20 goles en 7 salidas', 'Squawka', _SQ+'juventus-vs-monza-predictions-betting-tips-14-12-26/'),
+ 'Hull City|Tottenham':('Hull City–Tottenham cierra la jornada 15 de la Premier el lunes por la noche', 'Squawka', 'https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/'),
+ 'Espanyol|Celta de Vigo':('El Espanyol, invicto en cinco, recibe a un Celta que no gana desde hace seis jornadas', 'Squawka', _SQ+'espanyol-vs-celta-vigo-predictions-betting-tips-14-12-26/'),
+ 'Benfica|Sporting Braga':('El Benfica busca su séptima victoria seguida ante un Braga que llega invicto', 'Flashscore', 'https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-benfica-e-sc-braga-concentram-atencoes-da-jornada-na-luz/zJpBV85U/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Hull City|Tottenham', 'Benfica|Sporting Braga', 'Espanyol|Celta de Vigo']
+ACIERTOS=[
+ ('Groningen vs Feyenoord', '6-5', '92 % · dom 13', 'ESPN', 'https://www.espn.co.uk/football/match/_/gameId/401875518'),
+ ('Coventry City vs Aston Villa', '0-6', '84 % · dom 13', 'Flashscore', 'https://www.flashscore.nl/wedstrijd/voetbal/aston-villa-W00wmLO0/coventry-city-GOvB22xg/?mid=pfreXNmm'),
+ ('Inter vs Torino', '3-3', '84 % · dom 13', 'Diretta', 'https://www.diretta.it/partita/calcio/inter-Iw7eKK25/torino-MZFZnvX4/?mid=27YLzrgn'),
+ ('Real Madrid vs Osasuna', '5-0', '88 % · dom 13', 'Flashscore', 'https://www.flashscore.es/partido/futbol/ca-osasuna-ETdxjU8a/real-madrid-W8mj7MDD/?mid=fydcG967'),
+ ('Rennes vs Monaco', '4-2', '82 % · dom 13', 'Flashscore', 'https://www.flashscore.com/match/football/monaco-2PIvr8o4/rennes-d2nnj1IE/?mid=fgg0SmTG'),
+ ('PSV vs Telstar', '4-1', '84 % · dom 13', 'ESPN', 'https://www.espn.com.au/football/match/_/gameId/401875514'),
+]
+LLEGAN={
+ 'Atalanta|Genoa': ['La Atalanta (10.ª, 19 puntos) suma cuatro partidos sin perder, el último un 2-2 en Roma ante la Lazio', 'Marcó en 12 de sus 14 jornadas y encajó en 12 de 14; Krstovic lleva 9 goles', 'El Genoa (11.º, 17 puntos) ganó solo 2 de sus 6 salidas, con 5 goles a favor y 10 en contra', 'Fuente: Squawka'],
+ 'Juventus|Monza': ['La Juventus ganó 5 de sus 7 partidos en casa: 15 goles a favor y 4 en contra', 'El Monza perdió 6 de sus 7 salidas y encajó 20 goles fuera; 5 de esos 7 partidos tuvieron 4 goles o más', 'Varela lleva 12 de los 22 goles del Monza', 'Fuente: Squawka'],
+}

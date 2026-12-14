@@ -1,0 +1,162 @@
+[
+ {
+  "hora": "12:30",
+  "liga": "ITA",
+  "local": "Atalanta",
+  "visita": "Genoa",
+  "casa": [
+   7,
+   15,
+   15
+  ],
+  "fuera": [
+   6,
+   5,
+   10
+  ],
+  "HG": 1.68,
+  "AG": 1.39,
+  "lambda_local": 1.82,
+  "lambda_visita": 1.4,
+  "goles_esperados": 3.2,
+  "over15": 84.0,
+  "over25": 62.4,
+  "under25": 37.6,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com IT (18:30/20:45 CET) + juventus.com + calciodangolo.com; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas + bloque LUN14 con dom 13-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "14:45",
+  "liga": "ITA",
+  "local": "Juventus",
+  "visita": "Monza",
+  "casa": [
+   7,
+   15,
+   4
+  ],
+  "fuera": [
+   7,
+   8,
+   20
+  ],
+  "HG": 1.68,
+  "AG": 1.39,
+  "lambda_local": 2.19,
+  "lambda_visita": 1.03,
+  "goles_esperados": 3.2,
+  "over15": 83.9,
+  "over25": 62.5,
+  "under25": 37.5,
+  "marcador": "2-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com IT (18:30/20:45 CET) + juventus.com + calciodangolo.com; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas + bloque LUN14 con dom 13-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:00",
+  "liga": "ENG",
+  "local": "Hull City",
+  "visita": "Tottenham",
+  "casa": [
+   7,
+   10,
+   6
+  ],
+  "fuera": [
+   6,
+   5,
+   5
+  ],
+  "HG": 1.55,
+  "AG": 1.25,
+  "lambda_local": 1.28,
+  "lambda_visita": 1.0,
+  "goles_esperados": 2.3,
+  "over15": 67.6,
+  "over25": 40.0,
+  "under25": 60.0,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com US/UK (20:00 GMT) + kickoff.co.uk; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas + bloque LUN14 con dom 13-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:00",
+  "liga": "ESP",
+  "local": "Espanyol",
+  "visita": "Celta de Vigo",
+  "casa": [
+   7,
+   6,
+   7
+  ],
+  "fuera": [
+   7,
+   3,
+   10
+  ],
+  "HG": 1.63,
+  "AG": 1.43,
+  "lambda_local": 1.31,
+  "lambda_visita": 1.0,
+  "goles_esperados": 2.3,
+  "over15": 68.1,
+  "over25": 40.5,
+  "under25": 59.5,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+  "fuente_calendario": "laliga.com (20:00 hora UK = 21:00 CET) + sport-flash MX/US/FR; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas + bloque LUN14 con dom 13-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:15",
+  "liga": "POR",
+  "local": "Benfica",
+  "visita": "Sporting Braga",
+  "casa": [
+   6,
+   14,
+   4
+  ],
+  "fuera": [
+   7,
+   7,
+   7
+  ],
+  "HG": 1.35,
+  "AG": 1.38,
+  "lambda_local": 1.48,
+  "lambda_visita": 1.04,
+  "goles_esperados": 2.5,
+  "over15": 72.6,
+  "over25": 46.1,
+  "under25": 53.9,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash BR/FR + sportschau.de + flashscore.pt (20:15 Lisboa); SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas + bloque LUN14 con dom 13-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ }
+]

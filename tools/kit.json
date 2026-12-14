@@ -1,37 +1,48 @@
 {
- "local": "Groningen",
- "fecha_larga": "Domingo 13 de diciembre de 2026",
- "desde": "05:33",
+ "local": "Atalanta",
+ "fecha_larga": "Lunes 14 de diciembre de 2026",
+ "desde": "05:36",
  "contexto": [
-  "Groningen en casa: 4,1 goles por partido (8 jugados).",
-  "Feyenoord de visita: 4,6 goles por partido (8 jugados).",
-  "Groningen, ocho jornadas sin ganar (FootballPredictions.com)."
+  "Atalanta en casa: 4,3 goles por partido (7 jugados).",
+  "Atalanta marcó en 12 de sus 14 jornadas y encajó en 12 (Squawka).",
+  "Krstovic lleva 9 goles; Genoa sin Østigård ni Nuredini (Squawka)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el sábado 12",
-  "titulo": "Sábado 12 · 9 ligas · 31 partidos con fuente",
+  "encabezado": "Así nos fue el domingo 13",
+  "titulo": "Domingo 13 · 10 ligas · 30 partidos con fuente",
   "tiles": [
    [
-    "24/31",
+    "26/30",
     "Over 1.5 en todos los partidos",
     "verde"
    ],
    [
-    "16/18",
-    "GOLES ESTÁNDAR (80 a 89 %)",
+    "2/2",
+    "GOLES PLATINO (90 a 94 %)",
     "verde"
    ],
    [
-    "0/1",
-    "Partido del día (Utrecht 1-0 Sittard)",
-    ""
+    "✔ 11 goles",
+    "Partido del día (Groningen 6-5 Feyenoord)",
+    "verde"
    ],
    [
-    "8/13",
+    "4/5",
     "Over 2.5 con señal",
-    ""
+    "verde"
    ]
   ],
-  "nota": "Cumplieron Málaga 0-6 Barcelona (86 % · 6 goles), Dortmund 4-2 Augsburgo (89 % · 6) y City 3-3 Chelsea (81 % · 6). Fallaron el partido del día, Utrecht 1-0 Sittard (91 % · 1 gol), Angers 1-0 Estrasburgo (86 % · 1), Lecce 0-1 Sassuolo (83 % · 1), Brest 0-1 Troyes, Liverpool 0-0 Leeds y Cagliari 0-0 Venezia. Marcadores exactos: 2/31."
+  "nota": "Cumplieron Groningen 6-5 Feyenoord (92 % · 11 goles), Coventry 0-6 Aston Villa (84 % · 6), Inter 3-3 Torino (84 % · 6) y Real Madrid 5-0 Osasuna (88 % · 5). Fallaron AZ 0-1 NEC (87 % · 1 gol), Willem II 0-0 ADO (83 % · 0), Parma 1-0 Fiorentina (81 % · 1) y Chivas 1-0 Cruz Azul en los 90' (81 % · 1). Marcadores exactos: 3/30."
+ },
+ "acierto": {
+  "encabezado": "Partido del día de ayer",
+  "fecha": "domingo 13 de diciembre",
+  "local": "Groningen",
+  "visita": "Feyenoord",
+  "liga": "Eredivisie",
+  "resultado": "6-5",
+  "over15": 92.3,
+  "goles": "11",
+  "sellado": "05:33 ECU del domingo 13"
  }
 }

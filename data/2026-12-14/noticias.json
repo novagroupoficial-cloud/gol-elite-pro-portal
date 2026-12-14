@@ -1,0 +1,18 @@
+{
+ "fecha": "2026-12-14",
+ "nota": "Noticia de cada partido con Over 1.5 de 80 % o más (hechos de la previa citada; texto propio). Recopiladas por la rutina diaria del 14-dic a partir de previas abiertas.",
+ "partidos": {
+  "Atalanta|Genoa": {
+   "titular": "La Atalanta, invicta en cuatro, recibe al Genoa sin Raspadori ni Hien",
+   "texto": "La Atalanta (10.ª, 19 puntos) llega con cuatro partidos sin perder (último, 2-2 en Roma ante la Lazio); marcó en 12 de sus 14 jornadas y encajó en 12 de 14, y Krstovic lleva 9 goles. No tendrá a Raspadori ni a Hien. El Genoa (11.º, 17 puntos) empató 2-2 con el Torino, ganó 2 de 6 salidas y no tiene a Østigård ni a Nuredini; Osmajic suma 6 goles. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "Squawka",
+   "url": "https://www.squawka.com/en/news/previews/atalanta-vs-genoa-predictions-betting-tips-14-12-26/"
+  },
+  "Juventus|Monza": {
+   "titular": "La Juve, fuerte en casa, ante el Monza más goleado fuera",
+   "texto": "La Juventus (7.ª, 24 puntos) ganó 5 de 7 partidos en casa (15 goles a favor, 4 en contra) y viene de golear 4-0 al Udinese, pero no tendrá a Yildiz, Kolo Muani (sancionado), Cabal ni Locatelli. El Monza (14.º, 13 puntos) perdió 6 de sus 7 salidas con 20 goles en contra, y 5 de esos 7 partidos tuvieron 4 goles o más; Varela lleva 12 de sus 22 goles. Conclusión: con los datos de local y visitante, el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "Squawka",
+   "url": "https://www.squawka.com/en/news/previews/juventus-vs-monza-predictions-betting-tips-14-12-26/"
+  }
+ }
+}

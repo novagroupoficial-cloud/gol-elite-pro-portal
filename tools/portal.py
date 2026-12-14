@@ -20,21 +20,16 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("ESPN · Málaga 0-6 Barcelona (sáb 12)","https://www.espn.co.uk/football/report/_/gameId/401882770"),
- ("ESPN · Dortmund 4-2 Augsburgo (sáb 12)","https://www.espn.com/soccer/match/_/gameId/401884709"),
- ("ESPN · FC Utrecht 1-0 Fortuna Sittard (sáb 12)","https://www.espn.co.uk/football/match/_/gameId/401875516"),
- ("Yahoo Sports · Manchester City 3-3 Chelsea (sáb 12)","https://ca.sports.yahoo.com/soccer/premier-league/chelsea-manchester-city-13595985/"),
- ("Sportschau · Angers 1-0 Estrasburgo (sáb 12)","https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132313/angers-sco_racing-strasbourg/blitztabelle"),
- ("Sky Sports · Partidos de la Premier del domingo 13","https://www.skysports.com/football-scores-fixtures/2026-12-13"),
- ("El Desmarque · Horarios de la jornada 16 de LaLiga","https://www.eldesmarque.com/futbol/liga-1a-division/20261123/fechas-horarios-jornada-16-laliga-ea-sports_18_020784262.html"),
- ("National Daily Press · Serie A del domingo 13","https://www.nationaldailypress.it/calcio-partite-serie-a-domenica-13-dicembre-2026-orari-dirette-tv-e-dettagli-della-15a-giornata/"),
- ("Fussballdaten · Bundesliga, jornada 13","https://www.fussballdaten.de/bundesliga/2027/13/"),
- ("Sport News Africa · Ligue 1, 11-13 de diciembre","https://sportnewsafrica.com/en/news/ligue-1-fixtures-weekend-schedule-and-kick-off-times-11-13-december-2026/"),
- ("Eredivisie Programma · Partidos de hoy","https://www.eredivisieprogramma.com/"),
- ("Programme Foot · Domingo 13 de diciembre","https://www.programmefoot.com/dimanche-13-decembre-2026"),
- ("Teleamazonas · Horarios de la última fecha de los hexagonales","https://www.teleamazonas.com/deportes/futbol/ligapro/ligapro-2026-horarios-define-partidos-ultima-fecha-hexagonales-135312/"),
- ("Publimetro · Fechas de las finales de la Liga BetPlay","https://www.publimetro.co/deportes/2026/12/10/definidas-las-fechas-y-horarios-de-las-finales-de-liga-betplay-y-copa-betplay-2026/"),
- ("TUDN · Fechas y horarios de la final Chivas-Cruz Azul","https://www.tudn.com/futbol/liga-mx/final-liga-mx-fechas-horarios-final-apertura-2026-chivas-y-cruz-azul"),
+ ("ESPN · Groningen 6-5 Feyenoord (dom 13)","https://www.espn.co.uk/football/match/_/gameId/401875518"),
+ ("Flashscore · Coventry 0-6 Aston Villa (dom 13)","https://www.flashscore.nl/wedstrijd/voetbal/aston-villa-W00wmLO0/coventry-city-GOvB22xg/?mid=pfreXNmm"),
+ ("ESPN · AZ 0-1 NEC (dom 13)","https://www.espn.co.uk/football/match/_/gameId/401875519"),
+ ("Fantacalcio · Parma 1-0 Fiorentina (dom 13)","https://www.fantacalcio.it/serie-a/calendario/15/2026-27/parma-fiorentina/18103"),
+ ("SDP Noticias · Chivas–Cruz Azul, final de vuelta (dom 13)","https://www.sdpnoticias.com/deportes/cruz-azul-derrota-a-chivas-y-es-campeon-del-apertura-2026/"),
+ ("Sport-Flash · Serie A del lunes 14","https://www.sport-flash.com/sports/football/it/calendar/2026-12-14/serie-a-2026-2027"),
+ ("Juventus · Fechas y horarios de las jornadas 13 a 19","https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"),
+ ("LaLiga · Espanyol–Celta","https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"),
+ ("Kickoff · Hull–Tottenham","https://www.kickoff.co.uk/english-premier-league-predictions-stats-odds/hull-vs-tottenham/"),
+ ("Sportschau · Benfica–Braga","https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223909/sl-benfica_sporting-braga/blitztabelle"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -190,7 +185,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Liga Portugal: solo verificamos con fuente abierta el horario de FC Porto–Estrela Amadora; el resto de la jornada del domingo no tiene hora confirmada en las fuentes que pudimos leer, así que no se pronostica.','Liga 1 de Perú (vuelta de la final): no pudimos confirmar con fuente abierta la hora y la sede del partido de hoy; sin pronóstico.','Championship, LaLiga 2, 2. Bundesliga, Jupiler Pro League, Süper Lig y otras ligas: sin tabla de local y visitante verificada en nuestra base.','Domingo sin partidos de MLS (la MLS Cup es la próxima semana), Liga Profesional de Argentina (final jugada el sábado), Brasileirão y Chile (temporadas terminadas).']
+SIN=['Lunes sin partidos de Bundesliga, Ligue 1 y Eredivisie (jornadas jugadas el fin de semana), Liga MX (Cruz Azul campeón el domingo), MLS (la MLS Cup es el viernes 18), LigaPro Ecuador (torneo terminado), Liga Profesional de Argentina, Liga BetPlay (la final de vuelta es el miércoles 16), Liga 1 de Perú, Brasileirão y Chile (temporadas terminadas).','LaLiga 2 (Eldense–Andorra) y Ligue 2 (Sochaux–Montpellier): sin tabla de local y visitante verificada en nuestra base.','Uruguay, Paraguay, Bolivia y Venezuela: no pudimos confirmar con fuente abierta partidos para hoy.']
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -311,30 +306,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Domingo 13 de diciembre de 2026 · 30 partidos con pronóstico en 10 ligas · sellados a las 05:33 (hora de Ecuador). Domingo de clásicos: derbi de Roma (Lazio–Roma), Napoli–Milan, Lyon–Marsella, la final de vuelta Chivas–Cruz Azul, la ida de la final colombiana Santa Fe–Bucaramanga y el cierre del hexagonal de la LigaPro. 20 partidos con Over 1.5 de 80 % o más y 2 GOLES PLATINO.</div>
+<div class="preview">Lunes 14 de diciembre de 2026 · 5 partidos con pronóstico en 4 ligas · sellados a las 05:36 (hora de Ecuador). Lunes de cierre de jornada: Atalanta–Genoa y Juventus–Monza en la Serie A, Hull City–Tottenham en la Premier, Espanyol–Celta en LaLiga y Benfica–Braga en Portugal. 2 partidos con Over 1.5 de 80 % o más.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Domingo 13 de diciembre de 2026 · sellado 05:33 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Lunes 14 de diciembre de 2026 · sellado 05:36 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Sábado 12: 24 de 31 partidos con 2 goles o más. Málaga 0-6 Barcelona (dimos Over 1.5 al 86 % · hubo 6 goles), Dortmund 4-2 Augsburgo (89 % · 6 goles), Manchester City 3-3 Chelsea (81 % · 6 goles), Levante 3-3 Alavés (84 % · 6 goles) y Colonia 4-1 Leipzig (87 % · 5 goles). Falló el partido del día, FC Utrecht 1-0 Fortuna Sittard (dimos Over 1.5 al 91 % · hubo 1 gol): lo publicamos igual · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Domingo 13: 26 de 30 partidos con 2 goles o más. El partido del día, Groningen 6-5 Feyenoord (dimos Over 1.5 al 92 % · hubo 11 goles), y los dos GOLES PLATINO acertaron. Coventry 0-6 Aston Villa (84 % · 6 goles), Inter 3-3 Torino (84 % · 6 goles), Rennes 4-2 Mónaco (82 % · 6 goles) y Real Madrid 5-0 Osasuna (88 % · 5 goles). Fallaron AZ 0-1 NEC (87 % · 1 gol), Willem II 0-0 ADO (83 % · 0 goles), Parma 1-0 Fiorentina y Chivas 1-0 Cruz Azul en los 90 minutos (81 % · 1 gol): lo publicamos igual · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del domingo</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del lunes</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Domingo 13 de diciembre de 2026 · pronósticos sellados a las 05:33 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Lunes 14 de diciembre de 2026 · pronósticos sellados a las 05:36 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: sábado 12 de diciembre</h3><p class="legal">31 partidos terminados en 9 ligas, cada uno con su fuente (ESPN, Yahoo Sports, Flashscore, Sportschau; ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi"><b>✘ 1 gol</b><span>Partido del día: FC Utrecht 1-0 Fortuna Sittard (91 %)</span></div><div class="kpi"><b>0/1</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>16/18</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi"><b>8/12</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>22/28</b><span>Over 1.5 de 70 % o más (79 %)</span></div><div class="kpi"><b>8/13</b><span>Over 2.5 con señal (62 %)</span></div><div class="kpi"><b>2/31</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES PLATINO 0/1, GOLES ESTÁNDAR 16/18 y GOLES OPTIMISTAS 8/12 (no hubo GOL ÉLITE). Fallos de 70 % o más: FC Utrecht 1-0 Fortuna Sittard (Over 1.5 al 91 % · hubo 1 gol), Angers 1-0 Estrasburgo (86 % · 1 gol), Lecce 0-1 Sassuolo (83 % · 1 gol), Brest 0-1 Troyes (76 % · 1 gol), Liverpool 0-0 Leeds (71 % · 0 goles) y Cagliari 0-0 Venezia (71 % · 0 goles). Over 2.5 con señal de 65 % o más: 8 de 13. Marcadores exactos: 2/31 (Stuttgart 2-1 Union Berlin y Betis 1-1 Racing). Acumulado de la galería (42 jornadas publicadas): 32/33 GOL ÉLITE y 563/727 en Over 1.5 de 70 % o más (77 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: domingo 13 de diciembre</h3><p class="legal">30 partidos terminados en 10 ligas, cada uno con su fuente (ESPN, Flashscore, Bundesliga.com, medios de Ecuador, Colombia y México; ver fuentes al pie).</p>
+<div class="kpis"><div class="kpi g"><b>✔ 11 goles</b><span>Partido del día: Groningen 6-5 Feyenoord (92 %)</span></div><div class="kpi g"><b>2/2</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>14/18</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>10/10</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>23/27</b><span>Over 1.5 de 70 % o más (85 %)</span></div><div class="kpi g"><b>4/5</b><span>Over 2.5 con señal (80 %)</span></div><div class="kpi"><b>3/30</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES PLATINO 2/2, GOLES ESTÁNDAR 14/18 y GOLES OPTIMISTAS 10/10 (no hubo GOL ÉLITE). Fallos de 70 % o más: AZ 0-1 NEC (Over 1.5 al 87 % · hubo 1 gol), Willem II 0-0 ADO Den Haag (83 % · 0 goles), Parma 1-0 Fiorentina (81 % · 1 gol) y Chivas 1-0 Cruz Azul (81 % · 1 gol en los 90 minutos; 2-1 tras la prórroga). Over 2.5 con señal de 65 % o más: 4 de 5. Marcadores exactos: 3/30. Acumulado de la galería (43 jornadas publicadas): 32/33 GOL ÉLITE y 586/754 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>

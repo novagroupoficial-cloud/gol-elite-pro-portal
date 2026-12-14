@@ -1469,5 +1469,44 @@
    "Orense 4-0 Manta (hubo 4 goles; dimos 77,7 %)"
   ],
   "partidos": 31
+ },
+ {
+  "fecha": "2026-12-13",
+  "titulo": "Domingo 13 de diciembre de 2026",
+  "imagen": "/historial/2026-12-13.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "2/2",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "23/27",
+    "Over 1.5 de 70 % o más (85 %)"
+   ],
+   [
+    "4/5",
+    "Over 2.5 con señal (80 %)"
+   ],
+   [
+    "3/30",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Acertó el partido del día: Groningen 6-5 Feyenoord (dimos Over 1.5 al 92,3 % · hubo 11 goles). Los dos GOLES PLATINO acertaron (Groningen–Feyenoord y Werder Bremen 0-3 Leverkusen, 90,5 % · 3 goles). Fallos de 70 % o más: AZ 0-1 NEC (86,8 % · 1 gol), Willem II 0-0 ADO Den Haag (83,3 % · 0 goles), Parma 1-0 Fiorentina (81,4 % · 1 gol) y Chivas 1-0 Cruz Azul (81,4 % · 1 gol en los 90 minutos; 2-1 tras la prórroga). Over 2.5 con señal: 4 de 5 (falló AZ–NEC). Marcadores exactos: 3/30. 30 partidos auditados en 10 ligas, cada uno con fuente (ESPN, Flashscore, Bundesliga.com, medios de Ecuador, Colombia y México).",
+  "aciertos_destacados": [
+   "Groningen 6-5 Feyenoord (Over 1.5 al 92,3 % · hubo 11 goles)",
+   "Coventry City 0-6 Aston Villa (Over 1.5 al 83,6 % · hubo 6 goles)",
+   "Inter 3-3 Torino (Over 1.5 al 83,5 % · hubo 6 goles)",
+   "Rennes 4-2 Monaco (Over 1.5 al 81,5 % · hubo 6 goles)",
+   "Real Madrid 5-0 Osasuna (Over 1.5 al 87,7 % · hubo 5 goles)",
+   "PSV 4-1 Telstar (Over 1.5 al 84,2 % · hubo 5 goles)",
+   "Arsenal 4-1 Bournemouth (Over 1.5 al 80,2 % · hubo 5 goles)",
+   "Sunderland 2-2 Nottingham Forest (hubo 4 goles; dimos 68,3 %)"
+  ],
+  "partidos": 30
  }
 ]

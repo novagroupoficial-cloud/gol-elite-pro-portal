@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-14",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Las previas leídas (Squawka) no muestran los últimos 5 completos con fecha y marcador: se anotan solo los resultados recientes que la previa cita; el resto queda \"sin dato\". Ninguna previa leída mostró cuotas Over/Under 2.5: \"sin dato\".",
+ "partidos": {
+  "Atalanta|Genoa": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "citados_local": [
+    "Lazio 2-2 Atalanta (fuera, último)",
+    "Atalanta 1-0 Monza (casa)",
+    "Inter 4-4 Atalanta (según la previa: empate 4-4 ante el Inter)",
+    "Lecce 1-2 Atalanta (fuera)"
+   ],
+   "forma_local": "invicta en 4 (según la previa)",
+   "citados_visita": [
+    "Genoa 2-2 Torino (casa, último)",
+    "Inter 4-0 Genoa (fuera)",
+    "Sassuolo 0-2 Genoa (fuera)"
+   ],
+   "fuente": "https://www.squawka.com/en/news/previews/atalanta-vs-genoa-predictions-betting-tips-14-12-26/",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Juventus|Monza": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "citados_local": [
+    "Juventus 4-0 Udinese (casa, último)",
+    "Como 3-0 Juventus (fuera)"
+   ],
+   "forma_local": "3 victorias en sus últimos 5 (según la previa)",
+   "citados_visita": [
+    "Monza 2-0 Como (casa, último)",
+    "Roma 4-0 Monza (fuera)"
+   ],
+   "fuente": "https://www.squawka.com/en/news/previews/juventus-vs-monza-predictions-betting-tips-14-12-26/",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  }
+ }
+}

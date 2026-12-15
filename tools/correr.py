@@ -1,12 +1,7 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — lunes 14-dic-2026 (rutina diaria 05:2x ECU). SportyTrader no accesible desde la rutina (permiso no respondido). Calendario: sport-flash (ediciones IT/US/UK/MX/FR/BR) + juventus.com y calciodangolo (ITA), kickoff.co.uk (ENG), laliga.com (ESP), sportschau + flashscore.pt (POR). Sin partidos el lunes: GER, FRA, NED, BRA (terminada), MEX, USA, ECU, ARG, COL, PER, CHI.
- ('12:30','ITA','Atalanta','Genoa'),
- ('14:45','ITA','Juventus','Monza'),
- ('15:00','ENG','Hull City','Tottenham'),
- ('15:00','ESP','Espanyol','Celta de Vigo'),
- ('15:15','POR','Benfica','Sporting Braga'),
+P=[ # hora (Ecuador), liga, local, visita — martes 15-dic-2026 (rutina diaria 05:2x ECU). SIN PARTIDOS DE LIGA hoy en las ligas que sigue el portal (ver data/2026-12-15/sin-pronosticos.json). SportyTrader no accesible desde la rutina. Calendario revisado: sport-flash (calendario del 15-dic), depor.com/resultados/2026-12-15, t-online (Bundesliga), sportschau (Premier), ligue1.com, flashscore.pt, publimetro.co / clarosports (finales BetPlay), mlssoccer.com (MLS Cup el 18-dic).
 ]
 out=[]
 for h,lg,a,b in P:

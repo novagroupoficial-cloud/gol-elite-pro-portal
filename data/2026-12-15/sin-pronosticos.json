@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-15",
+ "revisado": "2026-12-15 05:35 ECU (UTC-5)",
+ "pronosticos": [],
+ "motivo": "Martes sin partidos de liga en las ligas que sigue el portal. Premier League, Serie A y Liga Portugal cerraron su jornada el lunes 14; LaLiga y Eredivisie vuelven el fin de semana (18-20 dic); Bundesliga sin partidos el 15; Ligue 1 vuelve el 2-3 de enero. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Uruguay, Paraguay y Bolivia ya terminaron. Solo hay copas (Copa del Rey 1/32 y Copa BetPlay, final de ida), fuera del modelo Nova Gol, que usa tablas de liga de local y visitante.",
+ "calendario_revisado": [
+  {"fuente": "Sport-Flash · calendario del 15-dic-2026 (solo Copa del Rey)", "url": "https://www.sport-flash.com/sports/football/es/calendar/2026-12-15"},
+  {"fuente": "Depor · resultados del 15-dic-2026", "url": "https://depor.com/resultados/2026-12-15/"},
+  {"fuente": "t-online · live-ticker del 15.12.2026 (sin Bundesliga)", "url": "https://www.t-online.de/sport/live-ticker/2026-12-15/"},
+  {"fuente": "Publimetro · fechas de las finales de Liga y Copa BetPlay 2026 (vuelta de Liga el miércoles 16)", "url": "https://www.publimetro.co/deportes/2026/12/10/definidas-las-fechas-y-horarios-de-las-finales-de-liga-betplay-y-copa-betplay-2026/"},
+  {"fuente": "MLS · MLS Cup 2026 el viernes 18-dic (Vancouver–New England)", "url": "https://www.mlssoccer.com/"},
+  {"fuente": "SportyTrader: no accesible desde la rutina (permiso de acceso no concedido)", "url": "https://www.sportytrader.com/es/pronosticos/futbol/"}
+ ],
+ "sin_pronostico": [
+  {"competicion": "Copa del Rey (1/32)", "partidos": ["CE Europa–Málaga (13:00 ECU)", "Zamora CF–Real Betis (13:00 ECU)", "Antequera–Villarreal (15:00 ECU)", "FC Cartagena–Sevilla (15:00 ECU)", "Real Zaragoza–FC Barcelona (15:00 ECU)"]},
+  {"competicion": "Copa BetPlay, final de ida (Colombia)", "partidos": ["América de Cali–Once Caldas (19:30 ECU)"]}
+ ],
+ "nota": "data/2026-12-15/pronosticos.json queda como lista vacía para que el refresco horario y el feed public/api/hoy.json muestren el día correcto; si Marco agrega partidos hoy, se suman ahí con su propio sello. El Dashboard Gol 4.0 no tiene URL pública para /api/dia (igual que en rutinas previas)."
+}

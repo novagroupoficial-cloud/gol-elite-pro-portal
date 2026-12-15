@@ -1,48 +1,66 @@
 {
- "local": "Atalanta",
- "fecha_larga": "Lunes 14 de diciembre de 2026",
- "desde": "05:36",
- "contexto": [
-  "Atalanta en casa: 4,3 goles por partido (7 jugados).",
-  "Atalanta marcó en 12 de sus 14 jornadas y encajó en 12 (Squawka).",
-  "Krstovic lleva 9 goles; Genoa sin Østigård ni Nuredini (Squawka)."
- ],
- "auditoria": {
-  "encabezado": "Así nos fue el domingo 13",
-  "titulo": "Domingo 13 · 10 ligas · 30 partidos con fuente",
-  "tiles": [
-   [
-    "26/30",
-    "Over 1.5 en todos los partidos",
-    "verde"
-   ],
-   [
-    "2/2",
-    "GOLES PLATINO (90 a 94 %)",
-    "verde"
-   ],
-   [
-    "✔ 11 goles",
-    "Partido del día (Groningen 6-5 Feyenoord)",
-    "verde"
-   ],
-   [
-    "4/5",
-    "Over 2.5 con señal",
-    "verde"
-   ]
+ "modo": "sin_partidos",
+ "fecha_larga": "Martes 15 de diciembre de 2026",
+ "desde": "05:35",
+ "sin_partidos": {
+  "titular": "HOY: SOLO COPAS",
+  "bajada": "Martes 15: no juega ninguna de nuestras ligas. No inventamos números: hoy no hay pronósticos.",
+  "titulo_historia": "Partido del día de ayer",
+  "partidos_del_dia": [
+   {"dia": "Lunes 14 · Serie A", "pct": "84", "local": "Atalanta", "resultado": "3-0", "visita": "Genoa", "goles": "3"}
   ],
-  "nota": "Cumplieron Groningen 6-5 Feyenoord (92 % · 11 goles), Coventry 0-6 Aston Villa (84 % · 6), Inter 3-3 Torino (84 % · 6) y Real Madrid 5-0 Osasuna (88 % · 5). Fallaron AZ 0-1 NEC (87 % · 1 gol), Willem II 0-0 ADO (83 % · 0), Parma 1-0 Fiorentina (81 % · 1) y Chivas 1-0 Cruz Azul en los 90' (81 % · 1). Marcadores exactos: 3/30."
+  "resumen_corto": "Lunes 14: 5 de 5 en Over 1.5 · 1 marcador exacto (Espanyol 1-1 Celta)",
+  "titulo_tiles": "Así nos fue el lunes 14",
+  "tiles": [
+   ["5/5", "Over 1.5 en todos los partidos", "verde"],
+   ["✔ 3 goles", "Partido del día (Atalanta 3-0 Genoa)", "verde"],
+   ["2/2", "GOLES ESTÁNDAR (80 a 89 %)", "verde"],
+   ["1/5", "Marcador exacto (Espanyol 1-1 Celta)", "verde"]
+  ],
+  "desliza": "Desliza: los aciertos de ayer, nuestros números y la auditoría completa →",
+  "titulo_aciertos": "Aciertos del lunes",
+  "sub_aciertos": "Lunes 14 de diciembre",
+  "aciertos": [
+   ["Atalanta", "Genoa", "3-0", "84", "3", "Partido del día · Serie A"],
+   ["Juventus", "Monza", "1-2", "84", "3", "Serie A"],
+   ["Benfica", "Sporting Braga", "3-2", "73", "5", "Liga Portugal"],
+   ["Hull City", "Tottenham", "2-0", "68", "2", "Premier League"],
+   ["Espanyol", "Celta de Vigo", "1-1", "68", "2", "LaLiga · marcador exacto"]
+  ],
+  "auditorias": [
+   {
+    "encabezado": "Nuestros números",
+    "titulo": "44 días auditados · 895 partidos, cada uno con su fuente",
+    "tiles": [
+     ["5/5", "GOL ÉLITE (95 % o más)", "verde"],
+     ["53/62", "GOLES PLATINO (90 a 94 %)", "verde"],
+     ["58/67", "Over 1.5 de 90 % o más", "verde"],
+     ["32/43", "Partidos del día cumplidos", "verde"]
+    ],
+    "nota": "Lo decimos tal cual: GOLES PLATINO cumple 85 % (meta 90 %) y GOLES ESTÁNDAR 79 % (meta 80 %). Over 2.5 con señal: 110 de 176. Publicamos aciertos y fallos, y seguimos mejorando el modelo."
+   },
+   {
+    "encabezado": "Así nos fue el lunes 14",
+    "titulo": "Lunes 14 · 4 ligas · 5 partidos con fuente",
+    "tiles": [
+     ["5/5", "Over 1.5 en todos los partidos", "verde"],
+     ["3/3", "Over 1.5 de 70 % o más", "verde"],
+     ["✔ 3 goles", "Partido del día (Atalanta 3-0 Genoa)", "verde"],
+     ["0/0", "Over 2.5 con señal (ninguno llegó a 65 %)", "oro"]
+    ],
+    "nota": "Cumplieron Atalanta 3-0 Genoa (84 % · 3 goles), Juventus 1-2 Monza (84 % · 3), Benfica 3-2 Braga (73 % · 5), Hull City 2-0 Tottenham (68 % · 2) y Espanyol 1-1 Celta (68 % · 2, marcador exacto). Sin fallos en Over 1.5. Marcadores exactos: 1/5."
+   }
+  ]
  },
  "acierto": {
   "encabezado": "Partido del día de ayer",
-  "fecha": "domingo 13 de diciembre",
-  "local": "Groningen",
-  "visita": "Feyenoord",
-  "liga": "Eredivisie",
-  "resultado": "6-5",
-  "over15": 92.3,
-  "goles": "11",
-  "sellado": "05:33 ECU del domingo 13"
+  "fecha": "lunes 14 de diciembre",
+  "local": "Atalanta",
+  "visita": "Genoa",
+  "liga": "Serie A",
+  "resultado": "3-0",
+  "over15": 84.0,
+  "goles": "3",
+  "sellado": "05:36 ECU del lunes 14"
  }
 }

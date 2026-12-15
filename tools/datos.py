@@ -1161,6 +1161,18 @@ for _lg,_a,_ga,_gb,_b in LUN14:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# MAR15 (rutina 15-dic-2026): partidos de liga del lunes 14-dic (los 5 pronosticados; resultados con dos fuentes, ver data/2026-12-14/auditoria.json).
+MAR15=[
+ ('ITA','Atalanta',3,0,'Genoa'),  # 2026-12-14 https://www.ansa.it/liguria/notizie/2026/12/14/serie-a-atalanta-genoa-3-0_b18809a7-58b3-4ac1-992e-ec2ab0fb66fb.html
+ ('ITA','Juventus',1,2,'Monza'),  # 2026-12-14 https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_b4090189-9010-47a2-a45a-c25d081db051.html
+ ('ENG','Hull City',2,0,'Tottenham'),  # 2026-12-14 https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league
+ ('ESP','Espanyol',1,1,'Celta de Vigo'),  # 2026-12-14 https://www.espn.com/soccer/match/_/gameId/401882772
+ ('POR','Benfica',3,2,'Sporting Braga'),  # 2026-12-14 https://www.espn.com/soccer/match/_/gameId/401885368/braga-benfica
+]
+for _lg,_a,_ga,_gb,_b in MAR15:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

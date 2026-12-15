@@ -1508,5 +1508,41 @@
    "Sunderland 2-2 Nottingham Forest (hubo 4 goles; dimos 68,3 %)"
   ],
   "partidos": 30
+ },
+ {
+  "fecha": "2026-12-14",
+  "titulo": "Lunes 14 de diciembre de 2026",
+  "imagen": "/historial/2026-12-14.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/0",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "3/3",
+    "Over 1.5 de 70 % o más (100 %)"
+   ],
+   [
+    "0/0",
+    "Over 2.5 con señal (—)"
+   ],
+   [
+    "1/5",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Acertó el partido del día: Atalanta 3-0 Genoa (dimos Over 1.5 al 84,0 % · hubo 3 goles). Sin fallos en Over 1.5: 5 de 5, incluidos los dos de menos de 70 % (Hull City 2-0 Tottenham y Espanyol 1-1 Celta). Ningún partido llegó a 65 % en Over 2.5. Marcador exacto: Espanyol 1-1 Celta. 5 partidos auditados en 4 ligas, cada uno con dos fuentes (ANSA, Sky Sports, ESPN, zerozero).",
+  "aciertos_destacados": [
+   "Atalanta 3-0 Genoa (Over 1.5 al 84,0 % · hubo 3 goles)",
+   "Juventus 1-2 Monza (Over 1.5 al 83,9 % · hubo 3 goles)",
+   "Benfica 3-2 Sporting Braga (Over 1.5 al 72,6 % · hubo 5 goles)",
+   "Espanyol 1-1 Celta de Vigo (hubo 2 goles; dimos 68,1 % · marcador exacto)",
+   "Hull City 2-0 Tottenham (hubo 2 goles; dimos 67,6 %)"
+  ],
+  "partidos": 5
  }
 ]

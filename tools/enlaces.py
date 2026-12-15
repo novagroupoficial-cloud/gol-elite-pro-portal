@@ -2130,3 +2130,14 @@ LLEGAN={
  'Atalanta|Genoa': ['La Atalanta (10.ª, 19 puntos) suma cuatro partidos sin perder, el último un 2-2 en Roma ante la Lazio', 'Marcó en 12 de sus 14 jornadas y encajó en 12 de 14; Krstovic lleva 9 goles', 'El Genoa (11.º, 17 puntos) ganó solo 2 de sus 6 salidas, con 5 goles a favor y 10 en contra', 'Fuente: Squawka'],
  'Juventus|Monza': ['La Juventus ganó 5 de sus 7 partidos en casa: 15 goles a favor y 4 en contra', 'El Monza perdió 6 de sus 7 salidas y encajó 20 goles fuera; 5 de esos 7 partidos tuvieron 4 goles o más', 'Varela lleva 12 de los 22 goles del Monza', 'Fuente: Squawka'],
 }
+
+# ---- Martes 15-dic-2026 (rutina diaria, revisado 06:15 ECU): sin partidos de liga hoy en las ligas que sigue el portal -> sin pronósticos.
+# Solo copas (Copa del Rey 1/32 y Copa BetPlay, final de ida), fuera del modelo de liga. Aciertos de la portada: lunes 14 (5 de 5 en Over 1.5).
+LINK={}; PRED=[]; DEST=[]; LLEGAN={}
+ACIERTOS=[
+ ('Atalanta vs Genoa', '3-0', '84 % · partido del día · lun 14', 'ANSA', 'https://www.ansa.it/liguria/notizie/2026/12/14/serie-a-atalanta-genoa-3-0_b18809a7-58b3-4ac1-992e-ec2ab0fb66fb.html'),
+ ('Juventus vs Monza', '1-2', '84 % · lun 14', 'ANSA', 'https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_b4090189-9010-47a2-a45a-c25d081db051.html'),
+ ('Benfica vs Sporting Braga', '3-2', '73 % · lun 14', 'zerozero', 'https://www.zerozero.pt/noticias/2026-12-14-benfica-sc-braga-cronica/1287621'),
+ ('Hull City vs Tottenham', '2-0', '68 % · lun 14', 'Sky Sports', 'https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league'),
+ ('Espanyol vs Celta de Vigo', '1-1 · marcador exacto', '68 % · lun 14', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401882772'),
+]

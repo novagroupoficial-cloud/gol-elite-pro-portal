@@ -1,0 +1,200 @@
+{
+ "fecha": "2026-12-14",
+ "auditado": "2026-12-15 ~06:10 ECU (rutina diaria)",
+ "partidos": 5,
+ "terminados": 5,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   2,
+   2
+  ],
+  "GOLES OPTIMISTAS": [
+   3,
+   3
+  ],
+  "Total >=70": [
+   3,
+   3
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   1,
+   5
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   2,
+   2
+  ],
+  "GOLES OPTIMISTAS": [
+   3,
+   3
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Atalanta vs Genoa",
+  "over15": 84.0,
+  "resultado": "3-0",
+  "goles": 3,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.ansa.it/liguria/notizie/2026/12/14/serie-a-atalanta-genoa-3-0_b18809a7-58b3-4ac1-992e-ec2ab0fb66fb.html"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [
+  "Hull City 2-0 Tottenham (67.6 % · 2 goles)",
+  "Espanyol 1-1 Celta de Vigo (68.1 % · 2 goles)"
+ ],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "12:30",
+   "liga": "ITA",
+   "local": "Atalanta",
+   "visita": "Genoa",
+   "resultado": "3-0",
+   "estado": "terminado",
+   "over15": 84.0,
+   "over25": 62.4,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.ansa.it/liguria/notizie/2026/12/14/serie-a-atalanta-genoa-3-0_b18809a7-58b3-4ac1-992e-ec2ab0fb66fb.html",
+   "fuente_2": "https://sport.sky.it/calcio/serie-a/2026/12/14/atalanta-genoa-pagelle",
+   "goleadores": "Elmas, Krstovic y Scamacca"
+  },
+  {
+   "hora": "14:45",
+   "liga": "ITA",
+   "local": "Juventus",
+   "visita": "Monza",
+   "resultado": "1-2",
+   "estado": "terminado",
+   "over15": 83.9,
+   "over25": 62.5,
+   "marcador": "2-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_b4090189-9010-47a2-a45a-c25d081db051.html",
+   "fuente_2": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/14-153306042/juve-monza_diretta_serie_a_segui_il_posticipo_del_luned_tra_spalletti_e_juric_live",
+   "goleadores": "Woltemade (Juve); Touré y autogol de Gatti (Monza)"
+  },
+  {
+   "hora": "15:00",
+   "liga": "ENG",
+   "local": "Hull City",
+   "visita": "Tottenham",
+   "resultado": "2-0",
+   "estado": "terminado",
+   "over15": 67.6,
+   "over25": 40.0,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league",
+   "fuente_2": "https://www.wearehullcity.co.uk/news/2026/december/14/hull-city-2-0-tottenham-hotspur/",
+   "goleadores": "autogol de Kinsky y penal de McBurnie"
+  },
+  {
+   "hora": "15:00",
+   "liga": "ESP",
+   "local": "Espanyol",
+   "visita": "Celta de Vigo",
+   "resultado": "1-1",
+   "estado": "terminado",
+   "over15": 68.1,
+   "over25": 40.5,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": true,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401882772",
+   "fuente_2": "https://www.flashscore.com.mx/partido/futbol/celta-vigo-8pvUZFhf/rcd-espanyol-QFfPdh1J/?mid=4O8BPDqL",
+   "goleadores": "Javi Hernández (Espanyol), Ilaix Moriba (Celta)"
+  },
+  {
+   "hora": "15:15",
+   "liga": "POR",
+   "local": "Benfica",
+   "visita": "Sporting Braga",
+   "resultado": "3-2",
+   "estado": "terminado",
+   "over15": 72.6,
+   "over25": 46.1,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-14 05:36 ECU (UTC-5)",
+   "goles": 5,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401885368/braga-benfica",
+   "fuente_2": "https://www.zerozero.pt/noticias/2026-12-14-benfica-sc-braga-cronica/1287621",
+   "goleadores": "Schjelderup, Echeverri y Palhinha (Benfica); Pau Víctor y Ricardo Horta (Braga)"
+  }
+ ],
+ "nota": "5 partidos del lunes 14-dic, todos terminados, cada uno con dos fuentes. Pronósticos sellados el 14-dic a las 05:36 ECU, sin modificar. No había data/2026-12-14/resultados-en-vivo.json; el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles; Over 2.5 con 3+. Escala de Marco del 17-oct sobre el porcentaje redondeado. Ningún partido tuvo señal de Over 2.5 (≥65 %).",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   34.2,
+   100.0
+  ],
+  "GOLES OPTIMISTAS": [
+   43.8,
+   100.0
+  ],
+  "Total >=70": [
+   43.8,
+   100.0
+  ]
+ }
+}

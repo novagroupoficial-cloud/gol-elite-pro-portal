@@ -20,14 +20,16 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
+ ("Publimetro · Bucaramanga vs. Santa Fe: fecha, hora y dónde ver la final de vuelta","https://www.publimetro.co/deportes/2026/12/14/bucaramanga-vs-santa-fe-fecha-hora-y-donde-ver-la-final-de-vuelta-de-la-liga-betplay-2026/"),
+ ("Minuto60 · fecha, hora y estadio de la final de vuelta","https://www.minuto60.com/deportes/bucaramanga-vs-santa-fe-fecha-hora-estadio-final-vuelta-liga/20834"),
+ ("Claro Sports · posibles alineaciones de la final de vuelta","https://www.clarosports.com/colombia/liga-bet-play/posibles-alineaciones-del-atletico-bucaramanga-vs-independiente-santa-fe-por-la-final-vuelta-de-la-liga-betplay-2026-ii/"),
+ ("Líbero · partidos del miércoles 16 de diciembre","https://libero.pe/futbol-internacional/2026/12/15/partidos-de-hoy-miercoles-16-de-diciembre-programacion-horarios-donde-ver-futbol-gratis-987840"),
+ ("RPP · partidos del miércoles 16 (Copa del Rey y Copa Italia)","https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-miercoles-16-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-copa-del-rey-y-copa-italia-noticia-1722989"),
  ("ANSA · Atalanta 3-0 Genoa (lun 14)","https://www.ansa.it/liguria/notizie/2026/12/14/serie-a-atalanta-genoa-3-0_b18809a7-58b3-4ac1-992e-ec2ab0fb66fb.html"),
  ("ANSA · Juventus 1-2 Monza (lun 14)","https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_b4090189-9010-47a2-a45a-c25d081db051.html"),
  ("Sky Sports · Hull City 2-0 Tottenham (lun 14)","https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"),
  ("ESPN · Espanyol 1-1 Celta (lun 14)","https://www.espn.com/soccer/match/_/gameId/401882772"),
  ("zerozero · Benfica 3-2 Braga (lun 14)","https://www.zerozero.pt/noticias/2026-12-14-benfica-sc-braga-cronica/1287621"),
- ("Sport-Flash · calendario del martes 15 (solo Copa del Rey)","https://www.sport-flash.com/sports/football/es/calendar/2026-12-15"),
- ("Depor · resultados del martes 15","https://depor.com/resultados/2026-12-15/"),
- ("Publimetro · fechas de las finales de Liga y Copa BetPlay","https://www.publimetro.co/deportes/2026/12/10/definidas-las-fechas-y-horarios-de-las-finales-de-liga-betplay-y-copa-betplay-2026/"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -183,7 +185,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Hoy no juega ninguna de las ligas que seguimos: Premier League, Serie A y Liga Portugal cerraron su jornada ayer; LaLiga, Bundesliga, Ligue 1 y Eredivisie vuelven entre el viernes 18 y enero; Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Uruguay, Paraguay y Bolivia ya terminaron su temporada.','Copa del Rey (Zaragoza–Barcelona, Cartagena–Sevilla, Antequera–Villarreal, Zamora–Betis, Europa–Málaga) y Copa BetPlay (América de Cali–Once Caldas, final de ida): son copas, fuera de nuestras tablas de liga de local y visitante.','Próximos: final de vuelta de la Liga BetPlay (Bucaramanga–Santa Fe) el miércoles 16 y la MLS Cup (Vancouver–New England) el viernes 18.']
+SIN=['Bolivia: Mineros de Potosí–Academia del Balompié Boliviano (16:00 ECU), sin tablas de local y visitante verificadas en el sistema.','Copas, fuera de nuestras tablas de liga: Copa del Rey (7 partidos), Coppa Italia (Nápoles–Fiorentina), Carabao Cup (Crystal Palace–Sunderland, Liverpool–Bournemouth), Taça de Portugal, KNVB Beker y la Copa Intercontinental (PSG–Mamelodi Sundowns).','El resto de ligas que seguimos no juega hoy: Premier, Serie A, LaLiga, Bundesliga, Ligue 1, Eredivisie y Liga Portugal vuelven el fin de semana o en enero; Liga MX, LigaPro, Argentina, Perú, Brasileirão y Chile ya terminaron; la MLS Cup es el viernes 18.']
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -304,24 +306,24 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Martes 15 de diciembre de 2026 · hoy sin pronósticos: no juega ninguna de las ligas que seguimos (solo Copa del Rey y Copa BetPlay) · revisado a las 05:35 (hora de Ecuador). Ayer, lunes 14: 5 de 5 en Over 1.5.</div>
+<div class="preview">Miércoles 16 de diciembre de 2026 · 1 partido con pronóstico: la final de vuelta de la Liga BetPlay, Atlético Bucaramanga–Santa Fe (ida 2-0 para Bucaramanga) · sellado a las 05:34 (hora de Ecuador). Hoy ningún partido llega a 80 % en Over 1.5: lo decimos tal cual. El resto del día son copas.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Martes 15 de diciembre de 2026 · revisado 05:35 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Miércoles 16 de diciembre de 2026 · sellado 05:34 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Lunes 14: 5 de 5 partidos con 2 goles o más. El partido del día, Atalanta 3-0 Genoa (dimos Over 1.5 al 84 % · hubo 3 goles), acertó. Juventus 1-2 Monza (84 % · 3 goles), Benfica 3-2 Braga (73 % · 5 goles), Hull City 2-0 Tottenham (68 % · 2 goles) y Espanyol 1-1 Celta (68 % · 2 goles, marcador exacto). Sin fallos ayer · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Nuestros últimos aciertos!</h2><p>El martes 15 no hubo pronósticos (sin ligas, solo copas). La última jornada, lunes 14: 5 de 5 partidos con 2 goles o más. El partido del día, Atalanta 3-0 Genoa (dimos Over 1.5 al 84 % · hubo 3 goles), acertó. Juventus 1-2 Monza (84 % · 3 goles), Benfica 3-2 Braga (73 % · 5 goles), Hull City 2-0 Tottenham (68 % · 2 goles) y Espanyol 1-1 Celta (68 % · 2 goles, marcador exacto). Sin fallos · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del martes</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del miércoles</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Martes 15 de diciembre de 2026 · sin pronósticos (sin partidos de liga), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Miércoles 16 de diciembre de 2026 · pronósticos sellados a las 05:34 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
@@ -338,7 +340,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-15"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-16"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

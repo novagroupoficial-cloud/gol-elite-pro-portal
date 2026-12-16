@@ -2141,3 +2141,14 @@ ACIERTOS=[
  ('Hull City vs Tottenham', '2-0', '68 % · lun 14', 'Sky Sports', 'https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league'),
  ('Espanyol vs Celta de Vigo', '1-1 · marcador exacto', '68 % · lun 14', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401882772'),
 ]
+
+# ---- Miércoles 16-dic-2026 (rutina diaria, sellado 05:34 ECU): 1 partido de liga, la final de vuelta de la Liga BetPlay 2026-II.
+# Over 1.5 67,7 % (GOLES OPTIMISTAS): ningún partido llega a 80 % -> PRED vacío. Aciertos de la portada: lunes 14 (última jornada con pronósticos; el martes 15 no hubo).
+LINK={
+ 'Bucaramanga|Santa Fe': ('Bucaramanga vs. Santa Fe: fecha, hora y dónde ver la final de vuelta de la Liga BetPlay 2026','Publimetro','https://www.publimetro.co/deportes/2026/12/14/bucaramanga-vs-santa-fe-fecha-hora-y-donde-ver-la-final-de-vuelta-de-la-liga-betplay-2026/'),
+}
+PRED=[]
+DEST=['Bucaramanga|Santa Fe']
+LLEGAN={
+ 'Bucaramanga|Santa Fe': ['Bucaramanga ganó la ida 2-0 en El Campín (goles de Fabry Castro y Emerson Batalla): es campeón si gana, empata o pierde por un gol', 'Santa Fe necesita ganar por 3 o más; si gana por 2, la final va a penales', 'Santa Fe informó una lesión muscular (isquiotibial izquierdo) de Omar Fernández Frasica, en duda para la vuelta', 'Fuentes: Publimetro y Minuto60'],
+}

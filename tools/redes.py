@@ -112,14 +112,14 @@ def carrusel():
     sub='Over 1.5 de 80 % o más'
     if not otros:  # día sin otros partidos de 80 % o más: se dice y se muestran los siguientes, sin inflar
         otros=[p for p in sorted(P,key=lambda p:-p['over15']) if p is not top and p['hora']>K.get('desde','00:00')]
-        sub='Hoy ningún otro llega a 80 % · los siguientes'
+        sub='Hoy ningún otro llega a 80 % · los siguientes' if otros else 'Hoy, el único partido de nuestras ligas'
     extra3=''
     if 0<len(otros)<3:  # pocos de 80 % o más: se agregan los siguientes, separados y rotulados (sin inflar)
         sig=[p for p in sorted(P,key=lambda p:-p['over15']) if p is not top and p not in otros and p['hora']>K.get('desde','00:00')][:5]
         if sig: extra3='<div style="padding:14px 22px 6px;font-size:26px;color:#9fb2a6;border-bottom:1px solid #1f3a2b">Los siguientes (menos de 80 %)</div>'+''.join(fila(p) for p in sig)
     s.append(slide(f'''<div class="disp oro" style="position:absolute;top:120px;left:0;right:0;text-align:center;font-size:90px">Más pronósticos del día</div>
 <div style="position:absolute;top:230px;left:0;right:0;text-align:center;font-size:30px;color:#9fb2a6">{sub} · <span class="verde">Over 1.5</span> · Over 2.5</div>
-<div class="caja" style="position:absolute;left:50px;right:50px;top:300px">{''.join(fila(p) for p in otros[:8])}{extra3}</div>'''))
+<div class="caja" style="position:absolute;left:50px;right:50px;top:300px">{''.join(fila(p) for p in otros[:8])}{extra3}{('<div style="padding:40px 36px;font-size:34px;line-height:1.4">'+e(K.get('sin_otros','Hoy no hay más partidos con pronóstico.'))+'</div>') if not otros else ''}</div>'''))
     # 4 auditoría
     A=K['auditoria']
     tiles=''.join(f'<div class="caja" style="padding:28px;text-align:center"><div class="disp {c}" style="font-size:110px">{v}</div><div style="font-size:28px">{e(t)}</div></div>' for v,t,c in A['tiles'])

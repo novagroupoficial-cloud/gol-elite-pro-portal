@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-17",
+ "revisado": "2026-12-17 05:50 ECU (UTC-5)",
+ "pronosticos": [],
+ "motivo": "Jueves sin partidos de liga en las ligas que sigue el portal. Premier League y LaLiga vuelven el sábado 19; Serie A y Bundesliga el viernes 18; Ligue 1 el 2-3 de enero; Eredivisie, Liga Portugal (Ajax, Twente y Braga juegan la Conference League) y la MLS (MLS Cup el viernes 18) tampoco juegan hoy. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile y Colombia (final de vuelta jugada ayer) ya terminaron. Solo hay copas: Copa del Rey (1/32), UEFA Conference League (jornada 6) y Carabao Cup (Fleetwood–Everton), fuera del modelo Nova Gol, que usa tablas de liga de local y visitante.",
+ "calendario_revisado": [
+  {
+   "fuente": "Sport-Flash · calendario del 17-dic-2026 (solo Copa del Rey y Conference League)",
+   "url": "https://www.sport-flash.com/sports/football/es/calendar/2026-12-17"
+  },
+  {
+   "fuente": "Líbero · partidos del jueves 17 de diciembre",
+   "url": "https://libero.pe/futbol-internacional/2026/12/16/partidos-de-hoy-jueves-17-de-diciembre-en-vivo-programacion-horarios-donde-ver-futbol-gratis-625648"
+  },
+  {
+   "fuente": "RPP · partidos del jueves 17 de diciembre (Copa del Rey)",
+   "url": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-jueves-17-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-copa-del-rey-noticia-1723144"
+  },
+  {
+   "fuente": "SportyTrader: no accesible desde la rutina",
+   "url": "https://www.sportytrader.com/es/pronosticos/futbol/"
+  }
+ ],
+ "sin_pronostico": [
+  {
+   "competicion": "Copa del Rey (1/32)",
+   "partidos": [
+    "Andorra–Tenerife (13:00 ECU)",
+    "Cádiz–Sporting de Gijón (13:00 ECU)",
+    "Granada–Athletic Club (15:00 ECU)",
+    "Real Ávila–Real Madrid (15:00 ECU)"
+   ]
+  },
+  {
+   "competicion": "UEFA Conference League (jornada 6)",
+   "partidos": [
+    "18 partidos a las 15:00 ECU, entre ellos Ajax–Getafe, Atalanta–Mjällby, Panathinaikos–Brighton, Mónaco–Lincoln Red Imps y Braga–Egnatia"
+   ]
+  },
+  {
+   "competicion": "Carabao Cup",
+   "partidos": [
+    "Fleetwood–Everton (15:00 ECU)"
+   ]
+  }
+ ],
+ "nota": "data/2026-12-17/pronosticos.json queda como lista vacía para que el refresco horario y public/api/hoy.json muestren el día correcto; si Marco agrega partidos hoy, se suman ahí con su propio sello. El Dashboard Gol 4.0 no tiene URL pública para /api/dia (igual que en rutinas previas). Horas de Líbero/RPP en hora de Perú = Ecuador (UTC-5)."
+}

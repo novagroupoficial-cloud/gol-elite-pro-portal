@@ -1,0 +1,113 @@
+{
+ "fecha": "2026-12-16",
+ "auditado": "2026-12-17 ~06:00 ECU (rutina diaria)",
+ "partidos": 1,
+ "terminados": 1,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   0
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ],
+  "Total >=70": [
+   0,
+   0
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   0,
+   1
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   0
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Bucaramanga vs Santa Fe",
+  "over15": 67.7,
+  "resultado": "1-3",
+  "goles": 4,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [
+  "Bucaramanga 1-3 Santa Fe (67.7 % · 4 goles)"
+ ],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "19:30",
+   "liga": "COL",
+   "local": "Bucaramanga",
+   "visita": "Santa Fe",
+   "resultado": "1-3",
+   "estado": "terminado",
+   "over15": 67.7,
+   "over25": 40.1,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-16 05:34 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35",
+   "fuente_2": "https://www.publimetro.co/deportes/2026/12/17/santa-fe-es-el-nuevo-campeon-del-fpc-infartante-final-ante-santa-fe-y-confirma-la-paternidad/",
+   "fuente_3": "https://www.estrelladigital.es/deportes/santa-fe-campeon-colombia-remontada-bucaramanga-penaltis-estrella-11-liga-betplay-2026/20261217054000455282.html",
+   "goleadores": "Fabry Castro (Bucaramanga); Nahuel Bustos, Franco Fagúndez y Hugo Rodallega (Santa Fe)",
+   "nota_partido": "Final de vuelta en el Américo Montanini. 1-3 en los 90 minutos (global 3-3, sin prórroga); Santa Fe campeón 4-3 en penales. Expulsado Fredy Hinestroza (Bucaramanga) al 24'. Para la auditoría cuentan los 90 minutos: 4 goles."
+  }
+ ],
+ "nota": "1 partido de liga el miércoles 16-dic (final de vuelta de la Liga BetPlay 2026-II), terminado, con tres fuentes (Gol Caracol minuto a minuto, Publimetro, Estrella Digital). Pronóstico sellado el 16-dic a las 05:34 ECU, sin modificar. No había data/2026-12-16/resultados-en-vivo.json; el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles; Over 2.5 con 3+ (cuentan los 90 minutos; no hubo prórroga). Escala de Marco del 17-oct sobre el porcentaje redondeado (67,7 → 68 %: GOLES OPTIMISTAS). Over 2.5 sin señal (40,1 %), aunque hubo 3+ goles.",
+ "intervalo_wilson_95": {
+  "GOLES OPTIMISTAS": [
+   20.7,
+   100.0
+  ]
+ }
+}

@@ -1,22 +1,62 @@
 {
- "local": "Bucaramanga",
- "fecha_larga": "Miércoles 16 de diciembre de 2026",
- "desde": "05:34",
- "contexto": [
-  "Final de ida: Santa Fe 0-2 Bucaramanga en El Campín (Publimetro).",
-  "Bucaramanga es campeón con empate; Santa Fe necesita ganar por 3 (por 2, penales).",
-  "Santa Fe reportó lesión muscular de Omar Fernández Frasica (Publimetro)."
- ],
- "sin_otros": "Hoy es el único partido de las ligas que seguimos: el resto del día son copas (Copa del Rey, Coppa Italia, Carabao Cup), fuera de nuestro modelo de liga. No inflamos números: 68 % es GOLES OPTIMISTAS.",
- "auditoria": {
-  "encabezado": "Nuestros números",
-  "titulo": "44 días auditados · 895 partidos, cada uno con su fuente",
-  "tiles": [
-   ["5/5", "GOL ÉLITE (95 % o más)", "verde"],
-   ["53/62", "GOLES PLATINO (90 a 94 %)", "verde"],
-   ["5/5", "Última jornada: lunes 14 en Over 1.5", "verde"],
-   ["32/43", "Partidos del día cumplidos", "verde"]
+ "modo": "sin_partidos",
+ "fecha_larga": "Jueves 17 de diciembre de 2026",
+ "desde": "05:50",
+ "sin_partidos": {
+  "titular": "HOY: SOLO COPAS",
+  "bajada": "Jueves 17: no juega ninguna de nuestras ligas. No inventamos números: hoy no hay pronósticos.",
+  "titulo_historia": "Partido del día de ayer",
+  "partidos_del_dia": [
+   {"dia": "Miércoles 16 · Liga BetPlay", "pct": "68", "local": "Bucaramanga", "resultado": "1-3", "visita": "Santa Fe", "goles": "4"}
   ],
-  "nota": "El martes 15 no hubo pronósticos (sin ligas, solo copas). Lunes 14: 5 de 5 en Over 1.5, con Atalanta 3-0 Genoa como partido del día (84 % · 3 goles). Lo decimos tal cual: GOLES PLATINO cumple 85 % (meta 90 %) y GOLES ESTÁNDAR 79 % (meta 80 %)."
+  "resumen_corto": "Miércoles 16: 1 de 1 en Over 1.5 · final de la Liga BetPlay con 4 goles",
+  "titulo_tiles": "Así nos fue el miércoles 16",
+  "tiles": [
+   ["1/1", "Over 1.5 (final de la Liga BetPlay)", "verde"],
+   ["✔ 4 goles", "Partido del día (Bucaramanga 1-3 Santa Fe)", "verde"],
+   ["1/1", "GOLES OPTIMISTAS (menos de 80 %)", "verde"],
+   ["0/1", "Marcador exacto (dimos 1-1)", "oro"]
+  ],
+  "desliza": "Desliza: el acierto de ayer, nuestros números y la auditoría completa →",
+  "titulo_aciertos": "Acierto del miércoles",
+  "sub_aciertos": "Miércoles 16 de diciembre",
+  "aciertos": [
+   ["Bucaramanga", "Santa Fe", "1-3", "68", "4", "Partido del día · Liga BetPlay (final de vuelta)"]
+  ],
+  "auditorias": [
+   {
+    "encabezado": "Nuestros números",
+    "titulo": "45 días en la galería · 896 partidos, cada uno con su fuente",
+    "tiles": [
+     ["5/5", "GOL ÉLITE (95 % o más)", "verde"],
+     ["53/62", "GOLES PLATINO (90 a 94 %)", "verde"],
+     ["58/67", "Over 1.5 de 90 % o más", "verde"],
+     ["33/44", "Partidos del día cumplidos", "verde"]
+    ],
+    "nota": "Lo decimos tal cual: GOLES PLATINO cumple 85 % (meta 90 %) y GOLES ESTÁNDAR 79 % (meta 80 %). Over 2.5 con señal: 110 de 176. Publicamos aciertos y fallos, y seguimos mejorando el modelo."
+   },
+   {
+    "encabezado": "Así nos fue el miércoles 16",
+    "titulo": "Miércoles 16 · Liga BetPlay · 1 partido con tres fuentes",
+    "tiles": [
+     ["1/1", "Over 1.5 en todos los partidos", "verde"],
+     ["0/0", "Over 1.5 de 70 % o más (ninguno llegó)", "oro"],
+     ["✔ 4 goles", "Partido del día (Bucaramanga 1-3 Santa Fe)", "verde"],
+     ["0/0", "Over 2.5 con señal (ninguno llegó a 65 %)", "oro"]
+    ],
+    "nota": "Cumplió Bucaramanga 1-3 Santa Fe (dimos Over 1.5 al 68 % · hubo 4 goles en los 90 minutos; Santa Fe campeón en penales). Era un pronóstico de menos de 70 %: lo decimos tal cual. Sin fallos en Over 1.5. Marcador exacto: 0/1 (dimos 1-1)."
+   }
+  ]
+ },
+ "acierto": {
+  "encabezado": "Partido del día",
+  "fecha": "miércoles 16 de diciembre",
+  "local": "Bucaramanga",
+  "visita": "Santa Fe",
+  "liga": "Liga BetPlay",
+  "resultado": "1-3",
+  "over15": 67.7,
+  "goles": "4",
+  "sellado": "05:34 ECU del miércoles 16"
  }
 }

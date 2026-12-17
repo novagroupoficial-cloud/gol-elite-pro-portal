@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-16 05:33 ECU",
+ "actualizado": "2026-12-17 05:27 ECU",
  "nota": "Brier: menor es mejor. skill > 0: aporta frente a decir siempre la media. AUC: 0,5 = azar, 1 = perfecto. Metas Kaizen: skill > 0 y AUC Over 1.5 >= 0,60.",
  "total": {
   "over15": {
-   "n": 895,
-   "brier": 0.1747,
+   "n": 896,
+   "brier": 0.1746,
    "skill": -0.025,
    "auc": 0.527,
-   "logloss": 0.5354,
+   "logloss": 0.5353,
    "media_pred": 0.778,
    "real": 0.782
   },
   "over25": {
-   "n": 895,
-   "brier": 0.2473,
+   "n": 896,
+   "brier": 0.2474,
    "skill": 0.001,
-   "auc": 0.574,
-   "logloss": 0.6886,
+   "auc": 0.573,
+   "logloss": 0.6889,
    "media_pred": 0.542,
    "real": 0.549
   }
  },
  "ultimos_7_dias": {
   "over15": {
-   "n": 113,
-   "brier": 0.1644,
-   "skill": -0.014,
-   "auc": 0.537,
-   "logloss": 0.5118,
-   "media_pred": 0.783,
-   "real": 0.796
+   "n": 76,
+   "brier": 0.1424,
+   "skill": -0.071,
+   "auc": 0.468,
+   "logloss": 0.4635,
+   "media_pred": 0.79,
+   "real": 0.842
   },
   "over25": {
-   "n": 113,
-   "brier": 0.2357,
-   "skill": 0.035,
-   "auc": 0.62,
-   "logloss": 0.6633,
-   "media_pred": 0.545,
-   "real": 0.575
+   "n": 76,
+   "brier": 0.237,
+   "skill": 0.008,
+   "auc": 0.593,
+   "logloss": 0.6661,
+   "media_pred": 0.557,
+   "real": 0.605
   }
  },
  "por_version": {
@@ -64,21 +64,21 @@
   },
   "4.1": {
    "over15": {
-    "n": 632,
-    "brier": 0.1742,
+    "n": 633,
+    "brier": 0.1741,
     "skill": -0.016,
-    "auc": 0.536,
-    "logloss": 0.5354,
+    "auc": 0.535,
+    "logloss": 0.5352,
     "media_pred": 0.781,
     "real": 0.78
    },
    "over25": {
-    "n": 632,
-    "brier": 0.2458,
-    "skill": 0.006,
-    "auc": 0.573,
-    "logloss": 0.6851,
-    "media_pred": 0.544,
+    "n": 633,
+    "brier": 0.246,
+    "skill": 0.005,
+    "auc": 0.572,
+    "logloss": 0.6855,
+    "media_pred": 0.543,
     "real": 0.551
    }
   }
@@ -792,7 +792,8 @@
     "media_pred": 0.503,
     "real": 0.6
    }
-  }
+  },
+  "2026-12-16": null
  },
  "por_semana": {
   "2026-S41": {
@@ -1268,34 +1269,36 @@
   },
   "2026-S51": {
    "over15": {
-    "n": 5,
-    "brier": 0.0667,
+    "n": 6,
+    "brier": 0.0729,
     "skill": null,
     "auc": null,
-    "logloss": 0.2892,
-    "media_pred": 0.752,
+    "logloss": 0.306,
+    "media_pred": 0.74,
     "real": 1.0
    },
    "over25": {
-    "n": 5,
-    "brier": 0.1793,
-    "skill": 0.253,
-    "auc": 1.0,
-    "logloss": 0.5492,
-    "media_pred": 0.503,
-    "real": 0.6
+    "n": 6,
+    "brier": 0.2092,
+    "skill": 0.058,
+    "auc": 0.875,
+    "logloss": 0.61,
+    "media_pred": 0.486,
+    "real": 0.667
    },
-   "partidos": 5,
+   "partidos": 6,
    "dias": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
-   "aciertos_over15": 5,
-   "goles_por_partido": 3.0,
-   "goles_esperados": 2.7,
+   "aciertos_over15": 6,
+   "goles_por_partido": 3.17,
+   "goles_esperados": 2.63,
    "platino_o_elite": "0/0",
    "over25_fuerte": "0/0",
    "over25_moderada": "0/0",
    "por_liga": {
+    "COL": "1/1",
     "ENG": "1/1",
     "ESP": "1/1",
     "ITA": "2/2",
@@ -1433,24 +1436,24 @@
   },
   "2026-12": {
    "over15": {
-    "n": 159,
-    "brier": 0.1698,
-    "skill": -0.01,
-    "auc": 0.543,
-    "logloss": 0.525,
+    "n": 160,
+    "brier": 0.1694,
+    "skill": -0.012,
+    "auc": 0.54,
+    "logloss": 0.5242,
     "media_pred": 0.785,
-    "real": 0.786
+    "real": 0.787
    },
    "over25": {
-    "n": 159,
-    "brier": 0.2423,
-    "skill": 0.014,
-    "auc": 0.585,
-    "logloss": 0.6772,
-    "media_pred": 0.55,
-    "real": 0.566
+    "n": 160,
+    "brier": 0.243,
+    "skill": 0.009,
+    "auc": 0.58,
+    "logloss": 0.6786,
+    "media_pred": 0.549,
+    "real": 0.569
    },
-   "partidos": 159,
+   "partidos": 160,
    "dias": [
     "2026-12-01",
     "2026-12-05",
@@ -1460,18 +1463,19 @@
     "2026-12-09",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
-   "aciertos_over15": 125,
-   "goles_por_partido": 3.04,
-   "goles_esperados": 2.92,
+   "aciertos_over15": 126,
+   "goles_por_partido": 3.05,
+   "goles_esperados": 2.91,
    "platino_o_elite": "7/9",
    "over25_fuerte": "3/4",
    "over25_moderada": "19/29",
    "por_liga": {
     "ARG": "2/2",
     "CHI": "4/8",
-    "COL": "8/11",
+    "COL": "9/12",
     "ECU": "7/11",
     "ENG": "18/21",
     "ESP": "18/18",
@@ -1487,54 +1491,56 @@
   }
  },
  "comparacion_versiones": {
-  "partidos": 632,
+  "partidos": 633,
   "sellado": {
    "over15": {
-    "n": 632,
-    "brier": 0.1742,
+    "n": 633,
+    "brier": 0.1741,
     "skill": -0.016,
-    "auc": 0.536,
-    "logloss": 0.5354,
+    "auc": 0.535,
+    "logloss": 0.5352,
     "media_pred": 0.781,
     "real": 0.78
    },
    "over25": {
-    "n": 632,
-    "brier": 0.2458,
-    "skill": 0.006,
-    "auc": 0.573,
-    "logloss": 0.6851,
-    "media_pred": 0.544,
+    "n": 633,
+    "brier": 0.246,
+    "skill": 0.005,
+    "auc": 0.572,
+    "logloss": 0.6855,
+    "media_pred": 0.543,
     "real": 0.551
    }
   },
   "version_4_0": {
    "over15": {
-    "n": 632,
+    "n": 633,
     "brier": 0.1784,
-    "skill": -0.04,
+    "skill": -0.041,
     "auc": 0.538,
-    "logloss": 0.5486,
+    "logloss": 0.5484,
     "media_pred": 0.773,
     "real": 0.78
    },
    "over25": {
-    "n": 632,
-    "brier": 0.2527,
-    "skill": -0.021,
-    "auc": 0.567,
-    "logloss": 0.7014,
+    "n": 633,
+    "brier": 0.2529,
+    "skill": -0.022,
+    "auc": 0.566,
+    "logloss": 0.7019,
     "media_pred": 0.541,
     "real": 0.551
    }
   }
  },
  "avisos": [
-  "BUENA NOTICIA KAIZEN: Over 2.5 ya aporta en los últimos 7 días (skill +0.035)",
-  "BUENA NOTICIA KAIZEN: Over 2.5 alcanzó la meta de discriminación (AUC 0.62)",
-  "BUENA NOTICIA KAIZEN: la versión nueva supera a la 4.0 en Over 1.5 en 632 partidos reales (Brier 0.1742 vs 0.1784)",
-  "BUENA NOTICIA KAIZEN: la versión nueva supera a la 4.0 en Over 2.5 en 632 partidos reales (Brier 0.2458 vs 0.2527)",
-  "BUENA NOTICIA KAIZEN: ESP se cumple más de lo prometido (100 % real vs 78 % prometido, 14 partidos)",
+  "BUENA NOTICIA KAIZEN: Over 2.5 ya aporta en los últimos 7 días (skill +0.008)",
+  "BUENA NOTICIA KAIZEN: la versión nueva supera a la 4.0 en Over 1.5 en 633 partidos reales (Brier 0.1741 vs 0.1784)",
+  "BUENA NOTICIA KAIZEN: la versión nueva supera a la 4.0 en Over 2.5 en 633 partidos reales (Brier 0.246 vs 0.2529)",
+  "BUENA NOTICIA KAIZEN: COL se cumple más de lo prometido (100 % real vs 72 % prometido, 6 partidos)",
+  "BUENA NOTICIA KAIZEN: ESP se cumple más de lo prometido (100 % real vs 80 % prometido, 10 partidos)",
+  "ALERTA KAIZEN: NED se cumple mucho menos de lo prometido (62 % real vs 88 % prometido, 8 partidos)",
+  "BUENA NOTICIA KAIZEN: POR se cumple más de lo prometido (100 % real vs 72 % prometido, 6 partidos)",
   "ALERTA KAIZEN (prioridad GOLES PLATINO): se cumple 85.5 % y la meta es 90 % (53/62)",
   "ALERTA KAIZEN (prioridad GOLES ESTÁNDAR): se cumple 78.9 % y la meta es 80 % (273/346)"
  ],
@@ -1658,8 +1664,8 @@
    "meta": 80
   },
   "GOLES OPTIMISTAS": {
-   "partidos": 482,
-   "aciertos": 369,
+   "partidos": 483,
+   "aciertos": 370,
    "real": 76.6,
    "prometido": 71.5,
    "meta": null

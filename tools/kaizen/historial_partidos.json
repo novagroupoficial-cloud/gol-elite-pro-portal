@@ -27134,12 +27134,12 @@
   "goles_esperados": 2.3,
   "pj_local_casa": 13,
   "pj_visita_fuera": 12,
-  "estado": "sin auditar",
-  "resultado": null,
-  "goles": null,
-  "acierto_over15": null,
-  "acierto_over25": null,
-  "marcador_exacto": null,
+  "estado": "terminado",
+  "resultado": "1-3",
+  "goles": 4,
+  "acierto_over15": true,
+  "acierto_over25": true,
+  "marcador_exacto": false,
   "en_sportytrader": null,
   "noticia_titular": null,
   "noticia": null,
@@ -27147,6 +27147,6 @@
   "etiquetas": "",
   "cuota_over25": null,
   "cuota_under25": null,
-  "fuente_resultado": null
+  "fuente_resultado": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35"
  }
 ]

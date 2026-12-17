@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 05:33 ECU",
+ "actualizado": "2026-12-17 05:29 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -44,9 +44,10 @@
   "2026-12-09",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-16"
  ],
- "partidos": 895,
+ "partidos": 896,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -62,8 +63,8 @@
    "partidos": 346
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 369,
-   "partidos": 482
+   "aciertos": 370,
+   "partidos": 483
   }
  },
  "over90": {
@@ -81,9 +82,9 @@
   "partidos": 176
  },
  "partido_del_dia": {
-  "aciertos": 32,
-  "dias": 43,
-  "racha_actual": 2,
+  "aciertos": 33,
+  "dias": 44,
+  "racha_actual": 3,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -428,6 +429,14 @@
     "goles": 3,
     "acierto": true,
     "over15": 84.0
+   },
+   {
+    "fecha": "2026-12-16",
+    "partido": "Bucaramanga vs Santa Fe",
+    "resultado": "1-3",
+    "goles": 4,
+    "acierto": true,
+    "over15": 67.7
    }
   ]
  },
@@ -470,57 +479,21 @@
   },
   {
    "franja": "menos de 70 %",
-   "partidos": 146,
-   "aciertos": 118,
+   "partidos": 147,
+   "aciertos": 119,
    "prometido": 64.1
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-16",
   "partidos": [
    {
-    "hora": "12:30",
-    "local": "Atalanta",
-    "visita": "Genoa",
-    "over15": 84.0,
-    "resultado": "3-0",
-    "goles": 3,
-    "acierto": true
-   },
-   {
-    "hora": "14:45",
-    "local": "Juventus",
-    "visita": "Monza",
-    "over15": 83.9,
-    "resultado": "1-2",
-    "goles": 3,
-    "acierto": true
-   },
-   {
-    "hora": "15:15",
-    "local": "Benfica",
-    "visita": "Sporting Braga",
-    "over15": 72.6,
-    "resultado": "3-2",
-    "goles": 5,
-    "acierto": true
-   },
-   {
-    "hora": "15:00",
-    "local": "Espanyol",
-    "visita": "Celta de Vigo",
-    "over15": 68.1,
-    "resultado": "1-1",
-    "goles": 2,
-    "acierto": true
-   },
-   {
-    "hora": "15:00",
-    "local": "Hull City",
-    "visita": "Tottenham",
-    "over15": 67.6,
-    "resultado": "2-0",
-    "goles": 2,
+    "hora": "19:30",
+    "local": "Bucaramanga",
+    "visita": "Santa Fe",
+    "over15": 67.7,
+    "resultado": "1-3",
+    "goles": 4,
     "acierto": true
    }
   ]

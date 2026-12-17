@@ -1173,6 +1173,14 @@ for _lg,_a,_ga,_gb,_b in MAR15:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# JUE17 (rutina 17-dic-2026): partido de liga del miércoles 16-dic (final de vuelta Liga BetPlay; 90 minutos, ver data/2026-12-16/auditoria.json).
+JUE17=[
+ ('COL','Bucaramanga',1,3,'Santa Fe'),  # 2026-12-16 https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35
+]
+for _lg,_a,_ga,_gb,_b in JUE17:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

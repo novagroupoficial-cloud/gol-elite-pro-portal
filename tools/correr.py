@@ -1,8 +1,7 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — miércoles 16-dic-2026 (rutina diaria 05:2x ECU). Único partido de liga de las ligas que sigue el portal: final de vuelta de la Liga BetPlay 2026-II (ida: Santa Fe 0-2 Bucaramanga). Hora 19:30 Colombia = 19:30 ECU (Publimetro, Minuto60, Claro Sports, Líbero, Olé/Noticias de Bariloche 21:30 ARG). SportyTrader no accesible desde la rutina. Resto del día: copas (Copa del Rey, Coppa Italia, Carabao Cup, Taça de Portugal, KNVB Beker, Intercontinental) y Bolivia (Mineros–ABB, sin tablas verificadas).
- ('19:30','COL','Bucaramanga','Santa Fe'),
+P=[ # hora (Ecuador), liga, local, visita — jueves 17-dic-2026 (rutina diaria 05:2x ECU). SIN PARTIDOS DE LIGA hoy en las ligas que sigue el portal (ver data/2026-12-17/sin-pronosticos.json). SportyTrader no accesible desde la rutina. Calendario revisado: sport-flash (calendario del 17-dic: solo Copa del Rey y Conference League), Líbero y RPP (programación del jueves 17: 23 partidos, todos de copa o de la UEFA Conference League). Próximos: Serie A, Bundesliga y MLS Cup el viernes 18; LaLiga y Premier el sábado 19.
 ]
 out=[]
 for h,lg,a,b in P:

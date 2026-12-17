@@ -2152,3 +2152,10 @@ DEST=['Bucaramanga|Santa Fe']
 LLEGAN={
  'Bucaramanga|Santa Fe': ['Bucaramanga ganó la ida 2-0 en El Campín (goles de Fabry Castro y Emerson Batalla): es campeón si gana, empata o pierde por un gol', 'Santa Fe necesita ganar por 3 o más; si gana por 2, la final va a penales', 'Santa Fe informó una lesión muscular (isquiotibial izquierdo) de Omar Fernández Frasica, en duda para la vuelta', 'Fuentes: Publimetro y Minuto60'],
 }
+
+# ---- Jueves 17-dic-2026 (rutina diaria, revisado 05:50 ECU): sin partidos de liga hoy en las ligas que sigue el portal -> sin pronósticos.
+# Solo copas (Copa del Rey 1/32, UEFA Conference League jornada 6, Carabao Cup), fuera del modelo de liga. Aciertos de la portada: miércoles 16 (1 de 1 en Over 1.5).
+LINK={}; PRED=[]; DEST=[]; LLEGAN={}
+ACIERTOS=[
+ ('Bucaramanga vs Santa Fe', '1-3', '68 % · partido del día · mié 16', 'Gol Caracol', 'https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35'),
+]

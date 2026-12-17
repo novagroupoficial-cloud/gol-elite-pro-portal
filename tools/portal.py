@@ -20,16 +20,12 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("Publimetro · Bucaramanga vs. Santa Fe: fecha, hora y dónde ver la final de vuelta","https://www.publimetro.co/deportes/2026/12/14/bucaramanga-vs-santa-fe-fecha-hora-y-donde-ver-la-final-de-vuelta-de-la-liga-betplay-2026/"),
- ("Minuto60 · fecha, hora y estadio de la final de vuelta","https://www.minuto60.com/deportes/bucaramanga-vs-santa-fe-fecha-hora-estadio-final-vuelta-liga/20834"),
- ("Claro Sports · posibles alineaciones de la final de vuelta","https://www.clarosports.com/colombia/liga-bet-play/posibles-alineaciones-del-atletico-bucaramanga-vs-independiente-santa-fe-por-la-final-vuelta-de-la-liga-betplay-2026-ii/"),
- ("Líbero · partidos del miércoles 16 de diciembre","https://libero.pe/futbol-internacional/2026/12/15/partidos-de-hoy-miercoles-16-de-diciembre-programacion-horarios-donde-ver-futbol-gratis-987840"),
- ("RPP · partidos del miércoles 16 (Copa del Rey y Copa Italia)","https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-miercoles-16-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-copa-del-rey-y-copa-italia-noticia-1722989"),
- ("ANSA · Atalanta 3-0 Genoa (lun 14)","https://www.ansa.it/liguria/notizie/2026/12/14/serie-a-atalanta-genoa-3-0_b18809a7-58b3-4ac1-992e-ec2ab0fb66fb.html"),
- ("ANSA · Juventus 1-2 Monza (lun 14)","https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-juventus-monza-1-2_b4090189-9010-47a2-a45a-c25d081db051.html"),
- ("Sky Sports · Hull City 2-0 Tottenham (lun 14)","https://www.skysports.com/football/news/13623680/hull-city-2-0-tottenham-spurs-errors-gift-tigers-win-to-move-up-to-sixth-in-the-premier-league"),
- ("ESPN · Espanyol 1-1 Celta (lun 14)","https://www.espn.com/soccer/match/_/gameId/401882772"),
- ("zerozero · Benfica 3-2 Braga (lun 14)","https://www.zerozero.pt/noticias/2026-12-14-benfica-sc-braga-cronica/1287621"),
+ ("Gol Caracol · minuto a minuto: Bucaramanga 1-3 Santa Fe (mié 16)","https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35"),
+ ("Publimetro · Santa Fe campeón de la Liga BetPlay 2026-II (mié 16)","https://www.publimetro.co/deportes/2026/12/17/santa-fe-es-el-nuevo-campeon-del-fpc-infartante-final-ante-santa-fe-y-confirma-la-paternidad/"),
+ ("Estrella Digital · Santa Fe remonta y gana en los penaltis (mié 16)","https://www.estrelladigital.es/deportes/santa-fe-campeon-colombia-remontada-bucaramanga-penaltis-estrella-11-liga-betplay-2026/20261217054000455282.html"),
+ ("Sport-Flash · calendario del jueves 17 (Copa del Rey y Conference League)","https://www.sport-flash.com/sports/football/es/calendar/2026-12-17"),
+ ("Líbero · partidos del jueves 17 de diciembre","https://libero.pe/futbol-internacional/2026/12/16/partidos-de-hoy-jueves-17-de-diciembre-en-vivo-programacion-horarios-donde-ver-futbol-gratis-625648"),
+ ("RPP · partidos del jueves 17 (Copa del Rey)","https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-jueves-17-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-copa-del-rey-noticia-1723144"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -185,7 +181,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Bolivia: Mineros de Potosí–Academia del Balompié Boliviano (16:00 ECU), sin tablas de local y visitante verificadas en el sistema.','Copas, fuera de nuestras tablas de liga: Copa del Rey (7 partidos), Coppa Italia (Nápoles–Fiorentina), Carabao Cup (Crystal Palace–Sunderland, Liverpool–Bournemouth), Taça de Portugal, KNVB Beker y la Copa Intercontinental (PSG–Mamelodi Sundowns).','El resto de ligas que seguimos no juega hoy: Premier, Serie A, LaLiga, Bundesliga, Ligue 1, Eredivisie y Liga Portugal vuelven el fin de semana o en enero; Liga MX, LigaPro, Argentina, Perú, Brasileirão y Chile ya terminaron; la MLS Cup es el viernes 18.']
+SIN=['Hoy no juega ninguna de las ligas que seguimos: Serie A y Bundesliga vuelven mañana viernes 18 (también la MLS Cup); LaLiga y la Premier, el sábado 19; Ligue 1, en enero. Eredivisie y Liga Portugal tampoco juegan (Ajax, Twente y Braga están en la Conference League). Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile y Colombia ya terminaron su temporada.', 'Copas, fuera de nuestras tablas de liga de local y visitante: Copa del Rey (Real Ávila–Real Madrid, Granada–Athletic, Cádiz–Sporting, Andorra–Tenerife), UEFA Conference League (18 partidos, entre ellos Ajax–Getafe y Panathinaikos–Brighton) y Carabao Cup (Fleetwood–Everton).']
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -306,30 +302,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Miércoles 16 de diciembre de 2026 · 1 partido con pronóstico: la final de vuelta de la Liga BetPlay, Atlético Bucaramanga–Santa Fe (ida 2-0 para Bucaramanga) · sellado a las 05:34 (hora de Ecuador). Hoy ningún partido llega a 80 % en Over 1.5: lo decimos tal cual. El resto del día son copas.</div>
+<div class="preview">Jueves 17 de diciembre de 2026 · hoy sin pronósticos: no juega ninguna de las ligas que seguimos (solo Copa del Rey, Conference League y Carabao Cup) · revisado a las 05:50 (hora de Ecuador). Ayer, miércoles 16: acertamos el partido del día, Bucaramanga 1-3 Santa Fe (4 goles).</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Miércoles 16 de diciembre de 2026 · sellado 05:34 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Jueves 17 de diciembre de 2026 · revisado 05:50 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Nuestros últimos aciertos!</h2><p>El martes 15 no hubo pronósticos (sin ligas, solo copas). La última jornada, lunes 14: 5 de 5 partidos con 2 goles o más. El partido del día, Atalanta 3-0 Genoa (dimos Over 1.5 al 84 % · hubo 3 goles), acertó. Juventus 1-2 Monza (84 % · 3 goles), Benfica 3-2 Braga (73 % · 5 goles), Hull City 2-0 Tottenham (68 % · 2 goles) y Espanyol 1-1 Celta (68 % · 2 goles, marcador exacto). Sin fallos · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Miércoles 16: 1 de 1 con 2 goles o más. El partido del día, la final de vuelta de la Liga BetPlay, Atlético Bucaramanga 1-3 Santa Fe (dimos Over 1.5 al 68 % · hubo 4 goles), acertó; Santa Fe fue campeón en los penales. Lo decimos tal cual: era un pronóstico de menos de 70 % (GOLES OPTIMISTAS) · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del miércoles</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del jueves</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Miércoles 16 de diciembre de 2026 · pronósticos sellados a las 05:34 (hora de Ecuador), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Jueves 17 de diciembre de 2026 · sin pronósticos (sin partidos de liga), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: lunes 14 de diciembre</h3><p class="legal">5 partidos terminados en 4 ligas, cada uno con dos fuentes (ANSA, Sky Sports, ESPN, zerozero; ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi g"><b>✔ 3 goles</b><span>Partido del día: Atalanta 3-0 Genoa (84 %)</span></div><div class="kpi g"><b>2/2</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>3/3</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>3/3</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi g"><b>1/5</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES ESTÁNDAR 2/2 y GOLES OPTIMISTAS 3/3 (no hubo GOL ÉLITE ni GOLES PLATINO). Sin fallos en Over 1.5: 5 de 5. Marcador exacto: Espanyol 1-1 Celta. Acumulado de la galería (44 jornadas publicadas): 32/33 GOL ÉLITE y 589/757 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: miércoles 16 de diciembre</h3><p class="legal">1 partido terminado (final de vuelta de la Liga BetPlay), con tres fuentes (Gol Caracol, Publimetro, Estrella Digital; ver fuentes al pie).</p>
+<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Bucaramanga 1-3 Santa Fe (68 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi"><b>0/0</b><span>Over 1.5 de 70 % o más (ninguno llegó a 70 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi"><b>0/1</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES OPTIMISTAS 1/1 (no hubo GOL ÉLITE, GOLES PLATINO ni GOLES ESTÁNDAR). Sin fallos en Over 1.5: dimos Over 1.5 al 68 % y hubo 4 goles en los 90 minutos (Santa Fe campeón 4-3 en penales). Over 2.5 sin señal (40 %), aunque hubo 3 goles o más. Marcador exacto: 0/1 (dimos 1-1). Acumulado de la galería (45 jornadas publicadas): 32/33 GOL ÉLITE y 589/757 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -340,7 +336,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-16"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-17"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});
@@ -350,9 +346,9 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 # Día sin partidos de liga (fecha FIFA, etc.): no hay pronósticos; se quitan las secciones del día y queda la auditoría.
 if SINP:
     _av='''<section class="hero" aria-label="Hoy sin pronósticos"><img src="data:image/jpeg;base64,'''+FOTO+'''" alt="Presentadora de Gol Élite Pro"><div class="hero-b"><div class="hero-k">Hoy no hay pronósticos</div>
-<div class="src">Martes 15 de diciembre de 2026 · revisado a las 05:35 ECU</div>
-<h2>Martes sin ligas: hoy solo hay copas</h2>
-<p>Ninguna de las ligas que seguimos juega hoy: solo hay Copa del Rey y la final de ida de la Copa BetPlay, que el modelo Nova Gol no cubre porque usa tablas de liga de local y visitante. No inventamos números. Mañana miércoles 16 vuelve la Liga BetPlay con la final de vuelta. Mientras tanto, la última auditoría: el lunes 14 acertamos 5 de 5 en Over 1.5, con el partido del día Atalanta 3-0 Genoa (dimos Over 1.5 al 84 % · hubo 3 goles).</p>
+<div class="src">Jueves 17 de diciembre de 2026 · revisado a las 05:50 ECU</div>
+<h2>Jueves sin ligas: hoy solo hay copas</h2>
+<p>Ninguna de las ligas que seguimos juega hoy: solo hay Copa del Rey, Conference League y Carabao Cup, que el modelo Nova Gol no cubre porque usa tablas de liga de local y visitante. No inventamos números. Mañana viernes 18 vuelven la Serie A y la Bundesliga, y se juega la MLS Cup; el sábado 19, LaLiga y la Premier. Mientras tanto, la última auditoría: ayer miércoles 16 acertamos el partido del día, la final de la Liga BetPlay Bucaramanga 1-3 Santa Fe (dimos Over 1.5 al 68 % · hubo 4 goles).</p>
 <div class="src">+18 · Probabilidades estadísticas, no garantías · <a href="/galeria.html">Ver la galería de aciertos ↗</a></div></div></section>'''
     out=re.sub(r'<section class="hero".*?</section>',lambda m:_av,out,count=1,flags=re.S)
     for _sid in ('ranking','predicciones','destacados','llegan','partidos'):

@@ -20,12 +20,13 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
+ ("Sport-Flash · calendario del viernes 18 de diciembre (Serie A y Bundesliga)","https://www.sport-flash.com/sports/football/ch/calendar/2026-12-18"),
+ ("Squawka · partidos del fin de semana 18–21 de diciembre","https://www.squawka.com/pl/news/transmisje/mecze-w-weekend-19-21-grudnia-2026-transmisje/"),
+ ("MLSsoccer.com · guía de la MLS Cup 2026 (9:00 p.m. ET, BC Place)","https://www.mlssoccer.com/news/mls-cup-2026-your-guide-to-vancouver-whitecaps-vs-new-england-revolution"),
+ ("Sports Mole · previa Frosinone vs Lazio","https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"),
+ ("Khel Now · previa Bayern vs Werder Bremen","https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612"),
+ ("Sports Mole · previa Lecce vs Inter","https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"),
  ("Gol Caracol · minuto a minuto: Bucaramanga 1-3 Santa Fe (mié 16)","https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35"),
- ("Publimetro · Santa Fe campeón de la Liga BetPlay 2026-II (mié 16)","https://www.publimetro.co/deportes/2026/12/17/santa-fe-es-el-nuevo-campeon-del-fpc-infartante-final-ante-santa-fe-y-confirma-la-paternidad/"),
- ("Estrella Digital · Santa Fe remonta y gana en los penaltis (mié 16)","https://www.estrelladigital.es/deportes/santa-fe-campeon-colombia-remontada-bucaramanga-penaltis-estrella-11-liga-betplay-2026/20261217054000455282.html"),
- ("Sport-Flash · calendario del jueves 17 (Copa del Rey y Conference League)","https://www.sport-flash.com/sports/football/es/calendar/2026-12-17"),
- ("Líbero · partidos del jueves 17 de diciembre","https://libero.pe/futbol-internacional/2026/12/16/partidos-de-hoy-jueves-17-de-diciembre-en-vivo-programacion-horarios-donde-ver-futbol-gratis-625648"),
- ("RPP · partidos del jueves 17 (Copa del Rey)","https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-jueves-17-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-copa-del-rey-noticia-1723144"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -181,7 +182,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Hoy no juega ninguna de las ligas que seguimos: Serie A y Bundesliga vuelven mañana viernes 18 (también la MLS Cup); LaLiga y la Premier, el sábado 19; Ligue 1, en enero. Eredivisie y Liga Portugal tampoco juegan (Ajax, Twente y Braga están en la Conference League). Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile y Colombia ya terminaron su temporada.', 'Copas, fuera de nuestras tablas de liga de local y visitante: Copa del Rey (Real Ávila–Real Madrid, Granada–Athletic, Cádiz–Sporting, Andorra–Tenerife), UEFA Conference League (18 partidos, entre ellos Ajax–Getafe y Panathinaikos–Brighton) y Carabao Cup (Fleetwood–Everton).']
+SIN=['Hoy todos los partidos de liga revisados (Serie A, Bundesliga y la final de la MLS Cup) tienen datos verificados de local y visitante. LaLiga, la Premier y la Liga Portugal vuelven el sábado 19; Ligue 1, en enero. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile y Colombia ya terminaron su temporada.']
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -302,28 +303,28 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Jueves 17 de diciembre de 2026 · hoy sin pronósticos: no juega ninguna de las ligas que seguimos (solo Copa del Rey, Conference League y Carabao Cup) · revisado a las 05:50 (hora de Ecuador). Ayer, miércoles 16: acertamos el partido del día, Bucaramanga 1-3 Santa Fe (4 goles).</div>
+<div class="preview">Viernes 18 de diciembre de 2026 · 4 partidos con pronóstico (Serie A, Bundesliga y la final de la MLS Cup), los 4 con Over 1.5 de 80 % o más · sellado a las 05:29 (hora de Ecuador). Ayer jueves 17 no hubo partidos de liga; en la última jornada, el miércoles 16, acertamos el partido del día (Bucaramanga 1-3 Santa Fe, 4 goles).</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Jueves 17 de diciembre de 2026 · revisado 05:50 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Viernes 18 de diciembre de 2026 · sellado 05:29 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Miércoles 16: 1 de 1 con 2 goles o más. El partido del día, la final de vuelta de la Liga BetPlay, Atlético Bucaramanga 1-3 Santa Fe (dimos Over 1.5 al 68 % · hubo 4 goles), acertó; Santa Fe fue campeón en los penales. Lo decimos tal cual: era un pronóstico de menos de 70 % (GOLES OPTIMISTAS) · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos en la última jornada!</h2><p>Ayer jueves 17 no hubo partidos de liga. Miércoles 16: 1 de 1 con 2 goles o más. El partido del día, la final de vuelta de la Liga BetPlay, Atlético Bucaramanga 1-3 Santa Fe (dimos Over 1.5 al 68 % · hubo 4 goles), acertó; Santa Fe fue campeón en los penales. Lo decimos tal cual: era un pronóstico de menos de 70 % (GOLES OPTIMISTAS) · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del jueves</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del viernes</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Jueves 17 de diciembre de 2026 · sin pronósticos (sin partidos de liga), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Viernes 18 de diciembre de 2026 · sellado 05:29 ECU, solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: miércoles 16 de diciembre</h3><p class="legal">1 partido terminado (final de vuelta de la Liga BetPlay), con tres fuentes (Gol Caracol, Publimetro, Estrella Digital; ver fuentes al pie).</p>
+<section class="box" id="historial"><h3>Auditoría: miércoles 16 de diciembre</h3><p class="legal">Última jornada auditada (el jueves 17 no hubo partidos de liga ni pronósticos). 1 partido terminado (final de vuelta de la Liga BetPlay), con tres fuentes (Gol Caracol, Publimetro, Estrella Digital; ver fuentes al pie).</p>
 <div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Bucaramanga 1-3 Santa Fe (68 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi"><b>0/0</b><span>Over 1.5 de 70 % o más (ninguno llegó a 70 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi"><b>0/1</b><span>Marcadores exactos</span></div></div>
 <p class="legal">Por categoría: GOLES OPTIMISTAS 1/1 (no hubo GOL ÉLITE, GOLES PLATINO ni GOLES ESTÁNDAR). Sin fallos en Over 1.5: dimos Over 1.5 al 68 % y hubo 4 goles en los 90 minutos (Santa Fe campeón 4-3 en penales). Over 2.5 sin señal (40 %), aunque hubo 3 goles o más. Marcador exacto: 0/1 (dimos 1-1). Acumulado de la galería (45 jornadas publicadas): 32/33 GOL ÉLITE y 589/757 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
@@ -336,7 +337,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-17"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-18"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

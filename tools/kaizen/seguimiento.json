@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 05:27 ECU",
+ "actualizado": "2026-12-18 05:26 ECU",
  "nota": "Brier: menor es mejor. skill > 0: aporta frente a decir siempre la media. AUC: 0,5 = azar, 1 = perfecto. Metas Kaizen: skill > 0 y AUC Over 1.5 >= 0,60.",
  "total": {
   "over15": {

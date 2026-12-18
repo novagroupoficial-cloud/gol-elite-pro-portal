@@ -1,7 +1,11 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — jueves 17-dic-2026 (rutina diaria 05:2x ECU). SIN PARTIDOS DE LIGA hoy en las ligas que sigue el portal (ver data/2026-12-17/sin-pronosticos.json). SportyTrader no accesible desde la rutina. Calendario revisado: sport-flash (calendario del 17-dic: solo Copa del Rey y Conference League), Líbero y RPP (programación del jueves 17: 23 partidos, todos de copa o de la UEFA Conference League). Próximos: Serie A, Bundesliga y MLS Cup el viernes 18; LaLiga y Premier el sábado 19.
+P=[ # hora (Ecuador), liga, local, visita — viernes 18-dic-2026 (rutina diaria). SportyTrader no accesible desde la rutina. Calendario: sport-flash (calendario del 18-dic, CET), Squawka (hora polaca), footballwebpages (hora UK) y mlssoccer.com (MLS Cup 9:00 p.m. ET en BC Place). Hora ECU = CET - 6 = UK - 5 = ET.
+ ('12:30','ITA','Frosinone','Lazio'),
+ ('14:30','GER','Bayern Munich','Werder Bremen'),
+ ('14:45','ITA','Lecce','Inter'),
+ ('21:00','USA','Vancouver Whitecaps','New England Revolution'),  # final MLS Cup 2026 en BC Place (Vancouver local, mejor sembrado)
 ]
 out=[]
 for h,lg,a,b in P:

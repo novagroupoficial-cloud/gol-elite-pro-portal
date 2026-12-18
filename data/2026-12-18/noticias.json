@@ -1,0 +1,30 @@
+{
+ "fecha": "2026-12-18",
+ "nota": "Noticia de cada partido con Over 1.5 de 80 % o más (hechos de las previas citadas; texto propio). Recopiladas por la rutina diaria del 18-dic a partir de previas abiertas.",
+ "partidos": {
+  "Frosinone|Lazio": {
+   "titular": "La Lazio, líder invicta, visita al Frosinone",
+   "texto": "La Lazio es líder con 15 jornadas sin perder (12 victorias y 3 empates) y marcó en todas; viene de ganar el derbi 2-1 a la Roma. El Frosinone (6.º) hizo 2 goles o más en sus últimos 7 partidos de liga en casa y no podrá contar con Monterisi (sancionado). Raimondo lleva 8 goles y Noslin 7. Conclusión: el modelo Nova Gol espera 3,3 goles en total (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "Football Whispers / SoccerNews / Sports Mole",
+   "url": "https://footballwhispers.com/blog/frosinone-vs-lazio-prediction-18-12-2026/"
+  },
+  "Bayern Munich|Werder Bremen": {
+   "titular": "El Bayern quiere reaccionar tras caer en Hoffenheim",
+   "texto": "El Bayern (4.º) perdió 3-1 en Hoffenheim y cortó una racha de 27 partidos de liga sin perder; juega sin Kane ni Musiala (lesionados) ni Kimmich (sancionado). Ganó sus últimos 4 duelos ante el Werder por 15-0 en el global. El Werder no gana hace 3 partidos, pierde a Friedl por sanción y tiene en Füllkrug (11 goles) su referencia. Conclusión: el modelo Nova Gol espera 3,7 goles en total (Over 1.5 al 89 %, Over 2.5 al 71 %).",
+   "fuente": "Khel Now / SoccerNews",
+   "url": "https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612"
+  },
+  "Lecce|Inter": {
+   "titular": "El Inter llega con 3 goles o más en cuatro jornadas seguidas",
+   "texto": "El Inter (2.º, 34 puntos) marcó al menos 3 goles en sus últimos 4 partidos de liga, pero encajó 9 en los últimos 3 (4-4, 4-4 y 3-3); no tendrá a Calhanoglu, Zielinski ni Carlos Augusto. El Lecce (15.º, 13 puntos) perdió sus últimos 5 partidos de liga en casa, récord negativo del club. Conclusión: el modelo Nova Gol espera 3,4 goles en total (Over 1.5 al 86 %, Over 2.5 al 67 %).",
+   "fuente": "Football Whispers / SoccerNews / Sports Mole",
+   "url": "https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
+  },
+  "Vancouver Whitecaps|New England Revolution": {
+   "titular": "Final de la MLS Cup en BC Place",
+   "texto": "Vancouver (64 puntos, récord del club) llega con 7 victorias seguidas y Brian White suma 20 goles en liga y 3 en playoffs. New England eliminó a Philadelphia, Columbus y Charlotte; Carles Gil hizo 13 goles y 13 asistencias, y el Revolution está invicto en sus últimos 6 partidos ante Vancouver. Conclusión: el modelo Nova Gol espera 3,2 goles en total (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "MLSsoccer.com / Sports Mole",
+   "url": "https://www.mlssoccer.com/news/mls-cup-2026-your-guide-to-vancouver-whitecaps-vs-new-england-revolution"
+  }
+ }
+}

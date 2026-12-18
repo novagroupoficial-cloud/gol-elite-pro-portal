@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-17",
- "actualizado": "2026-12-17 05:28 ECU (UTC-5)",
+ "fecha": "2026-12-18",
+ "actualizado": "2026-12-18 05:37 ECU (UTC-5)",
  "zona_horaria": "America/Guayaquil (UTC-5)",
  "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
- "fuente_sellada": "data/2026-12-17/pronosticos.json",
+ "fuente_sellada": "data/2026-12-18/pronosticos.json",
  "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
  "orden": "de mayor a menor Over 1.5",
  "resumen_del_dia": {
   "terminados": 0,
-  "total": 0,
+  "total": 4,
   "over15_70": [
    0,
    0
@@ -19,7 +19,217 @@
   ],
   "marcadores_exactos": 0
  },
- "rango_80_90": [],
- "todos": [],
+ "rango_80_90": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "14:30",
+   "liga": "Bundesliga",
+   "local": "Bayern Munich",
+   "visitante": "Werder Bremen",
+   "over15": 88.9,
+   "over25": 71.3,
+   "marcador": "2-1",
+   "goles_esperados": 3.7,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 6,
+    "gf": 22,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 8,
+    "gc": 12
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "14:45",
+   "liga": "Serie A",
+   "local": "Lecce",
+   "visitante": "Inter",
+   "over15": 86.4,
+   "over25": 66.7,
+   "marcador": "1-1",
+   "goles_esperados": 3.4,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 7,
+    "gf": 6,
+    "gc": 15
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 17,
+    "gc": 14
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "12:30",
+   "liga": "Serie A",
+   "local": "Frosinone",
+   "visitante": "Lazio",
+   "over15": 84.4,
+   "over25": 63.1,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 23,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 17,
+    "gc": 5
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "21:00",
+   "liga": "MLS",
+   "local": "Vancouver Whitecaps",
+   "visitante": "New England Revolution",
+   "over15": 84.0,
+   "over25": 62.5,
+   "marcador": "1-1",
+   "goles_esperados": 3.2,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 19,
+    "gf": 50,
+    "gc": 18
+   },
+   "fuera_visitante": {
+    "pj": 17,
+    "gf": 24,
+    "gc": 27
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "14:30",
+   "liga": "Bundesliga",
+   "local": "Bayern Munich",
+   "visitante": "Werder Bremen",
+   "over15": 88.9,
+   "over25": 71.3,
+   "marcador": "2-1",
+   "goles_esperados": 3.7,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 6,
+    "gf": 22,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 8,
+    "gc": 12
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "14:45",
+   "liga": "Serie A",
+   "local": "Lecce",
+   "visitante": "Inter",
+   "over15": 86.4,
+   "over25": 66.7,
+   "marcador": "1-1",
+   "goles_esperados": 3.4,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 7,
+    "gf": 6,
+    "gc": 15
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 17,
+    "gc": 14
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "12:30",
+   "liga": "Serie A",
+   "local": "Frosinone",
+   "visitante": "Lazio",
+   "over15": 84.4,
+   "over25": 63.1,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 23,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 17,
+    "gc": 5
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "21:00",
+   "liga": "MLS",
+   "local": "Vancouver Whitecaps",
+   "visitante": "New England Revolution",
+   "over15": 84.0,
+   "over25": 62.5,
+   "marcador": "1-1",
+   "goles_esperados": 3.2,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 19,
+    "gf": 50,
+    "gc": 18
+   },
+   "fuera_visitante": {
+    "pj": 17,
+    "gf": 24,
+    "gc": 27
+   },
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
  "sin_pronostico": []
 }

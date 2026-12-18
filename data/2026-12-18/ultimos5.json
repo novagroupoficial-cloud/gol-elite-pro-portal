@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-18",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Las previas leídas listan los últimos 5 de liga con marcador pero sin fecha (fecha: \"sin dato\"); en Bayern–Werder solo la racha V/E/D. Cuotas Over/Under 2.5 de bet365 tal como las muestra FootballPredictions.com (fraccionarias pasadas a decimal). MLS: Sports Mole muestra 6 marcadores de playoffs sin fecha ni localía fiables.",
+ "partidos": {
+  "Frosinone|Lazio": {
+   "local": [
+    {
+     "fecha": "sin dato",
+     "rival": "Udinese",
+     "condicion": "fuera",
+     "marcador": "3-2 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Inter",
+     "condicion": "casa",
+     "marcador": "4-4"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Parma",
+     "condicion": "casa",
+     "marcador": "3-0 según SoccerNews (Sports Mole dice 0-0; la forma LLWDW de FP y FW cuadra con la victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "AC Milan",
+     "condicion": "fuera",
+     "marcador": "5-1 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Cagliari",
+     "condicion": "fuera",
+     "marcador": "1-0 (derrota)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Roma",
+     "condicion": "casa",
+     "marcador": "2-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Atalanta",
+     "condicion": "casa",
+     "marcador": "2-2"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Torino",
+     "condicion": "fuera",
+     "marcador": "2-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Lecce",
+     "condicion": "casa",
+     "marcador": "3-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Napoli",
+     "condicion": "fuera",
+     "marcador": "1-1"
+    }
+   ],
+   "orden": "del más reciente al más antiguo",
+   "fuente": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
+   "cuota_over25": 1.33,
+   "cuota_under25": 3.4,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/frosinone-vs-lazio-prediction-18-12-2026/"
+  },
+  "Bayern Munich|Werder Bremen": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "forma_local": "LLWDL (OddsCalendar, todas las competiciones; otras previas dan rachas distintas)",
+   "forma_visita": "LLDWL (OddsCalendar)",
+   "nota_forma": "Ninguna previa lista los últimos 5 con fecha y marcador. Parciales (SoccerNews): Bayern perdió 3-1 en Hoffenheim y ganó 6-1 a Hertha en la Copa; Werder perdió 0-3 con Leverkusen en casa, 2-1 en Frankfurt, empató 3-3 con Gladbach y ganó 4-0 al Hamburgo.",
+   "fuente": "https://www.oddscalendar.com/football/germany/bundesliga/bayern-munchen-vs-werder-bremen/1575257",
+   "fuente_parcial": "https://www.soccernews.com/prediction-bayern-munich-vs-werder-bremen/410124/",
+   "cuota_over25": 1.3,
+   "cuota_under25": 3.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/bayern-munich-vs-werder-bremen-prediction-18-12-2026/"
+  },
+  "Lecce|Inter": {
+   "local": [
+    {
+     "fecha": "sin dato",
+     "rival": "Sassuolo",
+     "condicion": "casa",
+     "marcador": "0-1 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Napoli",
+     "condicion": "fuera",
+     "marcador": "1-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Atalanta",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Lazio",
+     "condicion": "fuera",
+     "marcador": "0-3 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Torino",
+     "condicion": "fuera",
+     "marcador": "1-1"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Torino",
+     "condicion": "casa",
+     "marcador": "3-3"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Frosinone",
+     "condicion": "fuera",
+     "marcador": "4-4"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Genoa",
+     "condicion": "casa",
+     "marcador": "4-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Atalanta",
+     "condicion": "fuera",
+     "marcador": "4-4"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Como",
+     "condicion": "casa",
+     "marcador": "2-0 (victoria)"
+    }
+   ],
+   "orden": "del más reciente al más antiguo",
+   "fuente": "https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html",
+   "cuota_over25": 1.4,
+   "cuota_under25": 3.0,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/lecce-vs-inter-prediction-18-12-2026/"
+  },
+  "Vancouver Whitecaps|New England Revolution": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "nota_forma": "Sports Mole lista marcadores de playoffs sin fecha ni localía fiable. Confirmados en otras fuentes: Vancouver 4-2 San Jose (6-dic) y 2-0 St. Louis (12-dic); New England 2-1 Columbus (5-dic) y 2-0 Charlotte (12-dic).",
+   "fuente": "https://www.sportsmole.co.uk/football/vancouver-whitecaps/preview/vancouver-vs-new-england-prediction-team-news-lineups_611266.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  }
+ }
+}

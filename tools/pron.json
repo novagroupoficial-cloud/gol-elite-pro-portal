@@ -1,1 +1,131 @@
-[]
+[
+ {
+  "hora": "12:30",
+  "liga": "ITA",
+  "local": "Frosinone",
+  "visita": "Lazio",
+  "casa": [
+   8,
+   23,
+   10
+  ],
+  "fuera": [
+   7,
+   17,
+   5
+  ],
+  "HG": 1.69,
+  "AG": 1.38,
+  "lambda_local": 1.63,
+  "lambda_visita": 1.63,
+  "goles_esperados": 3.3,
+  "over15": 84.4,
+  "over25": 63.1,
+  "under25": 36.9,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com (calendario 18-dic, CET) + Squawka + footballpredictions.com (hora UK); SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas; ITA tras la jornada 15, GER tras la jornada 13, MLS con playoffs hasta las finales de conferencia del 12-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "14:30",
+  "liga": "GER",
+  "local": "Bayern Munich",
+  "visita": "Werder Bremen",
+  "casa": [
+   6,
+   22,
+   5
+  ],
+  "fuera": [
+   6,
+   8,
+   12
+  ],
+  "HG": 2.08,
+  "AG": 1.42,
+  "lambda_local": 2.48,
+  "lambda_visita": 1.21,
+  "goles_esperados": 3.7,
+  "over15": 88.9,
+  "over25": 71.3,
+  "under25": 28.7,
+  "marcador": "2-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "moderada",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com (calendario 18-dic, CET) + Squawka + oddscalendar.com (20:30 CET); SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas; ITA tras la jornada 15, GER tras la jornada 13, MLS con playoffs hasta las finales de conferencia del 12-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "14:45",
+  "liga": "ITA",
+  "local": "Lecce",
+  "visita": "Inter",
+  "casa": [
+   7,
+   6,
+   15
+  ],
+  "fuera": [
+   7,
+   17,
+   14
+  ],
+  "HG": 1.69,
+  "AG": 1.38,
+  "lambda_local": 1.48,
+  "lambda_visita": 1.95,
+  "goles_esperados": 3.4,
+  "over15": 86.4,
+  "over25": 66.7,
+  "under25": 33.3,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "moderada",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com (calendario 18-dic, CET) + Squawka + footballpredictions.com (hora UK); SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas; ITA tras la jornada 15, GER tras la jornada 13, MLS con playoffs hasta las finales de conferencia del 12-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "21:00",
+  "liga": "USA",
+  "local": "Vancouver Whitecaps",
+  "visita": "New England Revolution",
+  "casa": [
+   19,
+   50,
+   18
+  ],
+  "fuera": [
+   17,
+   24,
+   27
+  ],
+  "HG": 1.85,
+  "AG": 1.4,
+  "lambda_local": 2.02,
+  "lambda_visita": 1.2,
+  "goles_esperados": 3.2,
+  "over15": 84.0,
+  "over25": 62.5,
+  "under25": 37.5,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+  "fuente_calendario": "mlssoccer.com (MLS Cup 2026: vie 18-dic 9:00 p.m. ET, BC Place) + revolutionsoccer.net + si.com; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas; ITA tras la jornada 15, GER tras la jornada 13, MLS con playoffs hasta las finales de conferencia del 12-dic) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública",
+  "nota": "Final de la MLS Cup 2026 a partido único en BC Place (Vancouver local por ser el mejor sembrado). Si hay prórroga, el pronóstico se audita con el marcador de los 90 minutos."
+ }
+]

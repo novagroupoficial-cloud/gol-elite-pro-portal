@@ -2159,3 +2159,24 @@ LINK={}; PRED=[]; DEST=[]; LLEGAN={}
 ACIERTOS=[
  ('Bucaramanga vs Santa Fe', '1-3', '68 % · partido del día · mié 16', 'Gol Caracol', 'https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35'),
 ]
+
+# ---- Viernes 18-dic-2026 (rutina diaria, sellado 05:29 ECU): 4 partidos de liga (Serie A jornada 16, Bundesliga jornada 14 y la final de la MLS Cup).
+# Los 4 tienen Over 1.5 de 80 % o más. Aciertos de la portada: miércoles 16 (última jornada con pronósticos; el jueves 17 no hubo partidos de liga).
+LINK={
+ 'Frosinone|Lazio':('Frosinone vs Lazio: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html'),
+ 'Bayern Munich|Werder Bremen':('Bayern Múnich vs Werder Bremen: previa, bajas y alineaciones de la jornada 14','Khel Now','https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612'),
+ 'Lecce|Inter':('Lecce vs Inter: previa, novedades y alineaciones probables','Sports Mole','https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html'),
+ 'Vancouver Whitecaps|New England Revolution':('MLS Cup 2026: la guía de Vancouver Whitecaps vs New England Revolution','MLSsoccer.com','https://www.mlssoccer.com/news/mls-cup-2026-your-guide-to-vancouver-whitecaps-vs-new-england-revolution'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Vancouver Whitecaps|New England Revolution','Frosinone|Lazio','Lecce|Inter']
+COL.update({'Vancouver Whitecaps':'#f4f4f4','New England Revolution':'#0a2240'})
+ACIERTOS=[
+ ('Bucaramanga vs Santa Fe', '1-3', '68 % · partido del día · mié 16', 'Gol Caracol', 'https://www.noticiascaracol.com/golcaracol/futbol-colombiano/bucaramanga-vs-santa-fe-en-vivo-minuto-a-minuto-de-la-final-de-la-liga-betplay-ii-2026-so35'),
+]
+LLEGAN={
+ 'Bayern Munich|Werder Bremen': ['El Bayern (4.º) perdió 3-1 en Hoffenheim y cortó una racha de 27 partidos de liga sin perder', 'Ganó sus últimos 4 duelos ante el Werder por 15-0 en el global; sin Kane ni Musiala (lesionados) ni Kimmich (sancionado)', 'El Werder no gana hace 3 partidos, pierde a Friedl por sanción y Füllkrug lleva 11 goles', 'Fuentes: Khel Now y SoccerNews'],
+ 'Lecce|Inter': ['El Inter (2.º, 34 puntos) marcó 3 goles o más en sus últimos 4 partidos de liga', 'Pero encajó 9 en los últimos 3 (4-4, 4-4 y 3-3); sin Calhanoglu, Zielinski ni Carlos Augusto', 'El Lecce (15.º, 13 puntos) perdió sus últimos 5 partidos de liga en casa, récord negativo del club', 'Fuentes: Football Whispers, SoccerNews y Sports Mole'],
+ 'Frosinone|Lazio': ['La Lazio es líder invicta: 12 victorias y 3 empates en 15 jornadas, y marcó en todas', 'El Frosinone (6.º) hizo 2 goles o más en sus últimos 7 partidos de liga en casa', 'Raimondo lleva 8 goles; Noslin, 7. Monterisi (Frosinone) está sancionado', 'Fuentes: Football Whispers, SoccerNews y Sports Mole'],
+ 'Vancouver Whitecaps|New England Revolution': ['Vancouver llega con 7 victorias seguidas, récord del club, y 64 puntos en la temporada regular', 'Brian White: 20 goles en liga y 3 en playoffs; Carles Gil (New England): 13 goles y 13 asistencias', 'New England está invicto en sus últimos 6 partidos ante Vancouver', 'Fuentes: MLSsoccer.com y Sports Mole'],
+}

@@ -2180,3 +2180,43 @@ LLEGAN={
  'Frosinone|Lazio': ['La Lazio es líder invicta: 12 victorias y 3 empates en 15 jornadas, y marcó en todas', 'El Frosinone (6.º) hizo 2 goles o más en sus últimos 7 partidos de liga en casa', 'Raimondo lleva 8 goles; Noslin, 7. Monterisi (Frosinone) está sancionado', 'Fuentes: Football Whispers, SoccerNews y Sports Mole'],
  'Vancouver Whitecaps|New England Revolution': ['Vancouver llega con 7 victorias seguidas, récord del club, y 64 puntos en la temporada regular', 'Brian White: 20 goles en liga y 3 en playoffs; Carles Gil (New England): 13 goles y 13 asistencias', 'New England está invicto en sus últimos 6 partidos ante Vancouver', 'Fuentes: MLSsoccer.com y Sports Mole'],
 }
+
+# ---- Sábado 19-dic-2026 (rutina diaria, sellado 05:28 ECU): 20 partidos de liga (Premier, LaLiga, Serie A, Bundesliga y Eredivisie).
+# 13 con Over 1.5 de 80 % o más. Liga Portugal sin pronóstico (PJ por verificar). Aciertos de la portada: viernes 18.
+LINK={
+ 'Brentford|Newcastle':('Brentford vs Newcastle: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html'),
+ 'Sevilla|Racing de Santander':('Sevilla vs Racing de Santander: previa, novedades y alineaciones probables','Sports Mole','https://sportsmole.co.uk/football/sevilla/preview/sevilla-vs-racing-prediction-team-news-lineups_611385.html'),
+ 'Sassuolo|Parma':('Sassuolo vs Parma: previa del derbi emiliano, novedades y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html'),
+ 'Augsburg|Paderborn':('Augsburg vs Paderborn: previa, cuotas y alineaciones probables','FootballPredictions.com','https://footballpredictions.com/footballpredictions/bundesligapredictions/augsburg-vs-paderborn-prediction-19-12-2026/'),
+ 'Bayer Leverkusen|Eintracht Frankfurt':('Leverkusen vs Eintracht Frankfurt: previa, novedades y alineaciones probables','Sports Mole','https://sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html'),
+ 'Elversberg|Hamburger SV':('Elversberg vs Hamburgo: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/elversberg/preview/elversberg-vs-hamburger-sv-prediction-team-news-lineups_611372.html'),
+ 'Mainz|FC Koln':('Mainz vs Colonia: previa, cuotas y alineaciones probables','FootballPredictions.com','https://footballpredictions.com/footballpredictions/bundesligapredictions/mainz-vs-koln-prediction-19-12-2026/'),
+ 'Bournemouth|Coventry City':('Bournemouth vs Coventry City: previa y alineaciones probables','Squawka','https://www.squawka.com/ca/news/premier-league/match-preview-bournemouth-vs-coventry-city-19-12-26-premier-league/'),
+ 'Leeds United|Fulham':('Leeds United vs Fulham: previa, novedades y alineaciones probables','Sports Mole','https://sportsmole.co.uk/football/leeds-united/preview/leeds-vs-fulham-prediction-team-news-lineups_611335.html'),
+ 'Manchester City|Hull City':('Manchester City vs Hull City: previa, novedades y alineaciones probables','Sports Mole','https://sportsmole.co.uk/football/man-city/preview/man-city-vs-hull-city-prediction-team-news-lineups_611331.html'),
+ 'Valencia|Espanyol':('Valencia vs Espanyol: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-espanyol-prediction-team-news-lineups_611406.html'),
+ 'Excelsior|AZ':('Excelsior vs AZ: previa, cuotas y alineaciones probables','Sportsgambler','https://www.sportsgambler.com/betting-tips/football/excelsior-vs-az-alkmaar-prediction-lineups-odds-2026-12-19/'),
+ 'AC Milan|Como':('Milan vs Como: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html'),
+ 'Liverpool|Tottenham':('Liverpool vs Tottenham: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html'),
+ 'Osasuna|Villarreal':('Osasuna vs Villarreal: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html'),
+ 'RB Leipzig|Borussia Dortmund':('RB Leipzig vs Dortmund: previa y pronóstico de la jornada 14','Tips.GG','https://tips.gg/article/rb-leipzig-vs-borussia-dortmund-19-12-2026/'),
+ 'Fortuna Sittard|Sparta Rotterdam':('Fortuna Sittard vs Sparta Rotterdam: previa, cuotas y alineaciones','FootballPredictions.com','https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/sittard-vs-sparta-rotterdam-prediction-19-12-2026/'),
+ 'Roma|Juventus':('Roma vs Juventus: previa, novedades y alineaciones probables','Sports Mole','https://sportsmole.co.uk/football/roma/preview/roma-vs-juventus-prediction-team-news-lineups_611389.html'),
+ 'Barcelona|Real Sociedad':('Barcelona vs Real Sociedad: previa, novedades y alineaciones probables','Sports Mole','https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html'),
+ 'FC Utrecht|Heerenveen':('Utrecht vs Heerenveen: previa, cuotas y alineaciones probables','FootballPredictions.com','https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-heerenveen-prediction-19-12-2026/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Liverpool|Tottenham','Roma|Juventus','Barcelona|Real Sociedad','RB Leipzig|Borussia Dortmund']
+ACIERTOS=[
+ ('Frosinone vs Lazio', '2-6', '84 % · vie 18', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone'),
+ ('Lecce vs Inter', '1-5', '86 % · vie 18', 'VAVEL', 'https://www.vavel.com/en-us/soccer/2026/12/18/1284302-us-lecce-vs-inter-milan-live-latest-score-goals-and-serie-a-updates.html'),
+ ('Bayern Múnich vs Werder Bremen', '2-0', '89 % · partido del día · vie 18', 'ESPN', 'https://www.espn.com/soccer/report/_/gameId/401884700'),
+]
+LLEGAN={
+ 'FC Utrecht|Heerenveen': ['El Heerenveen es 3.º con 33 puntos y ganó sus últimos 9 partidos de liga (el último, 3-0 al Go Ahead Eagles)', 'El Utrecht es 13.º con 18 puntos y recibió 44 goles en 16 partidos (2,75 por partido)', 'Utrecht sin Jensen, Jonathans ni Ohio; en el Heerenveen son duda Meerveld y Willemsen', 'Fuente: FootballPredictions.com'],
+ 'Barcelona|Real Sociedad': ['El Barcelona es líder con 48 puntos (16 victorias en 17 jornadas) y llega con 11 victorias seguidas en todas las competiciones', 'En el Camp Nou suma 24 de 27 puntos; la última jornada ganó 6-0 en Málaga', 'La Real Sociedad (6.ª) perdió 5 de sus 8 partidos fuera; Oskarsson lleva 8 goles', 'Fuentes: Sports Mole y FootballPredictions.com'],
+ 'Bayer Leverkusen|Eintracht Frankfurt': ['El Leverkusen es 2.º con 28 puntos, a dos del Dortmund, y ganó sus últimos 5 partidos de liga', 'Tiene el 2.º mejor ataque (32 goles), pero ya recibió 19', 'El Frankfurt (6.º) no gana en sus últimas 5 visitas de liga; Koch y Höjlund están lesionados', 'Fuentes: Sports Mole y FootballPredictions.com'],
+ 'Elversberg|Hamburger SV': ['El Elversberg (8.º) viene de ganar 4-1 en Paderborn y 5-2 al Stuttgart; ganó 4 de sus 6 partidos en casa', 'Pero ya recibió 27 goles, el registro más alto de los 11 primeros', 'El Hamburgo (14.º) perdió 3-1 con el Schalke y 3 de sus últimas 4 salidas', 'Fuentes: Sports Mole y Sportsgambler'],
+ 'Excelsior|AZ': ['El Excelsior (8.º, 20 puntos) encadena 3 victorias de liga, la última 2-0 en Zwolle', 'El AZ (5.º, 27 puntos) perdió sus dos últimos partidos: 0-1 con el NEC y 1-2 con el PSV', 'Al AZ le faltan Hornkamp, Oufkir, Resink, Schouten y Smit; Meerdink lleva 7 goles', 'Fuentes: FootballPredictions.com y Sportsgambler'],
+ 'Fortuna Sittard|Sparta Rotterdam': ['El Sparta (15.º, 13 puntos) recibe 2,5 goles por partido de visita y perdió 3-0 con el NEC', 'El Fortuna Sittard (7.º, 24 puntos) no gana hace 3 jornadas', 'Sittard sin Bayram, Brittijn, Romeny ni Zand (sancionado); Sparta sin Brouwer ni Quintero', 'Fuente: FootballPredictions.com'],
+}

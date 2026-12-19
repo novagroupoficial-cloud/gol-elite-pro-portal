@@ -1181,6 +1181,17 @@ for _lg,_a,_ga,_gb,_b in JUE17:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# SAB19 (rutina 19-dic-2026): partidos de liga del viernes 18-dic (los 4 pronosticados; ver data/2026-12-18/auditoria.json). USA: final MLS Cup a 90' (mismo criterio que DOM13).
+SAB19=[
+ ('ITA','Frosinone',2,6,'Lazio'),  # 2026-12-18 https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone · https://www.legaseriea.it/serie-a/news/frosinone-lazio-2026-2027-2-6-cronaca-risultato-gol
+ ('GER','Bayern Munich',2,0,'Werder Bremen'),  # 2026-12-18 https://www.espn.com/soccer/report/_/gameId/401884700
+ ('ITA','Lecce',1,5,'Inter'),  # 2026-12-18 https://www.vavel.com/en-us/soccer/2026/12/18/1284302-us-lecce-vs-inter-milan-live-latest-score-goals-and-serie-a-updates.html
+ ('USA','Vancouver Whitecaps',1,0,'New England Revolution'),  # 2026-12-18 https://abcnews.com/Sports/wireStory/laborda-scores-whitecaps-defeat-revolution-1-0-mls-139055842
+]
+for _lg,_a,_ga,_gb,_b in SAB19:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

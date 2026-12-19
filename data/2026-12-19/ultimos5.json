@@ -1,0 +1,722 @@
+{
+ "fecha": "2026-12-19",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Marcadores con el equipo de casa primero cuando la fuente lo permite; donde la fuente es ambigua se anota. Cuotas Over/Under 2.5 tal como las muestran las páginas (fraccionarias/americanas pasadas a decimal). Lo que no aparece en las fuentes queda como 'sin dato'.",
+ "partidos": {
+  "FC Utrecht|Heerenveen": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "nota": "La previa solo da la forma (Utrecht LLWLW, Heerenveen WWWWW, orden sin indicar) y resultados sueltos: Utrecht 1-0 Fortuna Sittard; Heerenveen 3-0 Go Ahead Eagles y 9 victorias seguidas en liga.",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-heerenveen-prediction-19-12-2026/",
+   "cuota_over25": 1.48,
+   "cuota_under25": 2.6,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-heerenveen-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Barcelona|Real Sociedad": {
+   "local": [
+    {
+     "fecha": "sin dato",
+     "rival": "Málaga",
+     "condicion": "fuera",
+     "marcador": "0-6 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Celta de Vigo",
+     "condicion": "casa",
+     "marcador": "4-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Atlético de Madrid",
+     "condicion": "casa",
+     "marcador": "2-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Deportivo La Coruña",
+     "condicion": "fuera",
+     "marcador": "1-5 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Villarreal",
+     "condicion": "casa",
+     "marcador": "3-2 (victoria)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Getafe",
+     "condicion": "casa",
+     "marcador": "2-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Villarreal",
+     "condicion": "fuera",
+     "marcador": "3-1 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Real Madrid",
+     "condicion": "casa",
+     "marcador": "0-4 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Sevilla",
+     "condicion": "casa",
+     "marcador": "2-4 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Racing de Santander",
+     "condicion": "fuera",
+     "marcador": "3-2 (derrota)"
+    }
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html",
+   "cuota_over25": 1.14,
+   "cuota_under25": 5.5,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/barcelona-vs-real-sociedad-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Bayer Leverkusen|Eintracht Frankfurt": {
+   "local": [
+    {
+     "fecha": "2026-12-13",
+     "rival": "Werder Bremen",
+     "condicion": "fuera",
+     "marcador": "0-3 (victoria)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Borussia Mönchengladbach",
+     "condicion": "sin dato",
+     "marcador": "2-2"
+    }
+   ],
+   "nota": "Solo resultados sueltos: Leverkusen forma WWWWW (5 victorias seguidas), Frankfurt forma DWDWD.",
+   "fuente": "https://sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+   "cuota_over25": 1.22,
+   "cuota_under25": 4.33,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/bayer-leverkusen-vs-frankfurt-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Elversberg|Hamburger SV": {
+   "local": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "Paderborn",
+     "condicion": "fuera",
+     "marcador": "1-4 (victoria)"
+    },
+    {
+     "fecha": "2026-12-06",
+     "rival": "VfB Stuttgart",
+     "condicion": "casa",
+     "marcador": "5-2 (victoria)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "FC Köln",
+     "condicion": "fuera",
+     "marcador": "5-0 (derrota)"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Freiburg",
+     "condicion": "casa",
+     "marcador": "0-1 (derrota)"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Borussia Dortmund",
+     "condicion": "fuera",
+     "marcador": "2-1 (derrota)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-11",
+     "rival": "Schalke 04",
+     "condicion": "casa",
+     "marcador": "1-3 (derrota)"
+    },
+    {
+     "fecha": "2026-12-05",
+     "rival": "Union Berlin",
+     "condicion": "fuera",
+     "marcador": "1-2 (victoria)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Bayern Múnich",
+     "condicion": "casa",
+     "marcador": "0-0"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Werder Bremen",
+     "condicion": "fuera",
+     "marcador": "4-0 (derrota)"
+    },
+    {
+     "fecha": "2026-11-06",
+     "rival": "Borussia Mönchengladbach",
+     "condicion": "casa",
+     "marcador": "3-1 (victoria)"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/elversberg-vs-hamburger-sv-prediction-lineups-odds-2026-12-19/",
+   "cuota_over25": 1.5,
+   "cuota_under25": 2.5,
+   "casa": "BetMGM",
+   "url_cuotas": "https://www.sportsgambler.com/betting-tips/football/elversberg-vs-hamburger-sv-prediction-lineups-odds-2026-12-19/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Excelsior|AZ": {
+   "local": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "PEC Zwolle",
+     "condicion": "fuera",
+     "marcador": "0-2 (victoria)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Telstar",
+     "condicion": "casa",
+     "marcador": "1-0 (victoria)"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Feyenoord",
+     "condicion": "fuera",
+     "marcador": "2-3 (victoria)"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Go Ahead Eagles",
+     "condicion": "casa",
+     "marcador": "0-1 (derrota)"
+    },
+    {
+     "fecha": "2026-11-01",
+     "rival": "Twente",
+     "condicion": "casa",
+     "marcador": "0-9 (derrota, así figura en la fuente)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-13",
+     "rival": "NEC",
+     "condicion": "casa",
+     "marcador": "0-1 (derrota)"
+    },
+    {
+     "fecha": "2026-12-05",
+     "rival": "PSV",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "PEC Zwolle",
+     "condicion": "fuera",
+     "marcador": "1-1"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Sparta Rotterdam",
+     "condicion": "fuera",
+     "marcador": "5-1 (victoria según la fuente; el orden del marcador no cuadra)"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Groningen",
+     "condicion": "casa",
+     "marcador": "4-3 (victoria)"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/excelsior-vs-az-alkmaar-prediction-lineups-odds-2026-12-19/",
+   "cuota_over25": 1.53,
+   "cuota_under25": 2.4,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/excelsior-vs-az-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Fortuna Sittard|Sparta Rotterdam": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "nota": "Las fuentes solo dan cadenas de forma contradictorias (Sittard DWLDL / LDLWD; Sparta WLLDL / LDLLW) sin marcadores.",
+   "fuente": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/sittard-vs-sparta-rotterdam-prediction-19-12-2026/",
+   "cuota_over25": 1.6,
+   "cuota_under25": 2.3,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/sittard-vs-sparta-rotterdam-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "AC Milan|Como": {
+   "local": [
+    {
+     "fecha": "sin dato",
+     "rival": "Napoli",
+     "condicion": "fuera",
+     "marcador": "1-1"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Parma",
+     "condicion": "casa",
+     "marcador": "1-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Cagliari",
+     "condicion": "fuera",
+     "marcador": "0-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Frosinone",
+     "condicion": "casa",
+     "marcador": "5-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Genoa",
+     "condicion": "fuera",
+     "marcador": "1-2 (victoria)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Bologna",
+     "condicion": "casa",
+     "marcador": "2-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Monza",
+     "condicion": "fuera",
+     "marcador": "2-0 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Juventus",
+     "condicion": "casa",
+     "marcador": "3-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Cagliari",
+     "condicion": "casa",
+     "marcador": "2-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Inter",
+     "condicion": "fuera",
+     "marcador": "2-0 (derrota)"
+    }
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Sevilla|Racing de Santander": {
+   "local": [
+    {
+     "fecha": "2026-12-11",
+     "rival": "Elche",
+     "condicion": "fuera",
+     "marcador": "0-0"
+    },
+    {
+     "fecha": "2026-12-07",
+     "rival": "Málaga",
+     "condicion": "casa",
+     "marcador": "6-1 (victoria)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "Real Sociedad",
+     "condicion": "fuera",
+     "marcador": "2-4 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Real Betis",
+     "condicion": "casa",
+     "marcador": "1-1"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Alavés",
+     "condicion": "casa",
+     "marcador": "0-0"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "Real Betis",
+     "condicion": "fuera",
+     "marcador": "1-1"
+    },
+    {
+     "fecha": "2026-12-05",
+     "rival": "Deportivo La Coruña",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    },
+    {
+     "fecha": "2026-11-27",
+     "rival": "Levante",
+     "condicion": "fuera",
+     "marcador": "1-3 (victoria)"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Real Sociedad",
+     "condicion": "casa",
+     "marcador": "3-2 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Málaga",
+     "condicion": "fuera",
+     "marcador": "1-2 (victoria)"
+    }
+   ],
+   "fuente": "https://sportsmole.co.uk/football/sevilla/preview/sevilla-vs-racing-prediction-team-news-lineups_611385.html (fechas: https://www.foxsports.com/soccer/la-liga-sevilla-vs-racing-sant-dec-20-2026-game-boxscore-909119)",
+   "cuota_over25": 1.44,
+   "cuota_under25": 2.75,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/sevilla-vs-racing-santander-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "RB Leipzig|Borussia Dortmund": {
+   "local": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "FC Köln",
+     "condicion": "fuera",
+     "marcador": "4-1 (derrota)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "Augsburg",
+     "condicion": "casa",
+     "marcador": "4-2 (victoria)"
+    }
+   ],
+   "nota": "Solo el último resultado de cada uno; el resto sin dato completo.",
+   "fuente": "https://tips.gg/article/rb-leipzig-vs-borussia-dortmund-19-12-2026/",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Mainz|FC Koln": {
+   "local": [
+    {
+     "fecha": "2026-12-13",
+     "rival": "Freiburg",
+     "condicion": "casa",
+     "marcador": "1-4 (derrota)"
+    },
+    {
+     "fecha": "2026-12-05",
+     "rival": "RB Leipzig",
+     "condicion": "fuera",
+     "marcador": "1-3 (victoria)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Union Berlin",
+     "condicion": "casa",
+     "marcador": "2-1 (victoria)"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Augsburg",
+     "condicion": "fuera",
+     "marcador": "3-1 (derrota)"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Bayern Múnich",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "RB Leipzig",
+     "condicion": "casa",
+     "marcador": "4-1 (victoria)"
+    },
+    {
+     "fecha": "2026-12-05",
+     "rival": "Augsburg",
+     "condicion": "fuera",
+     "marcador": "2-0 (derrota)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Elversberg",
+     "condicion": "casa",
+     "marcador": "5-0 (victoria)"
+    },
+    {
+     "fecha": "2026-11-20",
+     "rival": "Bayern Múnich",
+     "condicion": "fuera",
+     "marcador": "1-1"
+    },
+    {
+     "fecha": "2026-11-08",
+     "rival": "Bayer Leverkusen",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/mainz-vs-fc-koln-prediction-lineups-odds-2026-12-19/",
+   "cuota_over25": 1.57,
+   "cuota_under25": 2.38,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/mainz-vs-koln-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Roma|Juventus": {
+   "local": [
+    {
+     "fecha": "sin dato",
+     "rival": "Lazio",
+     "condicion": "fuera",
+     "marcador": "2-1 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Bologna",
+     "condicion": "fuera",
+     "marcador": "1-0 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Monza",
+     "condicion": "casa",
+     "marcador": "4-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Parma",
+     "condicion": "fuera",
+     "marcador": "1-5 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Sassuolo",
+     "condicion": "casa",
+     "marcador": "3-0 (victoria)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Monza",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Udinese",
+     "condicion": "casa",
+     "marcador": "4-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Como",
+     "condicion": "fuera",
+     "marcador": "3-0 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Venezia",
+     "condicion": "casa",
+     "marcador": "4-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Fiorentina",
+     "condicion": "fuera",
+     "marcador": "2-2"
+    }
+   ],
+   "fuente": "https://sportsmole.co.uk/football/roma/preview/roma-vs-juventus-prediction-team-news-lineups_611389.html",
+   "cuota_over25": 1.73,
+   "cuota_under25": 2.1,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/as-roma-vs-juventus-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Sassuolo|Parma": {
+   "local": [
+    {
+     "fecha": "sin dato",
+     "rival": "Lecce",
+     "condicion": "fuera",
+     "marcador": "0-1 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Venezia",
+     "condicion": "fuera",
+     "marcador": "1-2 (derrota, así figura)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Napoli",
+     "condicion": "casa",
+     "marcador": "0-0"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Genoa",
+     "condicion": "casa",
+     "marcador": "0-2 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Roma",
+     "condicion": "fuera",
+     "marcador": "3-0 (derrota)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "sin dato",
+     "rival": "Fiorentina",
+     "condicion": "casa",
+     "marcador": "1-0 (victoria)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "AC Milan",
+     "condicion": "fuera",
+     "marcador": "1-0 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Frosinone",
+     "condicion": "fuera",
+     "marcador": "0-0"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Roma",
+     "condicion": "casa",
+     "marcador": "1-5 (derrota)"
+    },
+    {
+     "fecha": "sin dato",
+     "rival": "Bologna",
+     "condicion": "casa",
+     "marcador": "1-2 (derrota)"
+    }
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html",
+   "cuota_over25": 1.91,
+   "cuota_under25": 1.91,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/serieapredictions/sassuolo-vs-parma-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  },
+  "Augsburg|Paderborn": {
+   "local": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "Borussia Dortmund",
+     "condicion": "fuera",
+     "marcador": "4-2 (derrota)"
+    },
+    {
+     "fecha": "2026-12-05",
+     "rival": "FC Köln",
+     "condicion": "casa",
+     "marcador": "2-0 (victoria)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "rival": "Hoffenheim",
+     "condicion": "fuera",
+     "marcador": "0-4 (victoria)"
+    },
+    {
+     "fecha": "2026-11-22",
+     "rival": "Mainz",
+     "condicion": "casa",
+     "marcador": "3-1 (victoria)"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "RB Leipzig",
+     "condicion": "fuera",
+     "marcador": "5-2 (derrota)"
+    }
+   ],
+   "visita": [
+    {
+     "fecha": "2026-12-12",
+     "rival": "Elversberg",
+     "condicion": "casa",
+     "marcador": "1-4 (derrota)"
+    },
+    {
+     "fecha": "2026-12-04",
+     "rival": "Bayern Múnich",
+     "condicion": "fuera",
+     "marcador": "1-0 (derrota)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "rival": "Schalke 04",
+     "condicion": "casa",
+     "marcador": "8-1 (victoria, así figura)"
+    },
+    {
+     "fecha": "2026-11-21",
+     "rival": "Bayer Leverkusen",
+     "condicion": "fuera",
+     "marcador": "4-0 (derrota)"
+    },
+    {
+     "fecha": "2026-11-07",
+     "rival": "Eintracht Frankfurt",
+     "condicion": "casa",
+     "marcador": "2-2"
+    }
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/augsburg-vs-paderborn-prediction-lineups-odds-2026-12-19/",
+   "cuota_over25": 1.36,
+   "cuota_under25": 3.2,
+   "casa": "bet365",
+   "url_cuotas": "https://footballpredictions.com/footballpredictions/bundesligapredictions/augsburg-vs-paderborn-prediction-19-12-2026/",
+   "orden": "del más reciente al más antiguo"
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "fecha": "2026-12-19",
+ "nota": "Noticias de los partidos con Over 1.5 de 80 % o más (fase de medición Kaizen). Hechos de las previas citadas; texto propio.",
+ "partidos": {
+  "FC Utrecht|Heerenveen": {
+   "titular": "El Heerenveen llega con nueve victorias seguidas a Utrecht",
+   "texto": "El Heerenveen es 3.º con 33 puntos y ganó sus últimos 9 partidos de liga (el último, 3-0 al Go Ahead Eagles), aunque Meerveld y Willemsen son duda. El Utrecht es 13.º con 18 puntos, recibió 44 goles en 16 partidos y no tiene a Jensen, Jonathans ni Ohio. Conclusión: el modelo Nova Gol espera 3,9 goles en total (Over 1.5 al 91 %, Over 2.5 al 75 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-heerenveen-prediction-19-12-2026/"
+  },
+  "Barcelona|Real Sociedad": {
+   "titular": "El líder Barcelona recibe a la Real Sociedad con 11 victorias seguidas",
+   "texto": "El Barcelona es líder con 48 puntos (16 victorias en 17 jornadas), suma 24 de 27 puntos en casa y viene de ganar 6-0 en Málaga; Lamine Yamal, De Jong y Bardghji son baja y Pedri vuelve. La Real Sociedad (6.ª, 25 puntos) perdió 5 de sus 8 salidas y no tiene a Odriozola ni Barrenetxea. Conclusión: el modelo espera 3,9 goles (Over 1.5 al 91 %, Over 2.5 al 74 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html"
+  },
+  "Bayer Leverkusen|Eintracht Frankfurt": {
+   "titular": "El Leverkusen, segundo y con cinco victorias seguidas, recibe al Frankfurt",
+   "texto": "El Leverkusen es 2.º con 28 puntos, a dos del Dortmund, ganó sus últimos 5 partidos de liga (3-0 en Bremen el 13-dic) y recupera a Medina tras su sanción; Andrich es baja. El Frankfurt (6.º, 20 puntos) no gana en sus últimas 5 visitas y no tiene a Koch ni a Höjlund. Conclusión: el modelo espera 3,8 goles (Over 1.5 al 90 %, Over 2.5 al 73 %).",
+   "fuente": "Sports Mole / FootballPredictions.com",
+   "url": "https://sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html"
+  },
+  "Elversberg|Hamburger SV": {
+   "titular": "El Elversberg, con dos goleadas seguidas, recibe a un Hamburgo en crisis",
+   "texto": "El Elversberg (8.º, 19 puntos) ganó 4-1 en Paderborn y 5-2 al Stuttgart, ganó 4 de sus 6 partidos en casa y ya recibió 27 goles; Seifert es su única baja confirmada. El Hamburgo (14.º, 16 puntos) perdió 3-1 con el Schalke y 3 de sus últimas 4 salidas. Conclusión: el modelo espera 3,8 goles (Over 1.5 al 90 %, Over 2.5 al 73 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/elversberg/preview/elversberg-vs-hamburger-sv-prediction-team-news-lineups_611372.html"
+  },
+  "Excelsior|AZ": {
+   "titular": "El Excelsior, con tres triunfos seguidos, recibe a un AZ con muchas bajas",
+   "texto": "El Excelsior (8.º, 20 puntos) ganó sus últimos 3 partidos de liga, el último 2-0 en Zwolle. El AZ (5.º, 27 puntos) perdió 0-1 con el NEC y 1-2 con el PSV y no tiene a Hornkamp, Oufkir, Resink, Schouten ni Smit; Meerdink lleva 7 goles. Conclusión: el modelo espera 3,6 goles (Over 1.5 al 88 %, Over 2.5 al 70 %).",
+   "fuente": "FootballPredictions.com / Sportsgambler",
+   "url": "https://www.sportsgambler.com/betting-tips/football/excelsior-vs-az-alkmaar-prediction-lineups-odds-2026-12-19/"
+  },
+  "Fortuna Sittard|Sparta Rotterdam": {
+   "titular": "El Sparta, que recibe 2,5 goles por visita, va a Sittard",
+   "texto": "El Fortuna Sittard (7.º, 24 puntos) no gana hace 3 jornadas y no tiene a Bayram, Brittijn, Romeny ni Zand (sancionado). El Sparta (15.º, 13 puntos) perdió 3-0 con el NEC, recibe 2,5 goles por partido de visita y no tiene a Brouwer ni Quintero. Conclusión: el modelo espera 3,6 goles (Over 1.5 al 88 %, Over 2.5 al 69 %).",
+   "fuente": "FootballPredictions.com",
+   "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/sittard-vs-sparta-rotterdam-prediction-19-12-2026/"
+  },
+  "AC Milan|Como": {
+   "titular": "Milan y Como, separados por dos puntos, se miden en San Siro",
+   "texto": "El Milan es 3.º con 34 puntos, marcó en sus 15 partidos de liga y ganó 6 de 7 en casa; Rabiot es baja y Loftus-Cheek vuelve a entrenar. El Como (5.º, 32 puntos) perdió sus dos últimas salidas sin marcar, Douvikas lleva 13 goles y Kean es baja o duda según la fuente. Conclusión: el modelo espera 3,3 goles (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "Sports Mole / Football Whispers",
+   "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html"
+  },
+  "Sevilla|Racing de Santander": {
+   "titular": "El Sevilla, invicto en siete partidos, recibe al Racing de Zabiri",
+   "texto": "El Sevilla es 5.º con 26 puntos y no pierde hace 7 partidos en todas las competiciones (6-1 al Málaga en casa). El Racing (10.º, 21 puntos) recibió 36 goles en 16 jornadas y su delantero Yassir Zabiri lleva 13 goles. Conclusión: el modelo espera 3,2 goles (Over 1.5 al 84 %, Over 2.5 al 63 %).",
+   "fuente": "Sports Mole / FootballPredictions.com",
+   "url": "https://sportsmole.co.uk/football/sevilla/preview/sevilla-vs-racing-prediction-team-news-lineups_611385.html"
+  },
+  "RB Leipzig|Borussia Dortmund": {
+   "titular": "El líder Dortmund visita a un Leipzig que no gana hace tres partidos",
+   "texto": "El Dortmund es líder con 30 puntos y encadena 3 victorias (4-2 al Augsburg el 12-dic); Guirassy lleva 5 goles. El Leipzig (5.º, 22 puntos) perdió 4-1 en Colonia y no tiene a Lukeba, Ouedraogo, Seiwald ni Guiu. Conclusión: el modelo espera 3,2 goles (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "Tips.GG / Khel Now",
+   "url": "https://tips.gg/article/rb-leipzig-vs-borussia-dortmund-19-12-2026/"
+  },
+  "Mainz|FC Koln": {
+   "titular": "Mainz y Colonia, igualados a 16 puntos, cierran el año",
+   "texto": "El Mainz (12.º) perdió 4-1 con el Friburgo y Tietz lleva 8 goles. El Colonia (11.º) goleó 4-1 al Leipzig con doblete de Mikey Moore, pero pierde a su portero Schwäbe. Conclusión: el modelo espera 3,2 goles (Over 1.5 al 84 %, Over 2.5 al 62 %).",
+   "fuente": "FootballPredictions.com / Sportsgambler",
+   "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/mainz-vs-koln-prediction-19-12-2026/"
+  },
+  "Roma|Juventus": {
+   "titular": "La Roma, sin Gasperini en el banco, recibe a la Juventus",
+   "texto": "La Roma es 4.ª con 33 puntos pero perdió sus dos últimas jornadas (1-2 con la Lazio y 0-1 en Bolonia); Gasperini está suspendido y Malen lleva 14 goles. La Juventus (7.ª, 24 puntos) perdió 1-2 con el Monza, recupera a Kolo Muani y no tiene a Thuram ni Locatelli. Conclusión: el modelo espera 3,1 goles (Over 1.5 al 83 %, Over 2.5 al 60 %).",
+   "fuente": "Sports Mole / FootballPredictions.com",
+   "url": "https://sportsmole.co.uk/football/roma/preview/roma-vs-juventus-prediction-team-news-lineups_611389.html"
+  },
+  "Sassuolo|Parma": {
+   "titular": "Derbi emiliano en el fondo de la tabla",
+   "texto": "El Sassuolo (17.º, 12 puntos) ganó 1-0 en Lecce, su primera victoria en tres meses, y recupera a Bowie tras su sanción. El Parma (18.º, 11 puntos) ganó 1-0 a la Fiorentina tras cuatro derrotas y sumó solo 3 puntos en sus últimas 9 salidas. Conclusión: el modelo espera 3,0 goles (Over 1.5 al 82 %, Over 2.5 al 59 %).",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html"
+  },
+  "Augsburg|Paderborn": {
+   "titular": "El Paderborn, sin ganar de visita en la temporada, va a Augsburgo",
+   "texto": "El Augsburg es 9.º con 18 puntos y promedia 2,4 goles por partido en sus últimos 10; Gregoritsch lleva 7. El Paderborn (15.º, 13 puntos) no ganó ningún partido fuera de casa en la temporada y perdió 1-4 con el Elversberg. Conclusión: el modelo espera 2,9 goles (Over 1.5 al 80 %, Over 2.5 al 57 %).",
+   "fuente": "FootballPredictions.com / Sportsgambler",
+   "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/augsburg-vs-paderborn-prediction-19-12-2026/"
+  }
+ }
+}

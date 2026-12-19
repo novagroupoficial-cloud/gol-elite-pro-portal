@@ -1,11 +1,27 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — viernes 18-dic-2026 (rutina diaria). SportyTrader no accesible desde la rutina. Calendario: sport-flash (calendario del 18-dic, CET), Squawka (hora polaca), footballwebpages (hora UK) y mlssoccer.com (MLS Cup 9:00 p.m. ET en BC Place). Hora ECU = CET - 6 = UK - 5 = ET.
- ('12:30','ITA','Frosinone','Lazio'),
- ('14:30','GER','Bayern Munich','Werder Bremen'),
- ('14:45','ITA','Lecce','Inter'),
- ('21:00','USA','Vancouver Whitecaps','New England Revolution'),  # final MLS Cup 2026 en BC Place (Vancouver local, mejor sembrado)
+P=[ # hora (Ecuador), liga, local, visita — sábado 19-dic-2026 (rutina diaria). SportyTrader no accesible desde la rutina. Calendario: libero.pe y rpp.pe (hora Perú = Ecuador, coinciden), sport-flash.com (calendario 19-dic, CET) y footballwebpages.co.uk (hora UK) para Eredivisie y Liga Portugal. Hora ECU = CET - 6 = UK - 5. Liga Portugal (Alverca–Gil Vicente 13:00 y Arouca–Casa Pia 15:30) SIN PRONÓSTICO: en la base Alverca y Casa Pia llevan 13 PJ y Sports Mole da 14 (falta un partido por verificar).
+ ('07:30','ENG','Brentford','Newcastle'),
+ ('08:00','ESP','Sevilla','Racing de Santander'),
+ ('09:00','ITA','Sassuolo','Parma'),
+ ('09:30','GER','Augsburg','Paderborn'),
+ ('09:30','GER','Bayer Leverkusen','Eintracht Frankfurt'),
+ ('09:30','GER','Elversberg','Hamburger SV'),
+ ('09:30','GER','Mainz','FC Koln'),
+ ('10:00','ENG','Bournemouth','Coventry City'),
+ ('10:00','ENG','Leeds United','Fulham'),
+ ('10:00','ENG','Manchester City','Hull City'),
+ ('10:15','ESP','Valencia','Espanyol'),
+ ('10:30','NED','Excelsior','AZ'),
+ ('12:00','ITA','AC Milan','Como'),
+ ('12:30','ENG','Liverpool','Tottenham'),
+ ('12:30','ESP','Osasuna','Villarreal'),
+ ('12:30','GER','RB Leipzig','Borussia Dortmund'),
+ ('12:45','NED','Fortuna Sittard','Sparta Rotterdam'),
+ ('14:45','ITA','Roma','Juventus'),
+ ('15:00','ESP','Barcelona','Real Sociedad'),
+ ('15:00','NED','FC Utrecht','Heerenveen'),
 ]
 out=[]
 for h,lg,a,b in P:

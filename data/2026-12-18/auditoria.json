@@ -1,0 +1,181 @@
+{
+ "fecha": "2026-12-18",
+ "auditado": "2026-12-19 ~05:45 ECU (rutina diaria)",
+ "partidos": 4,
+ "terminados": 4,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   3,
+   4
+  ],
+  "GOLES OPTIMISTAS": [
+   0,
+   0
+  ],
+  "Total >=70": [
+   3,
+   4
+  ],
+  "Over 2.5 con señal >=65": [
+   1,
+   2
+  ],
+  "Marcadores exactos": [
+   0,
+   4
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   3,
+   4
+  ],
+  "GOLES OPTIMISTAS": [
+   0,
+   0
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   1,
+   2
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Bayern Munich vs Werder Bremen",
+  "over15": 88.9,
+  "resultado": "2-0",
+  "goles": 2,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.espn.com/soccer/report/_/gameId/401884700"
+ },
+ "fallos_over15_70": [
+  "Vancouver Whitecaps 1-0 New England Revolution (Over 1.5 al 84 % · 1 gol)"
+ ],
+ "fallos_over25_senal": [
+  "Bayern Munich 2-0 Werder Bremen (Over 2.5 al 71 % · 2 goles)"
+ ],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "12:30",
+   "liga": "ITA",
+   "local": "Frosinone",
+   "visita": "Lazio",
+   "resultado": "2-6",
+   "estado": "terminado",
+   "over15": 84.4,
+   "over25": 63.1,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "goles": 8,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone",
+   "fuente_2": "https://www.legaseriea.it/serie-a/news/frosinone-lazio-2026-2027-2-6-cronaca-risultato-gol",
+   "goleadores": "Dele-Bashiru, Isaksen, Rovella (2), Zaccagni y Frattesi; Raimondo (pen.) y Schmid para Frosinone"
+  },
+  {
+   "hora": "14:30",
+   "liga": "GER",
+   "local": "Bayern Munich",
+   "visita": "Werder Bremen",
+   "resultado": "2-0",
+   "estado": "terminado",
+   "over15": 88.9,
+   "over25": 71.3,
+   "marcador": "2-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.espn.com/soccer/report/_/gameId/401884700",
+   "fuente_2": "https://www.vavel.com/en-us/soccer/2026/12/18/1284239-bayern-vs-werder-bremen-live-score-bundesliga.html",
+   "goleadores": "Luis Díaz y Upamecano"
+  },
+  {
+   "hora": "14:45",
+   "liga": "ITA",
+   "local": "Lecce",
+   "visita": "Inter",
+   "resultado": "1-5",
+   "estado": "terminado",
+   "over15": 86.4,
+   "over25": 66.7,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "goles": 6,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.vavel.com/en-us/soccer/2026/12/18/1284302-us-lecce-vs-inter-milan-live-latest-score-goals-and-serie-a-updates.html",
+   "fuente_2": "https://www.virgilio.it/sport/dirette/live/serie-a/18-12-2026/lecce-inter/2638276/",
+   "goleadores": "Pio Esposito, Barella (2), Thuram y Bonny; Geubbels para Lecce"
+  },
+  {
+   "hora": "21:00",
+   "liga": "USA",
+   "local": "Vancouver Whitecaps",
+   "visita": "New England Revolution",
+   "resultado": "1-0",
+   "estado": "terminado",
+   "over15": 84.0,
+   "over25": 62.5,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-18 05:29 ECU (UTC-5)",
+   "goles": 1,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://abcnews.com/Sports/wireStory/laborda-scores-whitecaps-defeat-revolution-1-0-mls-139055842",
+   "fuente_2": "https://www.boston.com/sports/new-england-revolution/2026/12/18/5-takeaways-from-the-revolutions-1-0-loss-in-mls-cup-final-to-the-whitecaps/",
+   "goleadores": "Laborda (62'), sin prórroga"
+  }
+ ],
+ "nota": "4 partidos del viernes 18-dic, todos terminados, cada uno con dos fuentes. Pronósticos sellados el 18-dic a las 05:29 ECU, sin modificar. No había data/2026-12-18/resultados-en-vivo.json; el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles, Over 2.5 con 3+. MLS Cup: 1-0 en tiempo reglamentario (gol de Laborda al 62').",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   30.1,
+   95.4
+  ],
+  "Total >=70": [
+   30.1,
+   95.4
+  ],
+  "Over 2.5 con señal >=65": [
+   9.5,
+   90.5
+  ]
+ }
+}

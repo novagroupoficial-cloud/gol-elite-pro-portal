@@ -1,48 +1,37 @@
 {
- "local": "FC Utrecht",
- "fecha_larga": "Sábado 19 de diciembre de 2026",
- "desde": "05:28",
+ "local": "Cambuur",
+ "fecha_larga": "Domingo 20 de diciembre de 2026",
+ "desde": "05:37",
  "contexto": [
-  "Utrecht en casa: 1,8 goles a favor y 2,6 en contra por partido (8 jugados).",
-  "Heerenveen, 3.º, ganó sus últimos 9 partidos de liga (FootballPredictions.com).",
-  "Utrecht recibió 44 goles en 16 partidos y no tiene a Jensen, Jonathans ni Ohio."
+  "Cambuur en casa: 2,0 goles a favor y 2,75 en contra por partido.",
+  "Groningen (9.º) viene de ganar 6-5 al Feyenoord (Sports Mole).",
+  "Van Bergen y Willumsson: 24 de los 38 goles del Groningen."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el viernes 18",
-  "titulo": "Serie A, Bundesliga y final de la MLS Cup",
+  "encabezado": "Así nos fue el sábado 19",
+  "titulo": "Premier, LaLiga, Serie A, Bundesliga y Eredivisie",
   "tiles": [
    [
-    "3/4",
-    "Over 1.5 de 80 % o más",
+    "19/20",
+    "Over 1.5: 2 goles o más",
     "verde"
    ],
    [
-    "✔ 2 goles",
-    "Partido del día (Bayern 2-0 Werder)",
-    "verde"
+    "✘ 0 goles",
+    "Partido del día (Utrecht 0-0 Heerenveen)",
+    ""
    ],
    [
-    "1/2",
+    "4/6",
     "Over 2.5 con señal (65 % o más)",
     "oro"
    ],
    [
-    "0/4",
+    "2/20",
     "Marcadores exactos",
     "oro"
    ]
   ],
-  "nota": "Acertaron Frosinone 2-6 Lazio (8 goles), Lecce 1-5 Inter (6) y Bayern 2-0 Werder (2). Falló la final de la MLS Cup: Vancouver 1-0 New England (dimos Over 1.5 al 84 % · hubo 1 gol). Acumulado de la galería: 32/33 GOL ÉLITE y 592/761 en Over 1.5 de 70 % o más."
- },
- "acierto": {
-  "encabezado": "Partido del día de ayer",
-  "fecha": "viernes 18 de diciembre",
-  "local": "Bayern Munich",
-  "visita": "Werder Bremen",
-  "liga": "Bundesliga",
-  "resultado": "2-0",
-  "over15": 88.9,
-  "goles": "2",
-  "sellado": "05:29 ECU del viernes 18"
+  "nota": "Acertaron Barcelona 3-0 Real Sociedad (3 goles), Leverkusen 4-1 Frankfurt (5) y Sevilla 4-0 Racing (4), entre otros. Falló el partido del día: Utrecht 0-0 Heerenveen (dimos Over 1.5 al 91 % · hubo 0 goles). Acumulado de la galería: 32/33 GOL ÉLITE y 609/779 en Over 1.5 de 70 % o más."
  }
 }

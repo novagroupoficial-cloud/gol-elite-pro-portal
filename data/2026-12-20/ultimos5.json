@@ -1,0 +1,368 @@
+{
+ "fecha": "2026-12-20",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Tomado de las previas abiertas (Sports Mole, FootballPredictions.com, Squawka, Fútbol Total, GidStats); los marcadores se copian como los dan las fuentes, sin cruzarlos con resultados oficiales. Cuotas Over/Under 2.5 tal como las muestran las páginas. Lo que no aparece = 'sin dato'.",
+ "partidos": {
+  "Cambuur|Groningen": {
+   "local": [
+    "Ajax 2-1 Cambuur (fuera, D)",
+    "Heerenveen 2-1 Cambuur (fuera, D)",
+    "Cambuur 2-2 Sparta Rotterdam (casa, E)",
+    "FC Utrecht 2-3 Cambuur (fuera, V)",
+    "Cambuur 2-5 PSV (casa, D)"
+   ],
+   "visita": [
+    "Groningen 6-5 Feyenoord (casa, V)",
+    "Telstar 1-1 Groningen (fuera, E)",
+    "Groningen 1-1 Willem II (casa, E)",
+    "Groningen 1-3 Heerenveen (casa, D)",
+    "AZ 4-3 Groningen (fuera, D)"
+   ],
+   "fuente": "https://sportsmole.co.uk/football/cambuur/preview/cambuur-vs-groningen-prediction-team-news-lineups_611454.html",
+   "nota": "Del más reciente al más antiguo según Sports Mole; sin fechas en la fuente.",
+   "cuotas": {
+    "over25": "2/5 (1.40)",
+    "under25": "15/8 (2.88)",
+    "casa": "bet365",
+    "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/cambuur-vs-groningen-prediction-20-12-2026/"
+   }
+  },
+  "Go Ahead Eagles|Ajax": {
+   "local": [
+    "Cambuur 4-0 GAE (fuera, D)",
+    "Excelsior 0-1 GAE (fuera, V)",
+    "GAE 0-1 Fortuna Sittard (casa, D)",
+    "PSV 4-0 GAE (fuera, D)",
+    "GAE 3-2 FC Twente (casa, V)"
+   ],
+   "visita": [
+    "Ajax 1-0 AZ (casa, V)",
+    "FC Twente 2-2 Ajax (fuera, E)",
+    "Ajax 3-0 ADO Den Haag (casa, V)",
+    "Feyenoord 1-1 Ajax (fuera, E)",
+    "Ajax 4-0 FC Utrecht (casa, V)"
+   ],
+   "fuente": "https://sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html",
+   "nota": "Solo Eredivisie, en el orden en que los lista Sports Mole, sin fechas. Incoherencia: el 4-0 de Cambuur sobre GAE no figura en la racha de Cambuur de otra previa de Sports Mole; FootballPredictions da rachas GAE W-L-L-W-L y Ajax D-W-D-W-W. Verificar orden.",
+   "cuotas": {
+    "over25": "4/11 (1.36)",
+    "under25": "21/10 (3.10)",
+    "casa": "bet365",
+    "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/go-ahead-eagles-vs-ajax-prediction-20-12-2026/"
+   }
+  },
+  "Freiburg|VfB Stuttgart": {
+   "local": [
+    "17-dic: Kauno Žalgiris 0-3 Freiburg (fuera, V, Conference League)",
+    "13-dic: Mainz 1-4 Freiburg (fuera, V, Bundesliga)",
+    "resto sin dato (racha según Toffeeweb: W-D-W-W-W)"
+   ],
+   "visita": [
+    "12-dic: Stuttgart 2-1 Union Berlin (casa, V)",
+    "Elversberg 2-5 Stuttgart (fuera, V, sin fecha)",
+    "resto sin dato (racha según Toffeeweb: D-W-L-L-W)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/freiburg-vs-stuttgart-prediction-lineups-odds-2026-12-20/",
+   "nota": null,
+   "cuotas": {
+    "over25": "4/7 (1.57)",
+    "under25": "11/8 (2.38)",
+    "casa": "bet365",
+    "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/freiburg-vs-stuttgart-prediction-20-12-2026/",
+    "alternativa": "William Hill: Over 1.50 / Under 2.50 (thefootballfaithful.com)"
+   }
+  },
+  "PSV|PEC Zwolle": {
+   "local": [
+    "Cambuur 2-5 PSV (fuera, V)",
+    "NEC 1-4 PSV (fuera, V)",
+    "PSV 4-0 Go Ahead Eagles (casa, V)",
+    "AZ 1-2 PSV (fuera, V)",
+    "PSV 4-1 Telstar (V; casa/fuera sin dato)"
+   ],
+   "visita": [
+    "Willem II 1-1 PEC Zwolle (fuera, E)",
+    "Telstar 1-3 PEC Zwolle (fuera, V)",
+    "PEC Zwolle 1-1 AZ (casa, E)",
+    "Fortuna Sittard 0-0 PEC Zwolle (fuera, E)",
+    "PEC Zwolle 0-2 Excelsior (casa, D)"
+   ],
+   "fuente": "https://news.bet365.nl/nl-nl/article/psv-pec-zwolle-in-eredivisie-blessures-opstellingen-h2h-tv-gids-vorm-voorspellingen-en-meer/2026121615233180866",
+   "nota": "Fechas no publicadas; orden tal como aparece en la fuente.",
+   "cuotas": {
+    "over25": {
+     "cuota": "1/5 (1.20)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-zwolle-prediction-20-12-2026/"
+    }
+   }
+  },
+  "Atalanta|Napoli": {
+   "local": [
+    "Monza 0-1 Atalanta (fuera, V)",
+    "Atalanta 4-4 Inter (casa, E)",
+    "Lecce 1-2 Atalanta (fuera, V)",
+    "Lazio 2-2 Atalanta (fuera, E)",
+    "Atalanta 3-0 Genoa (casa, V)"
+   ],
+   "visita": [
+    "Napoli 1-1 Lazio (casa, E)",
+    "Napoli 1-0 Torino (casa, V)",
+    "Sassuolo 0-0 Napoli (fuera, E)",
+    "Napoli 0-1 Lecce (casa, D)",
+    "Napoli 1-1 AC Milan (casa, E)"
+   ],
+   "fuente": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-napoli-prediction-team-news-lineups_611483.html",
+   "nota": "Sin fechas en la fuente.",
+   "cuotas": "sin dato"
+  },
+  "NEC|ADO Den Haag": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "fuente": null,
+   "nota": null,
+   "cuotas": "sin dato"
+  },
+  "Union Berlin|Hoffenheim": {
+   "local": [
+    "12-dic: Stuttgart 2-1 Union Berlin (fuera, D)",
+    "Union Berlin 1-2 Hamburgo (casa, D)",
+    "Mainz 0-1 Union Berlin (fuera, V)",
+    "Union Berlin 1-5 RB Leipzig (casa, D)",
+    "Freiburg 2-0 Union Berlin (fuera, D)"
+   ],
+   "visita": [
+    "13-dic: Hoffenheim 3-1 Bayern (casa, V)",
+    "10-dic: Anderlecht 1-4 Hoffenheim (fuera, V, Europa League)",
+    "Freiburg 1-1 Hoffenheim (fuera, E)",
+    "Hoffenheim 0-4 Augsburg (casa, D)",
+    "Hoffenheim 3-1 Sturm Graz (casa, V, Europa League)"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/bundesliga/union-berlin-vs-hoffenheim_game_264752.html",
+   "nota": null,
+   "cuotas": {
+    "over25": {
+     "cuota": "4/9 (≈1.44)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/union-berlin-vs-hoffenheim-prediction-20-12-2026/"
+    },
+    "under25": {
+     "cuota": "7/4 (≈2.75)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/union-berlin-vs-hoffenheim-prediction-20-12-2026/"
+    },
+    "over25_alt": {
+     "cuota": "1.42",
+     "casa": "7bet",
+     "url": "https://www.toffeeweb.com/fc-union-berlin-v-tsg-hoffenheim-betting-tips-bundesliga-20-12-2026/"
+    }
+   }
+  },
+  "Genoa|Udinese": {
+   "local": [
+    "Genoa 1-2 AC Milan (casa, D)",
+    "Sassuolo 0-2 Genoa (fuera, V)",
+    "Inter 4-0 Genoa (fuera, D)",
+    "Genoa 2-2 Torino (casa, E)",
+    "Atalanta 3-0 Genoa (fuera, D) – más reciente"
+   ],
+   "visita": [
+    "Venezia 2-1 Udinese (fuera, D)",
+    "Bologna 1-1 Udinese (fuera, E)",
+    "Udinese 1-0 Fiorentina (casa, V)",
+    "Juventus 4-0 Udinese (fuera, D)",
+    "Udinese 2-3 Frosinone (casa, D) – más reciente"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html",
+   "nota": null,
+   "cuotas": "sin dato"
+  },
+  "Brighton|Ipswich Town": {
+   "local": [
+    "13-dic: Brighton 2-1 Everton (casa, V)",
+    "05-dic: Nottingham Forest 0-0 Brighton (fuera, E)",
+    "02-dic: Bournemouth 0-0 Brighton (fuera, E)",
+    "29-nov: Brighton 0-1 Newcastle (casa, D)",
+    "22-nov: Hull City 2-0 Brighton (fuera, D)"
+   ],
+   "visita": [
+    "12-dic: Ipswich 0-3 Newcastle (casa, D)",
+    "05-dic: Leeds 2-1 Ipswich (fuera, D)",
+    "01-dic: Coventry City 2-0 Ipswich (fuera, D)",
+    "28-nov: Ipswich 2-2 Aston Villa (casa, E)",
+    "21-nov: Tottenham 2-0 Ipswich (fuera, D)"
+   ],
+   "fuente": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/",
+   "nota": null,
+   "cuotas": {
+    "over25": "1.50 (Coral)",
+    "under25": "2.62 (William Hill)",
+    "url": "https://thefootballfaithful.com/brighton-hove-albion-vs-ipswich-town-prediction-odds-20-12-2026/",
+    "nota": "Squawka da Under 2.5 con 37% de probabilidad implícita (bet365) y pronostica 2-0 con menos de 2.5 goles."
+   }
+  },
+  "Estrela Amadora|Maritimo": {
+   "local": [
+    "Moreirense 2-1 Estrela (fuera, D)",
+    "Estrela 2-3 Benfica (casa, D)",
+    "Vitória Guimarães 1-1 Estrela (fuera, E)",
+    "Estrela 1-0 Gil Vicente (casa, V)",
+    "Porto 3-2 Estrela (fuera, D) – más reciente"
+   ],
+   "visita": [
+    "Vitória Guimarães 5-0 Marítimo (fuera, D)",
+    "Marítimo 0-2 Santa Clara (casa, D)",
+    "Marítimo 1-2 Nacional (casa, D)",
+    "Sporting 3-2 Marítimo (fuera, D)",
+    "Marítimo 1-2 Rio Ave (casa, D) – más reciente"
+   ],
+   "fuente": "https://www.sportsmole.co.uk/football/estrela-amadora/preview/estrela-amadora-vs-maritimo-prediction-team-news-lineups_611480.html",
+   "nota": null,
+   "cuotas": "sin dato"
+  },
+  "Torino|Cagliari": {
+   "local": [
+    "Inter 3-3 Torino (fuera, E)",
+    "Genoa 2-2 Torino (fuera, E)",
+    "Torino 1-2 Lazio (casa, D)",
+    "Napoli 1-0 Torino (fuera, D)",
+    "Torino 1-1 Lecce (casa, E)"
+   ],
+   "visita": [
+    "Cagliari 0-0 Venezia (casa, E)",
+    "Fiorentina 3-1 Cagliari (fuera, D)",
+    "Cagliari 0-1 AC Milan (casa, D)",
+    "Como 2-0 Cagliari (fuera, D)",
+    "Cagliari 1-0 Frosinone (casa, V)"
+   ],
+   "fuente": "https://sportsmole.co.uk/football/torino/preview/torino-vs-cagliari-prediction-team-news-lineups_611477.html",
+   "nota": "Ordenados del más reciente al más antiguo (Sports Mole los lista al revés y sin fechas). Atención: FootballPredictions da la racha de Cagliari como W-L-L-L-D (más reciente primero), lo que no coincide con el orden de Sports Mole; verificar.",
+   "cuotas": {
+    "over25": "11/10 (2.10)",
+    "under25": "8/11 (1.73)",
+    "casa": "bet365",
+    "url": "https://footballpredictions.com/footballpredictions/serieapredictions/torino-vs-cagliari-prediction-20-12-2026/"
+   }
+  },
+  "Venezia|Monza": {
+   "local": [
+    "12-dic: Cagliari 0-0 Venezia (fuera, E)",
+    "07-dic: Venezia 2-1 Sassuolo (casa, V)",
+    "27-nov: Venezia 0-0 Bologna (casa, E)",
+    "22-nov: Juventus 4-0 Venezia (fuera, D)",
+    "06-nov: Venezia 2-1 Udinese (casa, V)"
+   ],
+   "visita": [
+    "14-dic: Juventus 1-2 Monza (fuera, V)",
+    "05-dic: Monza 2-0 Como (casa, V)",
+    "29-nov: Roma 4-0 Monza (fuera, D)",
+    "23-nov: Monza 3-0 Fiorentina (casa, V)",
+    "08-nov: Monza 0-1 Atalanta (casa, D)"
+   ],
+   "fuente": "https://www.sportsgambler.com/betting-tips/football/venezia-vs-monza-prediction-lineups-odds-2026-12-20/",
+   "nota": null,
+   "cuotas": {
+    "over25": "8/11 (1.73)",
+    "under25": "11/10 (2.10)",
+    "casa": "bet365",
+    "url": "https://footballpredictions.com/footballpredictions/serieapredictions/venezia-vs-monza-prediction-20-12-2026/",
+    "alternativa": "BetMGM: Over -130 / Under -100 (Sportsgambler)"
+   }
+  },
+  "Schalke 04|Borussia Monchengladbach": {
+   "local": [
+    "11-dic: Hamburgo 1-3 Schalke (fuera, V)",
+    "6-dic: Schalke 0-1 Dortmund (casa, D)",
+    "28-nov: Paderborn 8-1 Schalke (fuera, D)",
+    "21-nov: Schalke 0-0 Stuttgart (casa, E)",
+    "8-nov: Hoffenheim 2-1 Schalke (fuera, D)"
+   ],
+   "visita": [
+    "12-dic: Gladbach 2-2 Eintracht Frankfurt (casa, E)",
+    "5-dic: Leverkusen 3-1 Gladbach (fuera, D)",
+    "27-nov: Werder Bremen 3-3 Gladbach (fuera, E)",
+    "21-nov: Gladbach 0-1 Dortmund (casa, D)",
+    "6-nov: Hamburgo 3-1 Gladbach (fuera, D)"
+   ],
+   "fuente": "https://gidstats.com/es/futbol/bundesliga/2026-12-20-1575263-fc-schalke-04-borussia-monchengladbach/",
+   "nota": "GidStats advierte que algunas etiquetas no cuadran; DailySports cita además una derrota 1-2 ante Darmstadt de Gladbach no incluida aquí.",
+   "cuotas": {
+    "over25": {
+     "cuota": "8/13 (≈1.62)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/schalke-04-vs-monchengladbach-prediction-20-12-2026/"
+    },
+    "under25": {
+     "cuota": "13/10 (2.30)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/schalke-04-vs-monchengladbach-prediction-20-12-2026/"
+    }
+   }
+  },
+  "Fiorentina|Bologna": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "fuente": null,
+   "nota": null,
+   "cuotas": "sin dato"
+  },
+  "Rayo Vallecano|Málaga": {
+   "local": [
+    "Villarreal 2-0 Rayo (fuera, D)",
+    "Rayo 0-5 Athletic Club (casa, D)",
+    "Rayo 2-1 Levante (casa, V)",
+    "Betis 0-1 Rayo (fuera, V)",
+    "Rayo 0-1 Valencia (casa, D)"
+   ],
+   "visita": [
+    "Málaga 0-6 Barcelona (casa, D)",
+    "Sevilla 6-1 Málaga (fuera, D)",
+    "Málaga 3-4 Athletic Club (casa, D)",
+    "Osasuna 1-0 Málaga (fuera, D)",
+    "Málaga 1-2 Racing de Santander (casa, D)"
+   ],
+   "fuente": "https://sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
+   "nota": "Del más reciente al más antiguo; sin fechas en la fuente.",
+   "cuotas": {
+    "over25": "4/6 (1.67)",
+    "under25": "6/5 (2.20)",
+    "casa": "bet365",
+    "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/rayo-vallecano-vs-malaga-prediction-20-12-2026/"
+   }
+  },
+  "Deportivo La Coruña|Real Madrid": {
+   "local": [
+    "16-dic: Mirandés 1-2 Deportivo (fuera, V, Copa)",
+    "13-dic: Deportivo 1-1 Athletic (casa, E)",
+    "05-dic: Racing Santander 1-2 Deportivo (fuera, V)",
+    "02-dic: Portugalete 2-3 Deportivo (fuera, V, Copa)",
+    "29-nov: Deportivo 1-5 Barcelona (casa, D)"
+   ],
+   "visita": [
+    "17-dic: Real Ávila 1-3 Real Madrid (fuera, V, Copa)",
+    "13-dic: Real Madrid 5-0 Osasuna (casa, V)",
+    "09-dic: Arsenal 2-4 Real Madrid (fuera, V, Champions)",
+    "06-dic: Athletic 1-1 Real Madrid (fuera, E)",
+    "02-dic: Real Sociedad 0-4 Real Madrid (fuera, V)"
+   ],
+   "fuente": "https://futboltotal.futbol/partido/deportivo-de-la-coruna-vs-real-madrid-laliga-1570497",
+   "nota": null,
+   "cuotas": {
+    "over25": {
+     "cuota": "1/3 (≈1.33)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-real-madrid-prediction-20-12-2026/"
+    },
+    "under25": {
+     "cuota": "12/5 (3.40)",
+     "casa": "bet365",
+     "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-real-madrid-prediction-20-12-2026/"
+    },
+    "over25_alt": {
+     "cuota": "1.33",
+     "casa": "Ladbrokes",
+     "url": "https://www.toffeeweb.com/deportivo-a-coruna-v-real-madrid-betting-tips-la-liga-20-12-2026/"
+    }
+   }
+  }
+ }
+}

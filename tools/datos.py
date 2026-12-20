@@ -1192,6 +1192,34 @@ for _lg,_a,_ga,_gb,_b in SAB19:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# DOM20 (rutina 20-dic-2026): partidos de liga del sábado 19-dic (los 20 pronosticados; resultados con fuente, ver data/2026-12-19/auditoria.json).
+# POR (Alverca–Gil Vicente, Arouca–Casa Pia) no se suman: no pronosticados y sin resultado verificado en la rutina.
+DOM20=[
+ ('ENG','Brentford',1,4,'Newcastle'),  # https://sport.sky.de/fussball/brentford-vs-newcastle/tabelle/559596
+ ('ESP','Sevilla',4,0,'Racing de Santander'),  # https://www.infobae.com/espana/agencias/2026/12/19/4-0-el-sevilla-se-divierte-y-golea-a-un-racing-irreconocible/
+ ('ITA','Sassuolo',4,1,'Parma'),  # https://www.espn.com/soccer/match/_/gameId/401874973
+ ('GER','Augsburg',3,2,'Paderborn'),  # https://www.footballwebpages.co.uk/german-bundesliga/20261219
+ ('GER','Bayer Leverkusen',4,1,'Eintracht Frankfurt'),  # idem
+ ('GER','Elversberg',1,1,'Hamburger SV'),  # idem
+ ('GER','Mainz',2,2,'FC Koln'),  # idem
+ ('ENG','Bournemouth',1,1,'Coventry City'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse
+ ('ENG','Leeds United',3,0,'Fulham'),  # https://www.espn.com/soccer/report/_/gameId/401879201
+ ('ENG','Manchester City',2,1,'Hull City'),  # https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/
+ ('ESP','Valencia',0,2,'Espanyol'),  # https://www.espn.com/soccer/match/_/gameId/401882757
+ ('NED','Excelsior',1,3,'AZ'),  # https://www.inderegiorotterdam.nl/nieuws/excelsior-az-1-3-woudestein-19-december-2026-yegoian-snelle-goal-winterstop
+ ('ITA','AC Milan',1,1,'Como'),  # acmilan.com match center 2026-27
+ ('ENG','Liverpool',2,1,'Tottenham'),  # https://sport.sky.de/fussball/liverpool-vs-tottenham/spielbericht/559600
+ ('ESP','Osasuna',1,3,'Villarreal'),  # https://www.lanacion.com.ar/deportes/canchallena/villarreal-vencio-3-1-a-osasuna-por-la-liga-de-espana-2026-nid19122026/
+ ('GER','RB Leipzig',2,0,'Borussia Dortmund'),  # https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/info
+ ('NED','Fortuna Sittard',1,2,'Sparta Rotterdam'),  # https://www.fr-fans.nl/nieuws/80481/eredivisie-sparta-wint-knap-uit-bij-fortuna
+ ('ITA','Roma',0,3,'Juventus'),  # https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/
+ ('ESP','Barcelona',3,0,'Real Sociedad'),  # https://www.espn.com/soccer/report/_/gameId/401882762
+ ('NED','FC Utrecht',0,0,'Heerenveen'),  # https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2026-2027/fc-utrecht-heerenveen-19-12
+]
+for _lg,_a,_ga,_gb,_b in DOM20:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

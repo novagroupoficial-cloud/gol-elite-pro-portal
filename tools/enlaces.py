@@ -2220,3 +2220,44 @@ LLEGAN={
  'Excelsior|AZ': ['El Excelsior (8.º, 20 puntos) encadena 3 victorias de liga, la última 2-0 en Zwolle', 'El AZ (5.º, 27 puntos) perdió sus dos últimos partidos: 0-1 con el NEC y 1-2 con el PSV', 'Al AZ le faltan Hornkamp, Oufkir, Resink, Schouten y Smit; Meerdink lleva 7 goles', 'Fuentes: FootballPredictions.com y Sportsgambler'],
  'Fortuna Sittard|Sparta Rotterdam': ['El Sparta (15.º, 13 puntos) recibe 2,5 goles por partido de visita y perdió 3-0 con el NEC', 'El Fortuna Sittard (7.º, 24 puntos) no gana hace 3 jornadas', 'Sittard sin Bayram, Brittijn, Romeny ni Zand (sancionado); Sparta sin Brouwer ni Quintero', 'Fuente: FootballPredictions.com'],
 }
+
+# ---- Domingo 20-dic-2026 (rutina diaria, sellado 05:37 ECU): 22 partidos de liga (Premier, LaLiga, Serie A, Bundesliga, Eredivisie y Liga Portugal).
+# 16 con Over 1.5 de 80 % o más (redondeado). Sin pronóstico: Feyenoord–Twente, Nacional–Moreirense y Santa Clara–Vitória SC. Aciertos de la portada: sábado 19.
+LINK={
+ 'NEC|ADO Den Haag':('NEC vs ADO Den Haag - guía del partido, análisis de datos y clasificación','Sports Mole','https://www.sportsmole.co.uk/football/eredivisie/nec-vs-ado-den-haag_game_264719.html'),
+ 'Fiorentina|Bologna':('Fiorentina vs Bologna - pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html'),
+ 'Rayo Vallecano|Málaga':('Rayo Vallecano vs Málaga: pronósticos y consejos de apuestas — el local debería superar al colista','Squawka','https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-betting-tips-20-12-26/'),
+ 'Cambuur|Groningen':('Cambuur vs Groningen - pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/cambuur/preview/cambuur-vs-groningen-prediction-team-news-lineups_611454.html'),
+ 'Nottingham Forest|Everton':('Nottingham Forest vs Everton - pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-everton-prediction-team-news-lineups_611466.html'),
+ 'Brighton|Ipswich Town':('Brighton vs Ipswich Town: estadísticas y alineaciones','Squawka','https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/'),
+ 'Sunderland|Crystal Palace':('Sunderland vs Crystal Palace - pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html'),
+ 'Venezia|Monza':('Venezia vs Monza: pronóstico, consejos de apuestas, cuotas y alineaciones (20 dic 2026)','FootballPredictions.com','https://footballpredictions.com/footballpredictions/serieapredictions/venezia-vs-monza-prediction-20-12-2026/'),
+ 'Torino|Cagliari':('Torino vs Cagliari - pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/torino/preview/torino-vs-cagliari-prediction-team-news-lineups_611477.html'),
+ 'Freiburg|VfB Stuttgart':('Freiburg vs Stuttgart: pronósticos y consejos de apuestas — Matanović encabezará el ataque','Squawka','https://www.squawka.com/en/news/previews/freiburg-vs-stuttgart-predictions-betting-tips-20-12-26/'),
+ 'Celta de Vigo|Atlético de Madrid':('Celta de Vigo vs Atlético de Madrid – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html'),
+ 'Go Ahead Eagles|Ajax':('Go Ahead Eagles vs Ajax - pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html'),
+ 'Arsenal|Manchester United':('Arsenal vs Manchester United – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html'),
+ 'Union Berlin|Hoffenheim':('Union Berlin vs Hoffenheim – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html'),
+ 'Genoa|Udinese':('Genoa vs Udinese – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html'),
+ 'Alavés|Elche':('Alavés vs Elche – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html'),
+ 'Getafe|Levante':('Getafe vs Levante – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html'),
+ 'Estrela Amadora|Maritimo':('Estrela Amadora vs Marítimo – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://www.sportsmole.co.uk/football/estrela-amadora/preview/estrela-amadora-vs-maritimo-prediction-team-news-lineups_611480.html'),
+ 'Schalke 04|Borussia Monchengladbach':('Schalke 04 vs Mönchengladbach: consejos de apuestas, cuotas y alineaciones (20 dic 2026)','FootballPredictions.com','https://footballpredictions.com/footballpredictions/bundesligapredictions/schalke-04-vs-monchengladbach-prediction-20-12-2026/'),
+ 'PSV|PEC Zwolle':('PSV vs Zwolle: consejos de apuestas, cuotas y alineaciones (20 dic 2026)','FootballPredictions.com','https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-zwolle-prediction-20-12-2026/'),
+ 'Atalanta|Napoli':('Atalanta vs Napoli – pronóstico, noticias de los equipos y alineaciones','Sports Mole','https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-napoli-prediction-team-news-lineups_611483.html'),
+ 'Deportivo La Coruña|Real Madrid':('Deportivo vs Real Madrid: consejos de apuestas, cuotas y alineaciones (20 dic 2026)','FootballPredictions.com','https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-real-madrid-prediction-20-12-2026/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Arsenal|Manchester United','Atalanta|Napoli','Deportivo La Coruña|Real Madrid','Celta de Vigo|Atlético de Madrid']
+ACIERTOS=[
+ ('Barcelona vs Real Sociedad', '3-0', '91 % · sáb 19', 'ESPN', 'https://www.espn.com/soccer/report/_/gameId/401882762'),
+ ('Leverkusen vs Eintracht Frankfurt', '4-1', '90 % · sáb 19', 'Football Web Pages', 'https://www.footballwebpages.co.uk/german-bundesliga/20261219'),
+ ('Sevilla vs Racing de Santander', '4-0', '84 % · sáb 19', 'Infobae', 'https://www.infobae.com/espana/agencias/2026/12/19/4-0-el-sevilla-se-divierte-y-golea-a-un-racing-irreconocible/'),
+ ('Sassuolo vs Parma', '4-1', '82 % · sáb 19', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401874973'),
+]
+LLEGAN={
+ 'Cambuur|Groningen': ['El Cambuur (12.º, 19 puntos) y el Groningen (9.º, 20) están separados por un punto', 'El Groningen viene de ganar 6-5 al Feyenoord; Van Bergen y Willumsson suman 24 de sus 38 goles', 'El Cambuur pierde a Amofa, Vink y Baouf (sancionado); el Groningen, a Janse, Hernes y Mosselaar', 'Fuentes: Sports Mole y FootballPredictions.com'],
+ 'Go Ahead Eagles|Ajax': ['El Ajax es 2.º con 35 puntos, a tres del PSV, y suma 17 puntos fuera de casa', 'Arokodare y Brandt llevan 9 goles cada uno; Tengstedt, 9 goles y 3 asistencias en el Go Ahead', 'Al Ajax le faltan Blind, Dolberg, Edvardsen, Mokio y Wijndal', 'Fuentes: Sports Mole y FootballPredictions.com'],
+ 'Freiburg|VfB Stuttgart': ['El Friburgo es 3.º con 27 puntos (28 goles a favor, 14 en contra)', 'El Stuttgart es 10.º con 17 puntos y ya recibió 23 goles', 'Matanović (8 goles) es duda por una lesión en el pie; el Stuttgart no tiene a Chabot ni a Hendriks', 'Fuentes: Squawka y FootballPredictions.com'],
+ 'PSV|PEC Zwolle': ['El PSV es líder con 38 puntos y encadena 5 victorias de liga, la última 4-1 al Telstar', 'El PEC Zwolle es 14.º con 17 puntos y pierde a Fichtinger para toda la temporada', 'Al PSV le faltan Mauro Júnior, Mijnans, Nagalo, Ouaissa, Pléa y Schouten', 'Fuentes: FootballPredictions.com y bet365 News'],
+}

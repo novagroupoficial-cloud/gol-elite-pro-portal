@@ -20,19 +20,24 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("Líbero · partidos del sábado 19 de diciembre (hora Perú = Ecuador)","https://libero.pe/futbol-internacional/2026/12/18/partidos-de-hoy-sabado-19-de-diciembre-en-vivo-programacion-premier-league-laliga-bundesliga-1066122"),
- ("RPP · partidos del sábado 19 de diciembre (LaLiga y Premier)","https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-sabado-19-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-laliga-y-premier-noticia-1723504"),
- ("Sport-Flash · calendario del sábado 19 de diciembre (Eredivisie y Premier, CET)","https://www.sport-flash.com/sports/football/nl/calendar/2026-12-19"),
+ ("Sport-Flash · calendario del domingo 20 de diciembre por liga (temporada 2026-2027)","https://www.sport-flash.com/sports/football/pt/calendar/2026-12-20"),
+ ("Football Web Pages · Bundesliga, diciembre (hora UK)","https://www.footballwebpages.co.uk/german-bundesliga/fixtures-results/december"),
  ("Football Web Pages · Eredivisie, diciembre (hora UK)","https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december"),
- ("FootballPredictions.com · previa Utrecht vs Heerenveen","https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/utrecht-vs-heerenveen-prediction-19-12-2026/"),
- ("Sports Mole · previa Barcelona vs Real Sociedad","https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html"),
- ("Sports Mole · previa Leverkusen vs Frankfurt","https://sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html"),
- ("Sports Mole · previa Alverca vs Gil Vicente (Alverca con 14 PJ)","https://www.sportsmole.co.uk/football/alverca/preview/alverca-vs-gil-vicente-prediction-team-news-lineups_611401.html"),
- ("ESPN · Frosinone 2-6 Lazio (vie 18)","https://www.espn.com/soccer/match/_/gameId/401875016/lazio-frosinone"),
- ("Lega Serie A · Frosinone-Lazio 2-6 (vie 18)","https://www.legaseriea.it/serie-a/news/frosinone-lazio-2026-2027-2-6-cronaca-risultato-gol"),
- ("ESPN · Bayern 2-0 Werder Bremen (vie 18)","https://www.espn.com/soccer/report/_/gameId/401884700"),
- ("VAVEL · Lecce 1-5 Inter (vie 18)","https://www.vavel.com/en-us/soccer/2026/12/18/1284302-us-lecce-vs-inter-milan-live-latest-score-goals-and-serie-a-updates.html"),
- ("ABC News (AP) · Whitecaps 1-0 Revolution, final de la MLS Cup (vie 18)","https://abcnews.com/Sports/wireStory/laborda-scores-whitecaps-defeat-revolution-1-0-mls-139055842"),
+ ("Football Web Pages · Liga Portugal, diciembre (hora UK)","https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"),
+ ("Fútbol Total · horarios de la jornada 17 de LaLiga","https://futboltotal.futbol/league/la-liga/noticias/donde-ver-laliga-jornada-17-horarios-tv"),
+ ("Sports Mole · previa Cambuur vs Groningen","https://sportsmole.co.uk/football/cambuur/preview/cambuur-vs-groningen-prediction-team-news-lineups_611454.html"),
+ ("Sports Mole · previa Go Ahead Eagles vs Ajax","https://sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html"),
+ ("Squawka · previa Freiburg vs Stuttgart","https://www.squawka.com/en/news/previews/freiburg-vs-stuttgart-predictions-betting-tips-20-12-26/"),
+ ("FootballPredictions.com · previa PSV vs PEC Zwolle","https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/psv-vs-zwolle-prediction-20-12-2026/"),
+ ("ESPN · Barcelona 3-0 Real Sociedad (sáb 19)","https://www.espn.com/soccer/report/_/gameId/401882762"),
+ ("Football Web Pages · Bundesliga del sábado 19 (Leverkusen 4-1 Frankfurt, Augsburg 3-2 Paderborn, Elversberg 1-1 HSV, Mainz 2-2 Köln)","https://www.footballwebpages.co.uk/german-bundesliga/20261219"),
+ ("Sportschau · Premier League 2026-27, resultados del sábado 19","https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"),
+ ("ESPN · Leeds 3-0 Fulham (sáb 19)","https://www.espn.com/soccer/report/_/gameId/401879201"),
+ ("Infobae · Sevilla 4-0 Racing (sáb 19)","https://www.infobae.com/espana/agencias/2026/12/19/4-0-el-sevilla-se-divierte-y-golea-a-un-racing-irreconocible/"),
+ ("ESPN · Sassuolo 4-1 Parma (sáb 19)","https://www.espn.com/soccer/match/_/gameId/401874973"),
+ ("Football Italia · Roma 0-3 Juventus (sáb 19)","https://football-italia.net/serie-a-roma-0-3-juventus-giallorossi-crisis/"),
+ ("FCUpdate · FC Utrecht 0-0 Heerenveen (sáb 19)","https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2026-2027/fc-utrecht-heerenveen-19-12"),
+ ("La Nación · Osasuna 1-3 Villarreal (sáb 19)","https://www.lanacion.com.ar/deportes/canchallena/villarreal-vencio-3-1-a-osasuna-por-la-liga-de-espana-2026-nid19122026/"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -188,7 +193,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Liga Portugal: Alverca–Gil Vicente (13:00 ECU) y Arouca–Casa Pia (15:30 ECU) quedan sin pronóstico: en nuestra tabla de local y visitante Alverca y Casa Pia llevan 13 partidos y las fuentes dan 14 (falta un partido por verificar). Preferimos no publicar antes que usar datos incompletos.', 'Ligue 1 vuelve en enero. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada. Copas (Trofeo de Campeones en Argentina y Copa Colombia) quedan fuera de nuestras tablas de liga de local y visitante.']
+SIN=['Eredivisie: Feyenoord–Twente (08:30 ECU) queda sin pronóstico: en nuestra tabla de local y visitante el Twente lleva un partido menos que el resto y una fuente fecha el partido el sábado 19. Preferimos no publicar antes que usar datos dudosos.', 'Liga Portugal: Nacional–Moreirense (10:30 ECU) y Santa Clara–Vitória SC (15:30 ECU) quedan sin pronóstico: en nuestra tabla Nacional, Moreirense y Vitória SC llevan 13 partidos tras la jornada 14 (falta un partido por verificar).', 'Ligue 1 vuelve en enero. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada.']
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -309,30 +314,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Sábado 19 de diciembre de 2026 · 20 partidos con pronóstico (Premier League, LaLiga, Serie A, Bundesliga y Eredivisie), 13 con Over 1.5 de 80 % o más · sellado a las 05:28 (hora de Ecuador). Ayer viernes 18: 3 de 4 con 2 goles o más y acertamos el partido del día (Bayern 2-0 Werder Bremen).</div>
+<div class="preview">Domingo 20 de diciembre de 2026 · 22 partidos con pronóstico (Premier League, LaLiga, Serie A, Bundesliga, Eredivisie y Liga Portugal), 16 con Over 1.5 de 80 % o más · sellado a las 05:37 (hora de Ecuador). Ayer sábado 19: 19 de 20 partidos con 2 goles o más; el único fallo fue el partido del día (Utrecht 0-0 Heerenveen).</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Sábado 19 de diciembre de 2026 · sellado 05:28 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Domingo 20 de diciembre de 2026 · sellado 05:37 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Viernes 18: 3 de 4 con 2 goles o más. Acertó el partido del día, Bayern Múnich 2-0 Werder Bremen (dimos Over 1.5 al 89 % · hubo 2 goles), y también Frosinone 2-6 Lazio (8 goles) y Lecce 1-5 Inter (6 goles). Falló la final de la MLS Cup, Vancouver 1-0 New England (dimos 84 % · hubo 1 gol) · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Sábado 19: 19 de 20 partidos con 2 goles o más (17 de 18 con Over 1.5 de 70 % o más). Acertaron Barcelona 3-0 Real Sociedad (dimos Over 1.5 al 91 % · hubo 3 goles), Leverkusen 4-1 Frankfurt (90 % · 5 goles), Sevilla 4-0 Racing (84 % · 4 goles) y Sassuolo 4-1 Parma (82 % · 5 goles). Lo decimos tal cual: falló el partido del día, FC Utrecht 0-0 Heerenveen (dimos Over 1.5 al 91 % · hubo 0 goles) · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del sábado</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del domingo</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Sábado 19 de diciembre de 2026 · sellado 05:28 ECU, solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Domingo 20 de diciembre de 2026 · sellado 05:37 ECU, solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: viernes 18 de diciembre</h3><p class="legal">4 partidos terminados (Serie A, Bundesliga y la final de la MLS Cup), cada uno con dos fuentes (ESPN, Lega Serie A, VAVEL, ABC News/AP, Boston.com; ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi g"><b>✔ 2 goles</b><span>Partido del día: Bayern 2-0 Werder Bremen (89 %)</span></div><div class="kpi g"><b>3/4</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>3/4</b><span>Over 1.5 de 70 % o más (75 %)</span></div><div class="kpi"><b>1/2</b><span>Over 2.5 con señal (65 % o más)</span></div><div class="kpi"><b>0/4</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES ESTÁNDAR 3/4 (no hubo GOL ÉLITE, GOLES PLATINO ni GOLES OPTIMISTAS). Falló Vancouver Whitecaps 1-0 New England Revolution, final de la MLS Cup (dimos Over 1.5 al 84 % · hubo 1 gol). Over 2.5 con señal moderada: acertó Lecce 1-5 Inter (67 %) y falló Bayern 2-0 Werder Bremen (71 %). Acumulado de la galería (46 jornadas publicadas): 32/33 GOL ÉLITE y 592/761 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: sábado 19 de diciembre</h3><p class="legal">20 partidos terminados (Premier League, LaLiga, Serie A, Bundesliga y Eredivisie): 17 con dos fuentes y 3 con una (ESPN, Sportschau, Football Web Pages, Sky Sport, Infobae, Football Italia y otros; ver fuentes al pie).</p>
+<div class="kpis"><div class="kpi"><b>✘ 0 goles</b><span>Partido del día: Utrecht 0-0 Heerenveen (91 %)</span></div><div class="kpi g"><b>3/4</b><span>GOLES PLATINO (90 a 94 %)</span></div><div class="kpi g"><b>9/9</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>17/18</b><span>Over 1.5 de 70 % o más (94 %)</span></div><div class="kpi"><b>4/6</b><span>Over 2.5 con señal (65 % o más)</span></div><div class="kpi"><b>2/20</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES PLATINO 3/4, GOLES ESTÁNDAR 9/9 y GOLES OPTIMISTAS 7/7 (no hubo GOL ÉLITE). Único fallo: FC Utrecht 0-0 Heerenveen, el partido del día (dimos Over 1.5 al 91 % · hubo 0 goles). Over 2.5 con señal: 4/6; fallaron Utrecht-Heerenveen (75 %) y Elversberg 1-1 Hamburgo (73 %). Marcadores exactos: Bournemouth 1-1 Coventry y Milan 1-1 Como. Acumulado de la galería (47 jornadas publicadas): 32/33 GOL ÉLITE y 609/779 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -343,7 +348,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-19"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-20"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

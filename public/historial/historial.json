@@ -1610,5 +1610,42 @@
    "Bayern Múnich 2-0 Werder Bremen (Over 1.5 al 88,9 % · hubo 2 goles; partido del día)"
   ],
   "partidos": 4
+ },
+ {
+  "fecha": "2026-12-19",
+  "titulo": "Sábado 19 de diciembre de 2026",
+  "imagen": "/historial/2026-12-19.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "3/4",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "17/18",
+    "Over 1.5 de 70 % o más (94 %)"
+   ],
+   [
+    "4/6",
+    "Over 2.5 con señal (67 %)"
+   ],
+   [
+    "2/20",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Falló el partido del día: FC Utrecht 0-0 Heerenveen (dimos Over 1.5 al 90,9 % · hubo 0 goles), el único de los 20 sin 2 goles o más. Over 2.5 con señal: 4/6; fallaron Utrecht-Heerenveen (75,2 % · 0 goles) y Elversberg 1-1 Hamburgo (72,9 % · 2 goles). Marcadores exactos: 2/20 (Bournemouth 1-1 Coventry y Milan 1-1 Como). Por categoría: GOLES PLATINO 3/4, GOLES ESTÁNDAR 9/9 y GOLES OPTIMISTAS 7/7. 20 partidos auditados en 5 ligas, 17 con dos fuentes y 3 con una (ESPN, Sportschau, Football Web Pages, Sky Sport, Infobae, Football Italia, La Nación y otros).",
+  "aciertos_destacados": [
+   "Barcelona 3-0 Real Sociedad (Over 1.5 al 90,5 % · hubo 3 goles)",
+   "Bayer Leverkusen 4-1 Eintracht Frankfurt (Over 1.5 al 89,7 % · hubo 5 goles)",
+   "Elversberg 1-1 Hamburgo (Over 1.5 al 89,7 % · hubo 2 goles)",
+   "Sevilla 4-0 Racing de Santander (Over 1.5 al 84,3 % · hubo 4 goles)",
+   "Sassuolo 4-1 Parma (Over 1.5 al 81,6 % · hubo 5 goles)",
+   "Brentford 1-4 Newcastle (Over 1.5 al 76,0 % · hubo 5 goles)"
+  ],
+  "partidos": 20
  }
 ]

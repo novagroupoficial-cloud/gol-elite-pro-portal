@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 05:35 ECU",
+ "actualizado": "2026-12-20 05:44 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -46,9 +46,10 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-16",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
- "partidos": 900,
+ "partidos": 920,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -56,36 +57,36 @@
    "partidos": 5
   },
   "GOLES PLATINO": {
-   "aciertos": 53,
-   "partidos": 62
+   "aciertos": 56,
+   "partidos": 66
   },
   "GOLES ESTÁNDAR": {
-   "aciertos": 276,
-   "partidos": 350
+   "aciertos": 285,
+   "partidos": 359
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 370,
-   "partidos": 483
+   "aciertos": 377,
+   "partidos": 490
   }
  },
  "over90": {
-  "aciertos": 58,
-  "partidos": 67,
-  "racha_actual": 2,
+  "aciertos": 61,
+  "partidos": 71,
+  "racha_actual": 0,
   "racha_max": 17
  },
  "over80": {
-  "aciertos": 334,
-  "partidos": 417
+  "aciertos": 346,
+  "partidos": 430
  },
  "over25_senal": {
-  "aciertos": 111,
-  "partidos": 178
+  "aciertos": 115,
+  "partidos": 184
  },
  "partido_del_dia": {
   "aciertos": 34,
-  "dias": 45,
-  "racha_actual": 4,
+  "dias": 46,
+  "racha_actual": 0,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -446,6 +447,14 @@
     "goles": 2,
     "acierto": true,
     "over15": 88.9
+   },
+   {
+    "fecha": "2026-12-19",
+    "partido": "FC Utrecht vs Heerenveen",
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false,
+    "over15": 90.9
    }
   ]
  },
@@ -470,67 +479,211 @@
   },
   {
    "franja": "90 a 94 %",
-   "partidos": 62,
-   "aciertos": 53,
-   "prometido": 91.4
+   "partidos": 66,
+   "aciertos": 56,
+   "prometido": 91.3
   },
   {
    "franja": "80 a 89 %",
-   "partidos": 350,
-   "aciertos": 276,
+   "partidos": 359,
+   "aciertos": 285,
    "prometido": 83.8
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 336,
-   "aciertos": 251,
+   "partidos": 341,
+   "aciertos": 256,
    "prometido": 74.7
   },
   {
    "franja": "menos de 70 %",
-   "partidos": 147,
-   "aciertos": 119,
+   "partidos": 149,
+   "aciertos": 121,
    "prometido": 64.1
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "partidos": [
    {
-    "hora": "14:30",
-    "local": "Bayern Munich",
-    "visita": "Werder Bremen",
-    "over15": 88.9,
+    "hora": "15:00",
+    "local": "FC Utrecht",
+    "visita": "Heerenveen",
+    "over15": 90.9,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "15:00",
+    "local": "Barcelona",
+    "visita": "Real Sociedad",
+    "over15": 90.5,
+    "resultado": "3-0",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "Bayer Leverkusen",
+    "visita": "Eintracht Frankfurt",
+    "over15": 89.7,
+    "resultado": "4-1",
+    "goles": 5,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "Elversberg",
+    "visita": "Hamburger SV",
+    "over15": 89.7,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "10:30",
+    "local": "Excelsior",
+    "visita": "AZ",
+    "over15": 88.0,
+    "resultado": "1-3",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "12:45",
+    "local": "Fortuna Sittard",
+    "visita": "Sparta Rotterdam",
+    "over15": 87.8,
+    "resultado": "1-2",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "12:00",
+    "local": "AC Milan",
+    "visita": "Como",
+    "over15": 84.4,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "08:00",
+    "local": "Sevilla",
+    "visita": "Racing de Santander",
+    "over15": 84.3,
+    "resultado": "4-0",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "12:30",
+    "local": "RB Leipzig",
+    "visita": "Borussia Dortmund",
+    "over15": 83.8,
     "resultado": "2-0",
     "goles": 2,
     "acierto": true
    },
    {
+    "hora": "09:30",
+    "local": "Mainz",
+    "visita": "FC Koln",
+    "over15": 83.7,
+    "resultado": "2-2",
+    "goles": 4,
+    "acierto": true
+   },
+   {
     "hora": "14:45",
-    "local": "Lecce",
-    "visita": "Inter",
-    "over15": 86.4,
-    "resultado": "1-5",
-    "goles": 6,
+    "local": "Roma",
+    "visita": "Juventus",
+    "over15": 82.6,
+    "resultado": "0-3",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "09:00",
+    "local": "Sassuolo",
+    "visita": "Parma",
+    "over15": 81.6,
+    "resultado": "4-1",
+    "goles": 5,
+    "acierto": true
+   },
+   {
+    "hora": "09:30",
+    "local": "Augsburg",
+    "visita": "Paderborn",
+    "over15": 80.1,
+    "resultado": "3-2",
+    "goles": 5,
+    "acierto": true
+   },
+   {
+    "hora": "10:00",
+    "local": "Manchester City",
+    "visita": "Hull City",
+    "over15": 79.1,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "07:30",
+    "local": "Brentford",
+    "visita": "Newcastle",
+    "over15": 76.0,
+    "resultado": "1-4",
+    "goles": 5,
+    "acierto": true
+   },
+   {
+    "hora": "10:15",
+    "local": "Valencia",
+    "visita": "Espanyol",
+    "over15": 74.7,
+    "resultado": "0-2",
+    "goles": 2,
     "acierto": true
    },
    {
     "hora": "12:30",
-    "local": "Frosinone",
-    "visita": "Lazio",
-    "over15": 84.4,
-    "resultado": "2-6",
-    "goles": 8,
+    "local": "Osasuna",
+    "visita": "Villarreal",
+    "over15": 72.7,
+    "resultado": "1-3",
+    "goles": 4,
     "acierto": true
    },
    {
-    "hora": "21:00",
-    "local": "Vancouver Whitecaps",
-    "visita": "New England Revolution",
-    "over15": 84.0,
-    "resultado": "1-0",
-    "goles": 1,
-    "acierto": false
+    "hora": "10:00",
+    "local": "Bournemouth",
+    "visita": "Coventry City",
+    "over15": 71.4,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "10:00",
+    "local": "Leeds United",
+    "visita": "Fulham",
+    "over15": 68.0,
+    "resultado": "3-0",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "12:30",
+    "local": "Liverpool",
+    "visita": "Tottenham",
+    "over15": 66.2,
+    "resultado": "2-1",
+    "goles": 3,
+    "acierto": true
    }
   ]
  }

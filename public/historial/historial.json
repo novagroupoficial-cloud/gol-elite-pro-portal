@@ -1647,5 +1647,42 @@
    "Brentford 1-4 Newcastle (Over 1.5 al 76,0 % · hubo 5 goles)"
   ],
   "partidos": 20
+ },
+ {
+  "fecha": "2026-12-20",
+  "titulo": "Domingo 20 de diciembre de 2026",
+  "imagen": "/historial/2026-12-20.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "1/2",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "17/21",
+    "Over 1.5 de 70 % o más (81 %)"
+   ],
+   [
+    "2/4",
+    "Over 2.5 con señal (50 %)"
+   ],
+   [
+    "3/22",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Acertamos el partido del día: Cambuur 1-2 Groningen (dimos Over 1.5 al 93,4 % · hubo 3 goles). Fallaron cuatro con Over 1.5 de 70 % o más: Go Ahead Eagles 0-0 Ajax (89,7 % · 0 goles), PSV 1-0 PEC Zwolle (85,7 % · 1 gol), Torino 1-0 Cagliari (81,6 % · 1 gol) y Getafe 1-0 Levante (69,9 % · 1 gol). Over 2.5 con señal: 2/4 (acertaron Cambuur-Groningen y Freiburg-Stuttgart; fallaron Go Ahead-Ajax y PSV-PEC). Marcadores exactos: 3/22 (Cambuur 1-2 Groningen, Freiburg 2-1 Stuttgart y Estrela 1-1 Marítimo). Por categoría: GOLES PLATINO 1/2, GOLES ESTÁNDAR 12/14 y GOLES OPTIMISTAS 5/6. 22 partidos auditados en 6 ligas (ESPN, ANSA, AGI, Infobae, NOS, Observador, Real Madrid, Sportschau, Football Web Pages, t-online y otros).",
+  "aciertos_destacados": [
+   "Cambuur 1-2 Groningen (Over 1.5 al 93,4 % · hubo 3 goles)",
+   "Freiburg 2-1 Stuttgart (Over 1.5 al 87,5 % · hubo 3 goles)",
+   "Atalanta 2-2 Napoli (Over 1.5 al 83,5 % · hubo 4 goles)",
+   "Union Berlin 1-5 Hoffenheim (Over 1.5 al 82,8 % · hubo 6 goles)",
+   "Brighton 4-0 Ipswich Town (Over 1.5 al 81,9 % · hubo 4 goles)",
+   "Arsenal 3-2 Manchester United (Over 1.5 al 78,5 % · hubo 5 goles)"
+  ],
+  "partidos": 22
  }
 ]

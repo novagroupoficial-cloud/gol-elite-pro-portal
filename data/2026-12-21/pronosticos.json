@@ -1,0 +1,98 @@
+[
+ {
+  "hora": "13:45",
+  "liga": "POR",
+  "local": "Rio Ave",
+  "visita": "Benfica",
+  "casa": [
+   7,
+   8,
+   18
+  ],
+  "fuera": [
+   7,
+   24,
+   6
+  ],
+  "HG": 1.36,
+  "AG": 1.38,
+  "lambda_local": 1.13,
+  "lambda_visita": 2.17,
+  "goles_esperados": 3.3,
+  "over15": 84.9,
+  "over25": 64.1,
+  "under25": 35.9,
+  "marcador": "1-2",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com (calendario 2026-12-21 por país: mx UTC-6, es UTC+1, pt UTC+0) + footballwebpages.co.uk (Liga Portugal, diciembre) + depor.com; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas, con los 22 partidos del domingo 20-dic sumados) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:00",
+  "liga": "ENG",
+  "local": "Chelsea",
+  "visita": "Aston Villa",
+  "casa": [
+   8,
+   19,
+   13
+  ],
+  "fuera": [
+   7,
+   16,
+   12
+  ],
+  "HG": 1.59,
+  "AG": 1.25,
+  "lambda_local": 1.88,
+  "lambda_visita": 1.69,
+  "goles_esperados": 3.6,
+  "over15": 87.8,
+  "over25": 69.2,
+  "under25": 30.8,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "moderada",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com (calendario 2026-12-21 por país: mx UTC-6, es UTC+1, pt UTC+0) + footballwebpages.co.uk (Liga Portugal, diciembre) + depor.com; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas, con los 22 partidos del domingo 20-dic sumados) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ },
+ {
+  "hora": "15:00",
+  "liga": "ESP",
+  "local": "Athletic Club",
+  "visita": "Real Betis",
+  "casa": [
+   8,
+   12,
+   7
+  ],
+  "fuera": [
+   8,
+   15,
+   13
+  ],
+  "HG": 1.62,
+  "AG": 1.43,
+  "lambda_local": 1.58,
+  "lambda_visita": 1.35,
+  "goles_esperados": 2.9,
+  "over15": 80.0,
+  "over25": 56.2,
+  "under25": 43.8,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+  "fuente_calendario": "sport-flash.com (calendario 2026-12-21 por país: mx UTC-6, es UTC+1, pt UTC+0) + footballwebpages.co.uk (Liga Portugal, diciembre) + depor.com; SportyTrader no accesible desde la rutina",
+  "fuente_datos": "manual: tools/datos.py (tablas casa/fuera acumuladas, con los 22 partidos del domingo 20-dic sumados) · control de sumas OK · Dashboard Gol 4.0 /api/dia sin URL pública"
+ }
+]

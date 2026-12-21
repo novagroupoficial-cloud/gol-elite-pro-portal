@@ -1,37 +1,48 @@
 {
- "local": "Cambuur",
- "fecha_larga": "Domingo 20 de diciembre de 2026",
- "desde": "05:37",
+ "local": "Chelsea",
+ "fecha_larga": "Lunes 21 de diciembre de 2026",
+ "desde": "05:36",
  "contexto": [
-  "Cambuur en casa: 2,0 goles a favor y 2,75 en contra por partido.",
-  "Groningen (9.º) viene de ganar 6-5 al Feyenoord (Sports Mole).",
-  "Van Bergen y Willumsson: 24 de los 38 goles del Groningen."
+  "Chelsea en casa: 2,4 goles a favor y 1,6 en contra por partido.",
+  "Aston Villa viene de golear 0-6 al Coventry (Squawka).",
+  "8.º contra 9.º: Chelsea 23 puntos, Aston Villa 22 (Squawka)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el sábado 19",
-  "titulo": "Premier, LaLiga, Serie A, Bundesliga y Eredivisie",
+  "encabezado": "Así nos fue el domingo 20",
+  "titulo": "Premier, LaLiga, Serie A, Bundesliga, Eredivisie y Portugal",
   "tiles": [
    [
-    "19/20",
+    "18/22",
     "Over 1.5: 2 goles o más",
     "verde"
    ],
    [
-    "✘ 0 goles",
-    "Partido del día (Utrecht 0-0 Heerenveen)",
-    ""
+    "✔ 3 goles",
+    "Partido del día (Cambuur 1-2 Groningen)",
+    "verde"
    ],
    [
-    "4/6",
+    "2/4",
     "Over 2.5 con señal (65 % o más)",
     "oro"
    ],
    [
-    "2/20",
+    "3/22",
     "Marcadores exactos",
     "oro"
    ]
   ],
-  "nota": "Acertaron Barcelona 3-0 Real Sociedad (3 goles), Leverkusen 4-1 Frankfurt (5) y Sevilla 4-0 Racing (4), entre otros. Falló el partido del día: Utrecht 0-0 Heerenveen (dimos Over 1.5 al 91 % · hubo 0 goles). Acumulado de la galería: 32/33 GOL ÉLITE y 609/779 en Over 1.5 de 70 % o más."
+  "nota": "Acertamos el partido del día, Cambuur 1-2 Groningen (dimos Over 1.5 al 93 % · hubo 3 goles), y también Union Berlin 1-5 Hoffenheim (6 goles) y Atalanta 2-2 Napoli (4). Fallaron Go Ahead Eagles 0-0 Ajax (90 % · 0 goles), PSV 1-0 PEC Zwolle (86 % · 1 gol), Torino 1-0 Cagliari (82 % · 1 gol) y Getafe 1-0 Levante (70 % · 1 gol). Galería: 626/800 en Over 1.5 de 70 % o más."
+ },
+ "acierto": {
+  "encabezado": "Partido del día de ayer",
+  "fecha": "domingo 20 de diciembre",
+  "local": "Cambuur",
+  "visita": "Groningen",
+  "liga": "Eredivisie",
+  "resultado": "1-2",
+  "over15": 93.4,
+  "goles": "3",
+  "sellado": "05:37 ECU del 20-dic"
  }
 }

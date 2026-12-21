@@ -1,0 +1,183 @@
+{
+ "fecha": "2026-12-21",
+ "actualizado": "2026-12-21 05:44 ECU (UTC-5)",
+ "zona_horaria": "America/Guayaquil (UTC-5)",
+ "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
+ "fuente_sellada": "data/2026-12-21/pronosticos.json",
+ "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
+ "orden": "de mayor a menor Over 1.5",
+ "resumen_del_dia": {
+  "terminados": 0,
+  "total": 3,
+  "over15_70": [
+   0,
+   0
+  ],
+  "over25_senal": [
+   0,
+   0
+  ],
+  "marcadores_exactos": 0
+ },
+ "rango_80_90": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Chelsea",
+   "visitante": "Aston Villa",
+   "over15": 87.8,
+   "over25": 69.2,
+   "marcador": "1-1",
+   "goles_esperados": 3.6,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 8,
+    "gf": 19,
+    "gc": 13
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 16,
+    "gc": 12
+   },
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "13:45",
+   "liga": "Liga Portugal",
+   "local": "Rio Ave",
+   "visitante": "Benfica",
+   "over15": 84.9,
+   "over25": 64.1,
+   "marcador": "1-2",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 18
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 24,
+    "gc": 6
+   },
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "15:00",
+   "liga": "LaLiga",
+   "local": "Athletic Club",
+   "visitante": "Real Betis",
+   "over15": 80.0,
+   "over25": 56.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 12,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 15,
+    "gc": 13
+   },
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Chelsea",
+   "visitante": "Aston Villa",
+   "over15": 87.8,
+   "over25": 69.2,
+   "marcador": "1-1",
+   "goles_esperados": 3.6,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 8,
+    "gf": 19,
+    "gc": 13
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 16,
+    "gc": 12
+   },
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "13:45",
+   "liga": "Liga Portugal",
+   "local": "Rio Ave",
+   "visitante": "Benfica",
+   "over15": 84.9,
+   "over25": 64.1,
+   "marcador": "1-2",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 18
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 24,
+    "gc": 6
+   },
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "15:00",
+   "liga": "LaLiga",
+   "local": "Athletic Club",
+   "visitante": "Real Betis",
+   "over15": 80.0,
+   "over25": 56.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 12,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 15,
+    "gc": 13
+   },
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "sin_pronostico": []
+}

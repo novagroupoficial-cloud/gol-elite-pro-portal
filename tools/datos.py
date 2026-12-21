@@ -1220,6 +1220,36 @@ for _lg,_a,_ga,_gb,_b in DOM20:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# LUN21 (rutina 21-dic-2026): partidos de liga del domingo 20-dic (los 22 pronosticados; resultados con fuente, ver data/2026-12-20/auditoria.json).
+# No se suman: Feyenoord 1-4 Twente (no pronosticado, Twente con PJ dudoso), Nacional–Moreirense y Santa Clara–Guimarães (sin resultado final verificado), Alverca–Gil Vicente y Arouca–Casa Pia (no pronosticados).
+LUN21=[
+ ('NED','NEC',3,0,'ADO Den Haag'),  # https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december
+ ('ITA','Fiorentina',1,3,'Bologna'),  # https://www.footballwebpages.co.uk/20261220 · https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57572/genua-udine-serie-a-im-liveticker.html
+ ('ESP','Rayo Vallecano',3,2,'Málaga'),  # https://www.t-online.de/sport/live-ticker/fussball/la-liga/sdc_fm-59071/vallecano-malaga-cf-la-liga-im-liveticker.html
+ ('NED','Cambuur',1,2,'Groningen'),  # https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december
+ ('ENG','Nottingham Forest',2,1,'Everton'),  # sportschau PL 2026-2027 · footballwebpages premier-league/20261219
+ ('ENG','Brighton',4,0,'Ipswich Town'),  # idem
+ ('ENG','Sunderland',2,2,'Crystal Palace'),  # https://www.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sunderland
+ ('ITA','Venezia',1,2,'Monza'),  # https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-venezia-monza-finisce-1-2-_697f357f-c2c0-4bb3-b8fa-df253d5344fd.html
+ ('ITA','Torino',1,0,'Cagliari'),  # https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-per-il-torino-tre-punti-sotto-lalbero-battuto-il-cagliari_a391c17f-edc3-409c-8b05-20ba85d7c932.html
+ ('GER','Freiburg',2,1,'VfB Stuttgart'),  # https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59408/freiburg-stuttgart-bundesliga-im-liveticker.html
+ ('ESP','Celta de Vigo',0,2,'Atlético de Madrid'),  # https://www.infobae.com/america/agencias/2026/12/20/cronica-del-rc-celta-atletico-de-madrid-0-2/
+ ('NED','Go Ahead Eagles',0,0,'Ajax'),  # https://www.365scores.com/football/match/eredivisie-57/ajax-go-ahead-eagles-690-714-57
+ ('ENG','Arsenal',3,2,'Manchester United'),  # sportschau PL · footballwebpages premier-league/20261219
+ ('GER','Union Berlin',1,5,'Hoffenheim'),  # https://www.espn.com/soccer/match/_/gameId/401884694
+ ('ITA','Genoa',0,2,'Udinese'),  # https://www.t-online.de/sport/live-ticker/fussball/serie-a/sdc_fm-57572/genua-udine-serie-a-im-liveticker.html
+ ('ESP','Alavés',2,0,'Elche'),  # https://www.lanacion.com.ar/deportes/canchallena/alaves-vencio-2-0-a-elche-por-la-liga-de-espana-nid20122026/
+ ('ESP','Getafe',1,0,'Levante'),  # https://www.t-online.de/sport/live-ticker/fussball/la-liga/sdc_fm-59069/getafe-levante-la-liga-im-liveticker.html
+ ('POR','Estrela Amadora',1,1,'Maritimo'),  # https://observador.pt/2026/12/20/maritimo-empata-1-1-com-estrela-da-amadora-e-pontua-tres-meses-depois/
+ ('GER','Schalke 04',2,1,'Borussia Monchengladbach'),  # https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html
+ ('NED','PSV',1,0,'PEC Zwolle'),  # https://nos.nl/liveblog/2644753-psv-sluit-eredivisiejaar-2026-vanavond-af-tegen-pec-zwolle-psv-kan-voorsprong-vergroten
+ ('ITA','Atalanta',2,2,'Napoli'),  # https://www.agi.it/sport/news/2026-12-20/atalanta-napoli-gol-40524213/
+ ('ESP','Deportivo La Coruña',0,3,'Real Madrid'),  # https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026
+]
+for _lg,_a,_ga,_gb,_b in LUN21:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

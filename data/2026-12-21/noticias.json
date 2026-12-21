@@ -1,0 +1,30 @@
+{
+ "fecha": "2026-12-21",
+ "nota": "Noticias de los partidos con Over 1.5 de 80 % o más (fase de medición Kaizen). Hechos de las previas citadas; texto propio.",
+ "partidos": {
+  "Chelsea|Aston Villa": {
+   "titular": "Chelsea vs Aston Villa: pronóstico y alineaciones",
+   "texto": "Chelsea es 8.º con 23 puntos (7 victorias, 2 empates, 6 derrotas; 30 goles a favor y 27 en contra) y Aston Villa 9.º con 22 (5-7-3; 27 a favor y 23 en contra), ambos con 15 partidos. Villa viene de golear 0-6 en Coventry y Chelsea de empatar 3-3 en el campo del Manchester City. Bajas de Chelsea: Anselmino, James, Hato y Emegha (dudas João Pedro y Caicedo); de Villa: Onana, Goretzka y Lindelof (dudas Ruggeri y Mings). Nicolas Jackson lleva 9 goles con Villa. Conclusión: el modelo Nova Gol espera 3,6 goles (Over 1.5 al 88 %, Over 2.5 al 69 %).",
+   "fuente": "Squawka",
+   "url": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
+  },
+  "Rio Ave|Benfica": {
+   "titular": "Rio Ave vs Benfica: análisis y posibles alineaciones",
+   "texto": "Benfica es 2.º con 37 puntos (12 victorias, 1 empate y 1 derrota), a 3 del líder Porto, y marca 2,9 goles por partido; Pavlidis suma 16 goles y Prestianni 8. Rio Ave es 15.º con 12 puntos, marca 0,9 y recibe 1,9 goles por partido, y perdió 4 de sus últimos 7. Benfica llega con cinco victorias seguidas (3-1 al Tondela en Copa, 3-2 al Braga, 6-1 al OFI Creta). Conclusión: el modelo Nova Gol espera 3,3 goles (Over 1.5 al 85 %, Over 2.5 al 64 %).",
+   "fuente": "ESPN · RatingBet",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401885360",
+   "fuentes_hechos": [
+    "https://ratingbet.com/predictions/rio-ave-vs-benfica-prediction-expert-analysis-possible-lineups-december-21-2026/"
+   ]
+  },
+  "Athletic Club|Real Betis": {
+   "titular": "Athletic – Betis, cierre de la jornada 17 en San Mamés",
+   "texto": "Se juega el lunes 21 a las 21:00 de España (15:00 en Ecuador) en San Mamés. Betis suma 31 puntos en 16 partidos (28 goles a favor, 23 en contra) y Athletic 24 (26 a favor, 17 en contra). Conclusión: el modelo Nova Gol espera 2,9 goles (Over 1.5 al 80 %, Over 2.5 al 56 %), el más justo de los tres.",
+   "fuente": "Sport-Flash · DocSports",
+   "url": "https://www.sport-flash.com/sports/football/es/events/laliga-2026-2027/athletic-club-real-betis",
+   "fuentes_hechos": [
+    "https://www.docsports.com/free-picks/soccer/2026/athletic-club-vs-real-betis-prediction-12-20-2026-soccer-pick-tips-and-odds.html"
+   ]
+  }
+ }
+}

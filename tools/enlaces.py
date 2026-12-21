@@ -2261,3 +2261,25 @@ LLEGAN={
  'Freiburg|VfB Stuttgart': ['El Friburgo es 3.º con 27 puntos (28 goles a favor, 14 en contra)', 'El Stuttgart es 10.º con 17 puntos y ya recibió 23 goles', 'Matanović (8 goles) es duda por una lesión en el pie; el Stuttgart no tiene a Chabot ni a Hendriks', 'Fuentes: Squawka y FootballPredictions.com'],
  'PSV|PEC Zwolle': ['El PSV es líder con 38 puntos y encadena 5 victorias de liga, la última 4-1 al Telstar', 'El PEC Zwolle es 14.º con 17 puntos y pierde a Fichtinger para toda la temporada', 'Al PSV le faltan Mauro Júnior, Mijnans, Nagalo, Ouaissa, Pléa y Schouten', 'Fuentes: FootballPredictions.com y bet365 News'],
 }
+
+# ---- Lunes 21-dic-2026 (rutina diaria, sellado 05:36 ECU): 3 partidos de liga (Premier League, LaLiga y Liga Portugal).
+# 3 con Over 1.5 de 80 % o más (redondeado). Sin pronóstico: Famalicão–FC Porto (Famalicão con 13 PJ en la base). Aciertos de la portada: domingo 20.
+LINK={
+ 'Rio Ave|Benfica':('Rio Ave vs Benfica: análisis del experto y posibles alineaciones (21 de diciembre de 2026)','RatingBet','https://ratingbet.com/predictions/rio-ave-vs-benfica-prediction-expert-analysis-possible-lineups-december-21-2026/'),
+ 'Chelsea|Aston Villa':('Chelsea vs Aston Villa: pronóstico y alineaciones (21-12-26)','Squawka','https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/'),
+ 'Athletic Club|Real Betis':('Athletic – Betis: dónde ver y a qué hora (lunes 21 de diciembre)','Sport-Flash','https://www.sport-flash.com/sports/football/es/events/laliga-2026-2027/athletic-club-real-betis'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Chelsea|Aston Villa','Athletic Club|Real Betis','Rio Ave|Benfica']
+ACIERTOS=[
+ ('Cambuur vs Groningen', '1-2', '93 % · partido del día · dom 20', 'Football Web Pages', 'https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december'),
+ ('Freiburg vs Stuttgart', '2-1', '88 % · dom 20', 't-online', 'https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59408/freiburg-stuttgart-bundesliga-im-liveticker.html'),
+ ('Atalanta vs Napoli', '2-2', '84 % · dom 20', 'AGI', 'https://www.agi.it/sport/news/2026-12-20/atalanta-napoli-gol-40524213/'),
+ ('Union Berlin vs Hoffenheim', '1-5', '83 % · dom 20', 'ESPN', 'https://www.espn.com/soccer/match/_/gameId/401884694'),
+ ('NEC vs ADO Den Haag', '3-0', '83 % · dom 20', 'Football Web Pages', 'https://www.footballwebpages.co.uk/dutch-eredivisie/fixtures-results/december'),
+ ('Brighton vs Ipswich Town', '4-0', '82 % · dom 20', 'Football Web Pages', 'https://www.footballwebpages.co.uk/premier-league/20261219'),
+]
+LLEGAN={
+ 'Chelsea|Aston Villa': ['Chelsea es 8.º con 23 puntos (30 goles a favor, 27 en contra); Aston Villa 9.º con 22 (27 a favor, 23 en contra)', 'Chelsea marca 2,4 goles por partido en casa; Villa, 2,3 fuera', 'Villa viene de golear 0-6 al Coventry; Chelsea empató 3-3 en el Etihad', 'Fuente: Squawka'],
+ 'Rio Ave|Benfica': ['Benfica es 2.º con 37 puntos (12 victorias en 14 jornadas), a 3 del Porto', 'Benfica marca 2,9 goles por partido; Pavlidis lleva 16', 'Rio Ave es 15.º con 12 puntos y recibe 1,9 goles por partido', 'Fuentes: ESPN y RatingBet'],
+}

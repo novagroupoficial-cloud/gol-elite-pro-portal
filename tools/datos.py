@@ -1,4 +1,4 @@
-# Tablas casa/fuera — lunes 14-dic-2026 (bloque LUN14 al final) · antes: domingo 13-dic-2026 (bloque DOM13) · antes: sábado 12-dic-2026 (bloque SAB12) · antes: miércoles 9-dic-2026 (bloque MIE09) · antes: martes 8-dic-2026 (bloque MAR08) · antes: lunes 7-dic-2026 (bloque LUN07) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
+# Tablas casa/fuera — martes 22-dic-2026 (bloque MAR22: dom 21-dic) · lunes 14-dic-2026 (bloque LUN14 al final) · antes: domingo 13-dic-2026 (bloque DOM13) · antes: sábado 12-dic-2026 (bloque SAB12) · antes: miércoles 9-dic-2026 (bloque MIE09) · antes: martes 8-dic-2026 (bloque MAR08) · antes: lunes 7-dic-2026 (bloque LUN07) · antes: domingo 6-dic-2026 (bloque DOM06) · antes: sábado 5-dic-2026 (bloque SAB05) · antes: martes 1-dic-2026 (bloque LUN30) · antes: lunes 30-nov-2026 (bloque DOM29) · antes: domingo 29-nov-2026 (bloque SAB28) · antes: sábado 28-nov-2026 (bloques VIE27 y POR completa al final) · antes: lunes 23-nov-2026 (bloque DOM23 al final: dom 22-nov) · antes: domingo 22-nov-2026 (bloque DOM22 al final: vie 20 y sáb 21-nov) · antes: miércoles 18-nov-2026 (BRA ValorFinal tras 34ª + PER fecha 17 parcial; bloque MIE18 al final) · antes: lunes 2-nov-2026 (bloque DOM01 con el domingo 1-nov) · antes: miércoles 21-oct-2026 (bloque MAR20 con el martes 20 y Cincinnati-Columbus) · antes: martes 20-oct-2026 (bloque LUN19 con el lunes 19 y Monterrey-Pachuca) · antes: lunes 19-oct-2026 (antes de los partidos del día, incluye todo hasta el domingo 18-oct; bloque DOM18 al final): equipo: (PJ, GF, GC)
 # Datos manuales (el Dashboard Gol 4.0 aún no expone /api/dia). Fuente de cada liga en su comentario.
 L={}
 # BRA: base tools/datos.py (valorfinal tabelas-por-recorte, tras 30ª rodada + Mirassol 2-0 Internacional 16/10) + 4 partidos del sábado 17/10 (31ª rodada): Botafogo 1-0 Chapecoense, Atletico MG 1-0 Coritiba, Athletico-PR 0-2 Palmeiras, São Paulo 1-0 Vasco da Gama. Fuentes: https://ptd.verdao.net/brasileirao-2026-resultados-de-sabado-pela-31a-rodada-classificacao-atualizada/ · https://www.supervasco.com/noticias/tabela-atualizada-da-serie-a-apos-os-jogos-deste-sabado-18-da-rodada-31-457982.html · https://365scores.com/pt-br/news/magazine/sao-paulo-vence-vasco-sobe-tabela-brasileirao · calendario https://valorfinal.com.br/brasileirao/2026/rodada-31 . Cotejada equipo por equipo (40/40 filas idénticas) con https://valorfinal.com.br/brasileirao/tabelas-por-recorte (lectura 18/10/2026 06:30). Corte: sábado 17/10/2026 incluido (pendientes 31ª: 4 de hoy + Corinthians–Vitória lun 19/10). 304 partidos · control: PJ 304=304, GF casa 465 = GC fuera 465, GC casa 342 = GF fuera 342
@@ -1247,6 +1247,17 @@ LUN21=[
  ('ESP','Deportivo La Coruña',0,3,'Real Madrid'),  # https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026
 ]
 for _lg,_a,_ga,_gb,_b in LUN21:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
+# MAR22 (rutina 22-dic-2026): partidos de liga del domingo 21-dic (los 3 pronosticados; resultados con fuente, ver data/2026-12-21/auditoria.json).
+# No se suma: Famalicão–FC Porto (no pronosticado; Famalicão con PJ por verificar). Estoril lleva 13 PJ (futbol24 tabla J15: 13 PJ, 8-23 = base).
+MAR22=[
+ ('POR','Rio Ave',2,5,'Benfica'),  # https://gidstats.com/es/futbol/liga-portugal/2026-12-21-1575578-rio-ave-benfica/
+ ('ENG','Chelsea',0,2,'Aston Villa'),  # https://gidstats.com/football/premier-league/2026-12-21-1557521-chelsea-vs-aston-villa/
+ ('ESP','Athletic Club',2,1,'Real Betis'),  # https://gidstats.com/es/futbol/la-liga/2026-12-21-1570494-athletic-club-real-betis/
+]
+for _lg,_a,_ga,_gb,_b in MAR22:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 

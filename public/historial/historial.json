@@ -1684,5 +1684,39 @@
    "Arsenal 3-2 Manchester United (Over 1.5 al 78,5 % · hubo 5 goles)"
   ],
   "partidos": 22
+ },
+ {
+  "fecha": "2026-12-21",
+  "titulo": "Lunes 21 de diciembre de 2026 (partidos del domingo 21)",
+  "imagen": "/historial/2026-12-21.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/0",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "3/3",
+    "Over 1.5 de 70 % o más (100 %)"
+   ],
+   [
+    "0/1",
+    "Over 2.5 con señal (0 %)"
+   ],
+   [
+    "0/3",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Acertamos el partido del día: Chelsea 0-2 Aston Villa (dimos Over 1.5 al 87,8 % · hubo 2 goles). Los 3 partidos con Over 1.5 de 70 % o más acertaron. Over 2.5 con señal: 0/1 (Chelsea-Aston Villa, 69,2 % · hubo 2 goles). Marcadores exactos: 0/3. Por categoría: GOLES ESTÁNDAR 3/3. 3 partidos auditados en 3 ligas (GidStats).",
+  "aciertos_destacados": [
+   "Rio Ave 2-5 Benfica (Over 1.5 al 84,9 % · hubo 7 goles)",
+   "Chelsea 0-2 Aston Villa (Over 1.5 al 87,8 % · hubo 2 goles)",
+   "Athletic Club 2-1 Real Betis (Over 1.5 al 80,0 % · hubo 3 goles)"
+  ],
+  "partidos": 3
  }
 ]

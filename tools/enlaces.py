@@ -2283,3 +2283,21 @@ LLEGAN={
  'Chelsea|Aston Villa': ['Chelsea es 8.º con 23 puntos (30 goles a favor, 27 en contra); Aston Villa 9.º con 22 (27 a favor, 23 en contra)', 'Chelsea marca 2,4 goles por partido en casa; Villa, 2,3 fuera', 'Villa viene de golear 0-6 al Coventry; Chelsea empató 3-3 en el Etihad', 'Fuente: Squawka'],
  'Rio Ave|Benfica': ['Benfica es 2.º con 37 puntos (12 victorias en 14 jornadas), a 3 del Porto', 'Benfica marca 2,9 goles por partido; Pavlidis lleva 16', 'Rio Ave es 15.º con 12 puntos y recibe 1,9 goles por partido', 'Fuentes: ESPN y RatingBet'],
 }
+
+# ---- Martes 22-dic-2026 (rutina diaria, sellado 05:33 ECU): 2 partidos de Liga Portugal (jornada 15).
+# 1 con Over 1.5 de 80 % o más (Sporting CP–Estoril). Aciertos de la portada: domingo 21.
+LINK={
+ 'Sporting Braga|Academico Viseu':('Braga vs Académico de Viseu: pronóstico, bajas y alineaciones (jornada 15)','Sports Mole','https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html'),
+ 'Sporting CP|Estoril':('Sporting vs Estoril: previa de la jornada 15 en el José Alvalade','Futbol24','https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-sporting-gd-estoril-dica/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Sporting CP|Estoril','Sporting Braga|Academico Viseu']
+ACIERTOS=[
+ ('Chelsea vs Aston Villa', '0-2', '88 % · partido del día · dom 21', 'GidStats', 'https://gidstats.com/football/premier-league/2026-12-21-1557521-chelsea-vs-aston-villa/'),
+ ('Rio Ave vs Benfica', '2-5', '85 % · dom 21', 'GidStats', 'https://gidstats.com/es/futbol/liga-portugal/2026-12-21-1575578-rio-ave-benfica/'),
+ ('Athletic Club vs Real Betis', '2-1', '80 % · dom 21', 'GidStats', 'https://gidstats.com/es/futbol/la-liga/2026-12-21-1570494-athletic-club-real-betis/'),
+]
+LLEGAN={
+ 'Sporting CP|Estoril': ['Sporting es 3.º con 30 puntos (31 goles a favor y 15 en contra en 14 partidos)', 'Estoril es último (18.º) con 6 puntos y perdió sus 6 partidos fuera', 'Sporting viene de ganar 0-4 en Gil Vicente; Estoril, de su primera victoria (2-0 al Santa Clara)', 'Fuentes: Futbol24 y Sportschau'],
+ 'Sporting Braga|Academico Viseu': ['Braga (7.º) y Académico de Viseu (8.º) empatan a 21 puntos', 'Braga marcó en sus 6 partidos de liga en casa; viene de perder 3-2 en Benfica', 'Viseu lleva 4 partidos de liga sin ganar y pierde a Luis Silva por sanción', 'Fuentes: Sports Mole y SportyTrader'],
+}

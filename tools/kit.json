@@ -1,48 +1,48 @@
 {
- "local": "Chelsea",
- "fecha_larga": "Lunes 21 de diciembre de 2026",
- "desde": "05:36",
+ "local": "Sporting CP",
+ "fecha_larga": "Martes 22 de diciembre de 2026",
+ "desde": "05:33",
  "contexto": [
-  "Chelsea en casa: 2,4 goles a favor y 1,6 en contra por partido.",
-  "Aston Villa viene de golear 0-6 al Coventry (Squawka).",
-  "8.º contra 9.º: Chelsea 23 puntos, Aston Villa 22 (Squawka)."
+  "Sporting es 3.º con 30 puntos: 31 goles a favor y 15 en contra en 14 partidos (Futbol24).",
+  "Estoril es último y perdió sus 6 partidos fuera: 3 goles a favor y 15 en contra (Futbol24).",
+  "Sporting ganó los últimos 5 duelos directos con Estoril (Sportschau)."
  ],
  "auditoria": {
-  "encabezado": "Así nos fue el domingo 20",
-  "titulo": "Premier, LaLiga, Serie A, Bundesliga, Eredivisie y Portugal",
+  "encabezado": "Así nos fue el domingo 21",
+  "titulo": "Premier League, LaLiga y Liga Portugal",
   "tiles": [
    [
-    "18/22",
+    "3/3",
     "Over 1.5: 2 goles o más",
     "verde"
    ],
    [
-    "✔ 3 goles",
-    "Partido del día (Cambuur 1-2 Groningen)",
+    "✔ 2 goles",
+    "Partido del día (Chelsea 0-2 Aston Villa)",
     "verde"
    ],
    [
-    "2/4",
+    "0/1",
     "Over 2.5 con señal (65 % o más)",
     "oro"
    ],
    [
-    "3/22",
+    "0/3",
     "Marcadores exactos",
     "oro"
    ]
   ],
-  "nota": "Acertamos el partido del día, Cambuur 1-2 Groningen (dimos Over 1.5 al 93 % · hubo 3 goles), y también Union Berlin 1-5 Hoffenheim (6 goles) y Atalanta 2-2 Napoli (4). Fallaron Go Ahead Eagles 0-0 Ajax (90 % · 0 goles), PSV 1-0 PEC Zwolle (86 % · 1 gol), Torino 1-0 Cagliari (82 % · 1 gol) y Getafe 1-0 Levante (70 % · 1 gol). Galería: 626/800 en Over 1.5 de 70 % o más."
+  "nota": "Acertamos el partido del día, Chelsea 0-2 Aston Villa (dimos Over 1.5 al 88 % · hubo 2 goles), y también Rio Ave 2-5 Benfica (85 % · 7 goles) y Athletic 2-1 Betis (80 % · 3 goles). Falló el Over 2.5 de Chelsea-Aston Villa (69 % · hubo 2 goles). Galería: 629/803 en Over 1.5 de 70 % o más."
  },
  "acierto": {
   "encabezado": "Partido del día de ayer",
-  "fecha": "domingo 20 de diciembre",
-  "local": "Cambuur",
-  "visita": "Groningen",
-  "liga": "Eredivisie",
-  "resultado": "1-2",
-  "over15": 93.4,
-  "goles": "3",
-  "sellado": "05:37 ECU del 20-dic"
+  "fecha": "domingo 21 de diciembre",
+  "local": "Chelsea",
+  "visita": "Aston Villa",
+  "liga": "Premier League",
+  "resultado": "0-2",
+  "over15": 87.8,
+  "goles": "2",
+  "sellado": "05:36 ECU del 21-dic"
  }
 }

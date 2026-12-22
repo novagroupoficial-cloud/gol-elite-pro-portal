@@ -1,11 +1,10 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — lunes 21-dic-2026 (rutina diaria). SportyTrader no accesible desde la rutina. Calendario: sport-flash.com (calendario 2026-12-21: mx UTC-6, es UTC+1, pt UTC+0) + footballwebpages.co.uk (Liga Portugal, diciembre) + depor.com. Resto de ligas sin partidos hoy (Serie A, Bundesliga, Eredivisie y Ligue 1 en parón o sin fecha; ligas de América terminadas).
-# SIN PRONÓSTICO: Liga Portugal Famalicão–FC Porto (15:45 ECU): en la base Famalicão lleva 13 PJ tras la J14 (falta un partido por verificar).
- ('13:45','POR','Rio Ave','Benfica'),
- ('15:00','ENG','Chelsea','Aston Villa'),
- ('15:00','ESP','Athletic Club','Real Betis'),
+P=[ # hora (Ecuador), liga, local, visita — martes 22-dic-2026 (rutina diaria). Calendario: scoutingstats.ai/es/fixtures/2026-12-22 + Sports Mole y futbol24 (18:45 y 20:45 hora de Lisboa, UTC+0) + SportyTrader (Braga–Viseu 22/12 13:45). Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie sin partidos de liga hoy; ligas de América terminadas.
+# Verificación con la tabla de futbol24 (J15): Braga 14 PJ 19-17, Viseu 14 PJ 18-19, Sporting 14 PJ 31-15, Estoril 13 PJ 8-23 = base.
+ ('13:45','POR','Sporting Braga','Academico Viseu'),
+ ('15:45','POR','Sporting CP','Estoril'),
 ]
 out=[]
 for h,lg,a,b in P:

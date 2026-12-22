@@ -1,0 +1,153 @@
+{
+ "fecha": "2026-12-21",
+ "auditado": "2026-12-22 ~05:40 ECU (rutina diaria)",
+ "partidos": 3,
+ "terminados": 3,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   3,
+   3
+  ],
+  "GOLES OPTIMISTAS": [
+   0,
+   0
+  ],
+  "Total >=70": [
+   3,
+   3
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   1
+  ],
+  "Marcadores exactos": [
+   0,
+   3
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   3,
+   3
+  ],
+  "GOLES OPTIMISTAS": [
+   0,
+   0
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   1
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Chelsea vs Aston Villa",
+  "over15": 87.8,
+  "resultado": "0-2",
+  "goles": 2,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://gidstats.com/football/premier-league/2026-12-21-1557521-chelsea-vs-aston-villa/"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [
+  "Chelsea 0-2 Aston Villa (Over 2.5 al 69 % · 2 goles)"
+ ],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "13:45",
+   "liga": "POR",
+   "local": "Rio Ave",
+   "visita": "Benfica",
+   "resultado": "2-5",
+   "estado": "terminado",
+   "over15": 84.9,
+   "over25": 64.1,
+   "marcador": "1-2",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "goles": 7,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://gidstats.com/es/futbol/liga-portugal/2026-12-21-1575578-rio-ave-benfica/"
+  },
+  {
+   "hora": "15:00",
+   "liga": "ENG",
+   "local": "Chelsea",
+   "visita": "Aston Villa",
+   "resultado": "0-2",
+   "estado": "terminado",
+   "over15": 87.8,
+   "over25": 69.2,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://gidstats.com/football/premier-league/2026-12-21-1557521-chelsea-vs-aston-villa/"
+  },
+  {
+   "hora": "15:00",
+   "liga": "ESP",
+   "local": "Athletic Club",
+   "visita": "Real Betis",
+   "resultado": "2-1",
+   "estado": "terminado",
+   "over15": 80.0,
+   "over25": 56.2,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-21 05:36 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://gidstats.com/es/futbol/la-liga/2026-12-21-1570494-athletic-club-real-betis/"
+  }
+ ],
+ "nota": "3 partidos del domingo 21-dic (Premier League, LaLiga y Liga Portugal), todos terminados; resultados de GidStats (ficha de cada partido con fecha 21-dic-2026, estado final y goleadores). Pronósticos sellados el 21-dic a las 05:36 ECU, sin modificar. No había data/2026-12-21/resultados-en-vivo.json y el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles, Over 2.5 con 3+.",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   43.8,
+   100.0
+  ],
+  "Total >=70": [
+   43.8,
+   100.0
+  ],
+  "Over 2.5 con señal >=65": [
+   0.0,
+   79.3
+  ]
+ }
+}

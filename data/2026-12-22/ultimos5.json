@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-22",
+ "nota": "Fase de medición Kaizen (no entra al modelo). Partidos de liga tomados de la base con fuente (tools/datos.py) y de Futbol24; la previa no da los últimos 5 con fecha, así que lo que falta queda como 'sin dato'.",
+ "partidos": {
+  "Sporting CP|Estoril": {
+   "local": [
+    "2026-12-12 Gil Vicente 0-4 Sporting CP (fuera, V) · https://www.espn.co.uk/football/match/_/gameId/401885372",
+    "2026-12-04 Sporting CP 3-2 Marítimo (casa, V) · https://www.fotmob.com/pt-PT/matches/sporting-cp-vs-maritimo/3aujqu",
+    "2026-11-29 FC Porto 2-0 Sporting CP (fuera, D) · https://www.espn.co.uk/football/match/_/gameId/401885387",
+    "sin dato",
+    "sin dato"
+   ],
+   "visita": [
+    "2026-12-12 Estoril 2-0 Santa Clara (casa, V) · https://www.espn.co.uk/football/match/_/gameId/401885373",
+    "2026-12-06 Estoril 0-0 Guimarães (casa, E) · https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/06/estoril-empata-sem-golos-e-continua-sem-vencer/496431/",
+    "2026-11-29 Gil Vicente 4-1 Estoril (fuera, D) · https://africa.espn.com/football/match/_/gameId/401885390",
+    "sin dato",
+    "sin dato"
+   ],
+   "fuente": "https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-sporting-gd-estoril-dica/",
+   "cuotas": {
+    "over25": "sin dato",
+    "under25": "sin dato",
+    "casa": "sin dato",
+    "url": "https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-sporting-gd-estoril-dica/"
+   }
+  }
+ }
+}

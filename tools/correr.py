@@ -1,10 +1,7 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — martes 22-dic-2026 (rutina diaria). Calendario: scoutingstats.ai/es/fixtures/2026-12-22 + Sports Mole y futbol24 (18:45 y 20:45 hora de Lisboa, UTC+0) + SportyTrader (Braga–Viseu 22/12 13:45). Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie sin partidos de liga hoy; ligas de América terminadas.
-# Verificación con la tabla de futbol24 (J15): Braga 14 PJ 19-17, Viseu 14 PJ 18-19, Sporting 14 PJ 31-15, Estoril 13 PJ 8-23 = base.
- ('13:45','POR','Sporting Braga','Academico Viseu'),
- ('15:45','POR','Sporting CP','Estoril'),
+P=[ # hora (Ecuador), liga, local, visita — miércoles 23-dic-2026 (rutina diaria 05:2x ECU). SIN PARTIDOS DE LIGA hoy en las ligas que sigue el portal (ver data/2026-12-23/sin-pronosticos.json). SportyTrader no accesible desde la rutina. Calendario revisado: footballwebpages.co.uk/20261223 y sport-news.co.uk (solo ligas escocesas y Essex Senior League), OddAlerts (Escocia y Liga Portugal 2: Portimonense–Lusitânia Lourosa) y canchallena (Super League de Grecia: Olympiacos–AEK). Liga Portugal cerró la J15 el martes 22; Premier vuelve el fin de semana del 26-27.
 ]
 out=[]
 for h,lg,a,b in P:

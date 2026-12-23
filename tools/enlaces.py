@@ -2301,3 +2301,11 @@ LLEGAN={
  'Sporting CP|Estoril': ['Sporting es 3.º con 30 puntos (31 goles a favor y 15 en contra en 14 partidos)', 'Estoril es último (18.º) con 6 puntos y perdió sus 6 partidos fuera', 'Sporting viene de ganar 0-4 en Gil Vicente; Estoril, de su primera victoria (2-0 al Santa Clara)', 'Fuentes: Futbol24 y Sportschau'],
  'Sporting Braga|Academico Viseu': ['Braga (7.º) y Académico de Viseu (8.º) empatan a 21 puntos', 'Braga marcó en sus 6 partidos de liga en casa; viene de perder 3-2 en Benfica', 'Viseu lleva 4 partidos de liga sin ganar y pierde a Luis Silva por sanción', 'Fuentes: Sports Mole y SportyTrader'],
 }
+
+# ---- Miércoles 23-dic-2026 (rutina diaria, revisado 05:50 ECU): sin partidos de liga hoy en las ligas que sigue el portal -> sin pronósticos.
+# Solo Escocia (ligas inferiores), Liga Portugal 2 y Super League de Grecia, fuera del modelo. Aciertos de la portada: martes 22 (2 de 2 en Over 1.5).
+LINK={}; PRED=[]; DEST=[]; LLEGAN={}
+ACIERTOS=[
+ ('Sporting CP vs Estoril', '3-1', '81 % · partido del día · mar 22', 'Golo FM', 'https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/'),
+ ('Sporting Braga vs Academico Viseu', '3-2', '77 % · mar 22', 'Sport.ua', 'https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22'),
+]

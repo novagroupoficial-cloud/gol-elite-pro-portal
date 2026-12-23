@@ -1,0 +1,133 @@
+{
+ "fecha": "2026-12-22",
+ "auditado": "2026-12-23 ~05:50 ECU (rutina diaria)",
+ "partidos": 2,
+ "terminados": 2,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ],
+  "Total >=70": [
+   2,
+   2
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   0,
+   2
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Sporting CP vs Estoril",
+  "over15": 81.2,
+  "resultado": "3-1",
+  "goles": 4,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "13:45",
+   "liga": "POR",
+   "local": "Sporting Braga",
+   "visita": "Academico Viseu",
+   "resultado": "3-2",
+   "estado": "terminado",
+   "over15": 77.3,
+   "over25": 52.2,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-22 05:33 ECU (UTC-5)",
+   "goles": 5,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22"
+  },
+  {
+   "hora": "15:45",
+   "liga": "POR",
+   "local": "Sporting CP",
+   "visita": "Estoril",
+   "resultado": "3-1",
+   "estado": "terminado",
+   "over15": 81.2,
+   "over25": 58.2,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-22 05:33 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/"
+  }
+ ],
+ "nota": "2 partidos del martes 22-dic (Liga Portugal, J15), ambos terminados. Resultados: Sporting Braga 3-2 Académico de Viseu (sport.ua, ficha con goles de Gabriel Silva 44', Mortimer 69', Pau Víctor 76' p., André Clovis 90' y Ricardo Horta 90' p.) y Sporting CP 3-1 Estoril (Golo FM, crónica del 22-dic: Begraoui 36'; Zalazar 49', Luís Guilherme 62', Ioannidis 75'; confirmado también por titulares de SAPO, DN y VAVEL). Pronósticos sellados el 22-dic a las 05:33 ECU, sin modificar. No había data/2026-12-22/resultados-en-vivo.json y el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles, Over 2.5 con 3+. Ninguno tenía señal de Over 2.5 (≥65 %), aunque ambos tuvieron 3 goles o más.",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   20.7,
+   100.0
+  ],
+  "GOLES OPTIMISTAS": [
+   20.7,
+   100.0
+  ],
+  "Total >=70": [
+   34.2,
+   100.0
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "fecha": "2026-12-23",
+ "revisado": "2026-12-23 05:50 ECU (UTC-5)",
+ "pronosticos": [],
+ "motivo": "Miércoles sin partidos de liga en las ligas que sigue el portal. Liga Portugal cerró la jornada 15 el martes 22 (Braga–Académico de Viseu y Sporting–Estoril); la Premier League vuelve el fin de semana de Boxing Day (26 y 27); LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie están en la pausa de fin de año; Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada. En el calendario del día solo aparecen ligas fuera de la cobertura del modelo: Escocia (Championship, League One y League Two), Liga Portugal 2 (Portimonense–Lusitânia Lourosa) y la Super League de Grecia (Olympiacos–AEK). El modelo Nova Gol solo pronostica las ligas con tablas de local y visitante verificadas en el sistema; no se inventan datos.",
+ "calendario_revisado": [
+  {
+   "fuente": "Football Web Pages · partidos del 23-dic-2026 (solo Escocia y Essex Senior League)",
+   "url": "https://www.footballwebpages.co.uk/20261223"
+  },
+  {
+   "fuente": "Sport-News · Christmas fixtures 2026 (miércoles 23: solo ligas escocesas)",
+   "url": "https://sport-news.co.uk/christmas-fixtures/"
+  },
+  {
+   "fuente": "OddAlerts · Bet of the Day, miércoles 23 de diciembre (Escocia y Liga Portugal 2)",
+   "url": "https://www.oddalerts.com/bet-of-the-day"
+  },
+  {
+   "fuente": "Cancha Llena (La Nación) · partidos del 23 de diciembre (Olympiacos–AEK, Grecia)",
+   "url": "https://canchallena.lanacion.com.ar/fecha/2026-12-23/"
+  },
+  {
+   "fuente": "SportyTrader: no accesible desde la rutina",
+   "url": "https://www.sportytrader.com/es/pronosticos/futbol/"
+  }
+ ],
+ "sin_pronostico": [
+  {
+   "competicion": "Ligas fuera de la cobertura del modelo",
+   "partidos": [
+    "Escocia: Arbroath–Inverness, Ayr–Morton, Alloa–East Fife, Ross County–Montrose, Elgin City–Forfar, Stranraer–Annan",
+    "Liga Portugal 2: Portimonense–Lusitânia Lourosa",
+    "Super League de Grecia: Olympiacos–AEK"
+   ]
+  }
+ ]
+}

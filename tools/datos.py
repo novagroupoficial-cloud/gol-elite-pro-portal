@@ -1261,6 +1261,15 @@ for _lg,_a,_ga,_gb,_b in MAR22:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# MIE23 (rutina 23-dic-2026): partidos de liga del martes 22-dic (los 2 pronosticados; resultados con fuente, ver data/2026-12-22/auditoria.json).
+MIE23=[
+ ('POR','Sporting Braga',3,2,'Academico Viseu'),  # https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22
+ ('POR','Sporting CP',3,1,'Estoril'),  # https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/
+]
+for _lg,_a,_ga,_gb,_b in MIE23:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

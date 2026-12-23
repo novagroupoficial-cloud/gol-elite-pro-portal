@@ -20,14 +20,11 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("ScoutingStats · partidos del martes 22 de diciembre de 2026","https://scoutingstats.ai/es/fixtures/2026-12-22"),
- ("Sports Mole · previa Braga vs Académico de Viseu (jornada 15)","https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html"),
- ("Futbol24 · previa Sporting vs Estoril (tabla de la jornada 15)","https://www.futbol24.com/pt/apostas-palpites/previa/22-12-2026-sporting-gd-estoril-dica/"),
- ("SportyTrader · Braga vs Académico de Viseu, 22 de diciembre","https://www.sportytrader.com/resultat-direct/sc-braga-academica-viseu-8597802/"),
- ("Sportschau · Sporting vs Estoril (ficha y duelos directos)","https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223957/sporting-cp_gd-estoril/info"),
- ("GidStats · Chelsea 0-2 Aston Villa (dom 21)","https://gidstats.com/football/premier-league/2026-12-21-1557521-chelsea-vs-aston-villa/"),
- ("GidStats · Rio Ave 2-5 Benfica (dom 21)","https://gidstats.com/es/futbol/liga-portugal/2026-12-21-1575578-rio-ave-benfica/"),
- ("GidStats · Athletic Club 2-1 Real Betis (dom 21)","https://gidstats.com/es/futbol/la-liga/2026-12-21-1570494-athletic-club-real-betis/"),
+ ("Sport.ua · Sporting Braga 3-2 Académico de Viseu (mar 22)","https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22"),
+ ("Golo FM · Sporting 3-1 Estoril (mar 22)","https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/"),
+ ("Football Web Pages · partidos del miércoles 23 (solo Escocia y ligas inferiores)","https://www.footballwebpages.co.uk/20261223"),
+ ("Sport-News · calendario de Navidad 2026 (miércoles 23: solo Escocia)","https://sport-news.co.uk/christmas-fixtures/"),
+ ("OddAlerts · partidos del miércoles 23 de diciembre","https://www.oddalerts.com/bet-of-the-day"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -183,7 +180,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Premier League, LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie no tienen partidos de liga hoy. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada.']
+SIN=['Hoy no juega ninguna de las ligas que seguimos: la Liga Portugal cerró la jornada 15 ayer martes; la Premier League vuelve el fin de semana de Boxing Day (26 y 27); LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie están en la pausa de fin de año. Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada.', 'Ligas fuera de nuestras tablas de local y visitante: Escocia (Ross County–Montrose, Ayr–Morton, Arbroath–Inverness y otros), Liga Portugal 2 (Portimonense–Lusitânia Lourosa) y la Super League de Grecia (Olympiacos–AEK).']
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -304,30 +301,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Martes 22 de diciembre de 2026 · 2 partidos con pronóstico (Liga Portugal, jornada 15), 1 con Over 1.5 de 80 % o más · sellado a las 05:33 (hora de Ecuador). Ayer domingo 21: 3 de 3 partidos con 2 goles o más y acertamos el partido del día (Chelsea 0-2 Aston Villa).</div>
+<div class="preview">Miércoles 23 de diciembre de 2026 · hoy sin pronósticos: no juega ninguna de las ligas que seguimos · revisado a las 05:50 (hora de Ecuador). Ayer, martes 22: 2 de 2 partidos con 2 goles o más y acertamos el partido del día, Sporting CP 3-1 Estoril (4 goles).</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Martes 22 de diciembre de 2026 · sellado 05:33 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Miércoles 23 de diciembre de 2026 · revisado 05:50 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Domingo 21: 3 de 3 partidos con 2 goles o más (los 3 con Over 1.5 de 80 % o más). Acertamos el partido del día, Chelsea 0-2 Aston Villa (dimos Over 1.5 al 88 % · hubo 2 goles), y también Rio Ave 2-5 Benfica (85 % · 7 goles) y Athletic Club 2-1 Real Betis (80 % · 3 goles). Lo decimos tal cual: el Over 2.5 de Chelsea-Aston Villa (69 %) falló, con 2 goles · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Martes 22 (Liga Portugal): 2 de 2 partidos con 2 goles o más. Acertamos el partido del día, Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles), y también Sporting Braga 3-2 Académico de Viseu (77 % · 5 goles). Lo decimos tal cual: ninguno tenía señal de Over 2.5 y el marcador sugerido (1-1) no salió en ninguno · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del martes</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del miércoles</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Martes 22 de diciembre de 2026 · sellado 05:33 ECU, solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Miércoles 23 de diciembre de 2026 · sin pronósticos (sin partidos de liga), solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: domingo 21 de diciembre</h3><p class="legal">3 partidos terminados (Premier League, LaLiga y Liga Portugal); resultados de GidStats (ver fuentes al pie).</p>
-<div class="kpis"><div class="kpi g"><b>✔ 2 goles</b><span>Partido del día: Chelsea 0-2 Aston Villa (88 %)</span></div><div class="kpi g"><b>3/3</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>3/3</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/1</b><span>Over 2.5 con señal (65 % o más)</span></div><div class="kpi"><b>0/3</b><span>Marcadores exactos</span></div></div>
-<p class="legal">Por categoría: GOLES ESTÁNDAR 3/3 (no hubo GOL ÉLITE, GOLES PLATINO ni GOLES OPTIMISTAS). Aciertos: Rio Ave 2-5 Benfica (dimos Over 1.5 al 85 % · hubo 7 goles), Chelsea 0-2 Aston Villa (88 % · 2 goles) y Athletic Club 2-1 Real Betis (80 % · 3 goles). Over 2.5 con señal: 0/1; falló Chelsea-Aston Villa (69 % · 2 goles). Marcadores exactos: 0/3. Acumulado de la galería (49 jornadas publicadas): 32/33 GOL ÉLITE y 629/803 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: martes 22 de diciembre</h3><p class="legal">2 partidos terminados (Liga Portugal, jornada 15); resultados de Sport.ua y Golo FM (ver fuentes al pie).</p>
+<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Sporting CP 3-1 Estoril (81 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>2/2</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi"><b>0/2</b><span>Marcadores exactos</span></div></div>
+<p class="legal">Por categoría: GOLES ESTÁNDAR 1/1 y GOLES OPTIMISTAS 1/1 (no hubo GOL ÉLITE ni GOLES PLATINO). Aciertos: Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles) y Sporting Braga 3-2 Académico de Viseu (77 % · 5 goles). Sin fallos en Over 1.5. Over 2.5: ninguno llegó a 65 % (58 % y 52 %), aunque ambos tuvieron 3 goles o más. Marcadores exactos: 0/2 (dimos 1-1). Acumulado de la galería (50 jornadas publicadas): 32/33 GOL ÉLITE y 631/805 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -338,7 +335,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-22"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-23"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});
@@ -348,9 +345,9 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 # Día sin partidos de liga (fecha FIFA, etc.): no hay pronósticos; se quitan las secciones del día y queda la auditoría.
 if SINP:
     _av='''<section class="hero" aria-label="Hoy sin pronósticos"><img src="data:image/jpeg;base64,'''+FOTO+'''" alt="Presentadora de Gol Élite Pro"><div class="hero-b"><div class="hero-k">Hoy no hay pronósticos</div>
-<div class="src">Jueves 17 de diciembre de 2026 · revisado a las 05:50 ECU</div>
-<h2>Jueves sin ligas: hoy solo hay copas</h2>
-<p>Ninguna de las ligas que seguimos juega hoy: solo hay Copa del Rey, Conference League y Carabao Cup, que el modelo Nova Gol no cubre porque usa tablas de liga de local y visitante. No inventamos números. Mañana viernes 18 vuelven la Serie A y la Bundesliga, y se juega la MLS Cup; el sábado 19, LaLiga y la Premier. Mientras tanto, la última auditoría: ayer miércoles 16 acertamos el partido del día, la final de la Liga BetPlay Bucaramanga 1-3 Santa Fe (dimos Over 1.5 al 68 % · hubo 4 goles).</p>
+<div class="src">Miércoles 23 de diciembre de 2026 · revisado a las 05:50 ECU</div>
+<h2>Miércoles sin ligas: hoy no pronosticamos</h2>
+<p>Ninguna de las ligas que seguimos juega hoy: la Liga Portugal cerró su jornada ayer y la Premier League vuelve el fin de semana de Boxing Day (26 y 27). Solo hay partidos de ligas que el modelo Nova Gol no cubre (Escocia, Liga Portugal 2, Grecia). No inventamos números. Mientras tanto, la última auditoría: ayer martes 22 acertamos 2 de 2 en Over 1.5, con el partido del día Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles).</p>
 <div class="src">+18 · Probabilidades estadísticas, no garantías · <a href="/galeria.html">Ver la galería de aciertos ↗</a></div></div></section>'''
     out=re.sub(r'<section class="hero".*?</section>',lambda m:_av,out,count=1,flags=re.S)
     for _sid in ('ranking','predicciones','destacados','llegan','partidos'):

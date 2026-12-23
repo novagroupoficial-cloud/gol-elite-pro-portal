@@ -1,48 +1,63 @@
 {
- "local": "Sporting CP",
- "fecha_larga": "Martes 22 de diciembre de 2026",
- "desde": "05:33",
- "contexto": [
-  "Sporting es 3.º con 30 puntos: 31 goles a favor y 15 en contra en 14 partidos (Futbol24).",
-  "Estoril es último y perdió sus 6 partidos fuera: 3 goles a favor y 15 en contra (Futbol24).",
-  "Sporting ganó los últimos 5 duelos directos con Estoril (Sportschau)."
- ],
- "auditoria": {
-  "encabezado": "Así nos fue el domingo 21",
-  "titulo": "Premier League, LaLiga y Liga Portugal",
-  "tiles": [
-   [
-    "3/3",
-    "Over 1.5: 2 goles o más",
-    "verde"
-   ],
-   [
-    "✔ 2 goles",
-    "Partido del día (Chelsea 0-2 Aston Villa)",
-    "verde"
-   ],
-   [
-    "0/1",
-    "Over 2.5 con señal (65 % o más)",
-    "oro"
-   ],
-   [
-    "0/3",
-    "Marcadores exactos",
-    "oro"
-   ]
+ "modo": "sin_partidos",
+ "fecha_larga": "Miércoles 23 de diciembre de 2026",
+ "desde": "05:50",
+ "sin_partidos": {
+  "titular": "HOY: SIN LIGAS",
+  "bajada": "Miércoles 23: no juega ninguna de nuestras ligas. No inventamos números: hoy no hay pronósticos.",
+  "titulo_historia": "Partido del día de ayer",
+  "partidos_del_dia": [
+   {"dia": "Martes 22 · Liga Portugal", "pct": "81", "local": "Sporting CP", "resultado": "3-1", "visita": "Estoril", "goles": "4"}
   ],
-  "nota": "Acertamos el partido del día, Chelsea 0-2 Aston Villa (dimos Over 1.5 al 88 % · hubo 2 goles), y también Rio Ave 2-5 Benfica (85 % · 7 goles) y Athletic 2-1 Betis (80 % · 3 goles). Falló el Over 2.5 de Chelsea-Aston Villa (69 % · hubo 2 goles). Galería: 629/803 en Over 1.5 de 70 % o más."
+  "resumen_corto": "Martes 22: 2 de 2 en Over 1.5 · 9 goles en 2 partidos",
+  "titulo_tiles": "Así nos fue el martes 22",
+  "tiles": [
+   ["2/2", "Over 1.5 (Liga Portugal)", "verde"],
+   ["✔ 4 goles", "Partido del día (Sporting 3-1 Estoril)", "verde"],
+   ["1/1", "GOLES ESTÁNDAR (80 a 89 %)", "verde"],
+   ["0/2", "Marcadores exactos (dimos 1-1)", "oro"]
+  ],
+  "desliza": "Desliza: los aciertos de ayer, nuestros números y la auditoría completa →",
+  "titulo_aciertos": "Aciertos del martes",
+  "sub_aciertos": "Martes 22 de diciembre",
+  "aciertos": [
+   ["Sporting CP", "Estoril", "3-1", "81", "4", "Partido del día · Liga Portugal (jornada 15)"],
+   ["Sporting Braga", "Académico de Viseu", "3-2", "77", "5", "Liga Portugal (jornada 15)"]
+  ],
+  "auditorias": [
+   {
+    "encabezado": "Nuestros números",
+    "titulo": "50 días en la galería · 947 partidos, cada uno con su fuente",
+    "tiles": [
+     ["5/5", "GOL ÉLITE (95 % o más)", "verde"],
+     ["57/68", "GOLES PLATINO (90 a 94 %)", "verde"],
+     ["62/73", "Over 1.5 de 90 % o más", "verde"],
+     ["37/49", "Partidos del día cumplidos", "verde"]
+    ],
+    "nota": "Lo decimos tal cual: GOLES PLATINO cumple 84 % (meta 90 %) y GOLES ESTÁNDAR 80 % (meta 80 %). Over 2.5 con señal: 117 de 189. Publicamos aciertos y fallos, y seguimos mejorando el modelo."
+   },
+   {
+    "encabezado": "Así nos fue el martes 22",
+    "titulo": "Martes 22 · Liga Portugal · 2 partidos con fuente",
+    "tiles": [
+     ["2/2", "Over 1.5 de 70 % o más", "verde"],
+     ["✔ 4 goles", "Partido del día (Sporting 3-1 Estoril)", "verde"],
+     ["0/0", "Over 2.5 con señal (ninguno llegó a 65 %)", "oro"],
+     ["0/2", "Marcadores exactos", "oro"]
+    ],
+    "nota": "Cumplieron Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles) y Sporting Braga 3-2 Académico de Viseu (77 % · hubo 5 goles). Sin fallos en Over 1.5. Over 2.5 sin señal (58 % y 52 %), aunque hubo 3 goles o más en los dos. Marcadores exactos: 0/2 (dimos 1-1)."
+   }
+  ]
  },
  "acierto": {
-  "encabezado": "Partido del día de ayer",
-  "fecha": "domingo 21 de diciembre",
-  "local": "Chelsea",
-  "visita": "Aston Villa",
-  "liga": "Premier League",
-  "resultado": "0-2",
-  "over15": 87.8,
-  "goles": "2",
-  "sellado": "05:36 ECU del 21-dic"
+  "encabezado": "Partido del día",
+  "fecha": "martes 22 de diciembre",
+  "local": "Sporting CP",
+  "visita": "Estoril",
+  "liga": "Liga Portugal",
+  "resultado": "3-1",
+  "over15": 81.2,
+  "goles": "4",
+  "sellado": "05:33 ECU del martes 22"
  }
 }

@@ -1,7 +1,7 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — miércoles 23-dic-2026 (rutina diaria 05:2x ECU). SIN PARTIDOS DE LIGA hoy en las ligas que sigue el portal (ver data/2026-12-23/sin-pronosticos.json). SportyTrader no accesible desde la rutina. Calendario revisado: footballwebpages.co.uk/20261223 y sport-news.co.uk (solo ligas escocesas y Essex Senior League), OddAlerts (Escocia y Liga Portugal 2: Portimonense–Lusitânia Lourosa) y canchallena (Super League de Grecia: Olympiacos–AEK). Liga Portugal cerró la J15 el martes 22; Premier vuelve el fin de semana del 26-27.
+P=[ # hora (Ecuador), liga, local, visita — jueves 24-dic-2026, Nochebuena (rutina diaria 05:2x ECU). SIN PARTIDOS DE LIGA hoy en las ligas que sigue el portal (ver data/2026-12-24/sin-pronosticos.json). SportyTrader no accesible desde la rutina. Calendario revisado: depor.com/resultados/2026-12-24 ("No hay partidos programados") y futboltotal.futbol/calendario/mensual/2026/12 (sin partidos el 24; siguiente fecha el 26). Premier vuelve el sábado 26 (Boxing Day).
 ]
 out=[]
 for h,lg,a,b in P:

@@ -2302,7 +2302,7 @@ LLEGAN={
  'Sporting Braga|Academico Viseu': ['Braga (7.º) y Académico de Viseu (8.º) empatan a 21 puntos', 'Braga marcó en sus 6 partidos de liga en casa; viene de perder 3-2 en Benfica', 'Viseu lleva 4 partidos de liga sin ganar y pierde a Luis Silva por sanción', 'Fuentes: Sports Mole y SportyTrader'],
 }
 
-# ---- Miércoles 23-dic-2026 (rutina diaria, revisado 05:50 ECU): sin partidos de liga hoy en las ligas que sigue el portal -> sin pronósticos.
+# ---- Jueves 24-dic-2026, Nochebuena (rutina diaria, revisado 05:40 ECU): sin partidos de liga hoy en las ligas que sigue el portal -> sin pronósticos. ACIERTOS = última jornada auditada (martes 22).
 # Solo Escocia (ligas inferiores), Liga Portugal 2 y Super League de Grecia, fuera del modelo. Aciertos de la portada: martes 22 (2 de 2 en Over 1.5).
 LINK={}; PRED=[]; DEST=[]; LLEGAN={}
 ACIERTOS=[

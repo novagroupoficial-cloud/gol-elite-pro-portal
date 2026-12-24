@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-24",
+ "revisado": "2026-12-24 05:40 ECU (UTC-5)",
+ "pronosticos": [],
+ "motivo": "Jueves 24 de diciembre (Nochebuena) sin partidos de liga en las ligas que sigue el portal. La Premier League vuelve el sábado 26 (Boxing Day); LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie están en la pausa de fin de año; Liga Portugal sin jornada hoy; Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada. En los calendarios revisados no hay partidos programados para hoy en ninguna liga. No se inventan datos.",
+ "calendario_revisado": [
+  {
+   "fuente": "Depor · resultados del 24-dic-2026: 'No hay partidos programados'",
+   "url": "https://depor.com/resultados/2026-12-24/"
+  },
+  {
+   "fuente": "Fútbol Total · calendario mensual de diciembre 2026 (salta del 23 al 26; sin entrada para el 24)",
+   "url": "https://futboltotal.futbol/calendario/mensual/2026/12"
+  },
+  {
+   "fuente": "SportyTrader: no accesible desde la rutina",
+   "url": "https://www.sportytrader.com/es/pronosticos/futbol/"
+  }
+ ],
+ "sin_pronostico": []
+}

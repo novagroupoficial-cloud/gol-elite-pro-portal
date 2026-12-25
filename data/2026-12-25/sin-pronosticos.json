@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-25",
+ "revisado": "2026-12-25 05:31 ECU (UTC-5)",
+ "pronosticos": [],
+ "motivo": "Viernes 25 de diciembre (Navidad) sin partidos de liga en las ligas que sigue el portal. La Premier League vuelve el sábado 26 (Boxing Day, primer partido Aston Villa–Leeds según SI); LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie están en la pausa de fin de año; Liga Portugal sin jornada hoy; Liga MX, LigaPro, Argentina, Perú, Brasileirão, Chile, Colombia y la MLS ya terminaron su temporada. Solo hay partidos de ligas fuera del modelo (p. ej. Arabia Saudí, Argelia, Irán, Siria, Copa de Israel, según una nota de FutbolPeruano cuya fecha de publicación es dudosa). No se inventan datos.",
+ "calendario_revisado": [
+  {
+   "fuente": "Depor · resultados del 25-dic-2026: 'No hay partidos programados'",
+   "url": "https://depor.com/resultados/2026-12-25/"
+  },
+  {
+   "fuente": "Sports Illustrated · calendario de Navidad de la Premier 2026-27 (sin partidos el 25; vuelve el sábado 26)",
+   "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+  },
+  {
+   "fuente": "FutbolPeruano · ligas con partidos el 25 de diciembre (solo ligas fuera del modelo; metadata de 2025)",
+   "url": "https://www.futbolperuano.com/futbol-internacional/noticias/hay-ligas-que-tienen-futbol-el-25-de-diciembre-556463"
+  },
+  {
+   "fuente": "SportyTrader: no accesible desde la rutina (WebFetch sin permiso en ejecución desatendida)",
+   "url": "https://www.sportytrader.com/es/pronosticos/futbol/"
+  }
+ ],
+ "sin_pronostico": []
+}

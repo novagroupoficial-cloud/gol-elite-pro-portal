@@ -1,10 +1,10 @@
 {
  "modo": "sin_partidos",
- "fecha_larga": "Jueves 24 de diciembre de 2026",
- "desde": "05:40",
+ "fecha_larga": "Viernes 25 de diciembre de 2026",
+ "desde": "05:31",
  "sin_partidos": {
   "titular": "HOY: SIN LIGAS",
-  "bajada": "Jueves 24, Nochebuena: no juega ninguna de nuestras ligas. No inventamos números: hoy no hay pronósticos. ¡Feliz Navidad!",
+  "bajada": "Viernes 25, Navidad: no juega ninguna de nuestras ligas. No inventamos números: hoy no hay pronósticos. Mañana vuelve la Premier. ¡Feliz Navidad!",
   "titulo_historia": "Último partido del día",
   "partidos_del_dia": [
    {

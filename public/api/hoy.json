@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-25",
- "actualizado": "2026-12-25 05:31 ECU (UTC-5)",
+ "fecha": "2026-12-26",
+ "actualizado": "2026-12-26 05:33 ECU (UTC-5)",
  "zona_horaria": "America/Guayaquil (UTC-5)",
  "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
- "fuente_sellada": "data/2026-12-25/pronosticos.json",
+ "fuente_sellada": "data/2026-12-26/pronosticos.json",
  "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
  "orden": "de mayor a menor Over 1.5",
  "resumen_del_dia": {
   "terminados": 0,
-  "total": 0,
+  "total": 7,
   "over15_70": [
    0,
    0
@@ -19,7 +19,217 @@
   ],
   "marcadores_exactos": 0
  },
- "rango_80_90": [],
- "todos": [],
+ "rango_80_90": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visitante": "Bournemouth",
+   "over15": 80.5,
+   "over25": 56.9,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 12,
+    "gc": 15
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visitante": "Bournemouth",
+   "over15": 80.5,
+   "over25": 56.9,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 12,
+    "gc": 15
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Newcastle",
+   "visitante": "Manchester City",
+   "over15": 78.7,
+   "over25": 54.3,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 10,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 13,
+    "gc": 9
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Ipswich Town",
+   "visitante": "Brentford",
+   "over15": 78.6,
+   "over25": 54.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 12
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 12,
+    "gc": 8
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Everton",
+   "visitante": "Sunderland",
+   "over15": 77.9,
+   "over25": 53.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 11,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 8,
+    "gc": 15
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 5,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Fulham",
+   "visitante": "Brighton",
+   "over15": 75.8,
+   "over25": 50.2,
+   "marcador": "1-1",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 12
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 8
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 6,
+   "hora_ecuador": "12:30",
+   "liga": "Premier League",
+   "local": "Hull City",
+   "visitante": "Liverpool",
+   "over15": 73.6,
+   "over25": 47.3,
+   "marcador": "1-1",
+   "goles_esperados": 2.6,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 12,
+    "gc": 6
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 11,
+    "gc": 8
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 7,
+   "hora_ecuador": "07:30",
+   "liga": "Premier League",
+   "local": "Aston Villa",
+   "visitante": "Leeds United",
+   "over15": 71.6,
+   "over25": 44.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 11
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 7,
+    "gc": 8
+   },
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
  "sin_pronostico": []
 }

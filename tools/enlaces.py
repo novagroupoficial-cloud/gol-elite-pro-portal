@@ -2309,3 +2309,24 @@ ACIERTOS=[
  ('Sporting CP vs Estoril', '3-1', '81 % · partido del día · mar 22', 'Golo FM', 'https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/'),
  ('Sporting Braga vs Academico Viseu', '3-2', '77 % · mar 22', 'Sport.ua', 'https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22'),
 ]
+
+# ---- Sábado 26-dic-2026, Boxing Day (rutina diaria, sellado 05:31 ECU): 7 partidos de la Premier League (jornada 17).
+# 1 con Over 1.5 de 80 % o más (Tottenham–Bournemouth, partido del día). El viernes 25 no hubo partidos: ACIERTOS = última jornada auditada (martes 22).
+LINK={
+ 'Aston Villa|Leeds United':('Aston Villa vs Leeds United: pronóstico, bajas y alineaciones (jornada 17)','Sports Mole','https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html'),
+ 'Everton|Sunderland':('Everton vs Sunderland: pronóstico, bajas y alineaciones del Boxing Day','Sports Mole','https://sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html'),
+ 'Fulham|Brighton':('Fulham vs Brighton: pronóstico, bajas y alineaciones en Craven Cottage','Sports Mole','https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html'),
+ 'Ipswich Town|Brentford':('Ipswich Town vs Brentford: pronóstico, bajas y alineaciones en Portman Road','Sports Mole','https://sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html'),
+ 'Tottenham|Bournemouth':('Tottenham vs Bournemouth: pronóstico, bajas y alineaciones (jornada 17)','Sports Mole','https://sportsmole.co.uk/football/spurs/preview/spurs-vs-bournemouth-prediction-team-news-lineups_611718.html'),
+ 'Hull City|Liverpool':('Hull City vs Liverpool: la previa de Opta para el Boxing Day','Opta Analyst','https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026'),
+ 'Newcastle|Manchester City':('Newcastle vs Manchester City: pronóstico, bajas y alineaciones en St. James\' Park','Sports Mole','https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Newcastle|Manchester City','Hull City|Liverpool','Aston Villa|Leeds United']
+ACIERTOS=[
+ ('Sporting CP vs Estoril', '3-1', '81 % · partido del día · mar 22', 'Golo FM', 'https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/'),
+ ('Sporting Braga vs Academico Viseu', '3-2', '77 % · mar 22', 'Sport.ua', 'https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22'),
+]
+LLEGAN={
+ 'Tottenham|Bournemouth': ['Tottenham es 12.º con 20 puntos (17 goles a favor y 17 en contra en 16 partidos) y lleva 4 partidos de liga sin ganar', 'Bournemouth suma 23 puntos (22 a favor y 22 en contra) y ha recibido 15 goles en 7 partidos fuera', 'Evanilson lleva 6 goles y 5 asistencias; a Tottenham le faltan Xavi Simons, Odobert, Mudryk, Adarabioyo y Savio', 'Fuentes: Squawka, Sports Mole y 101 Great Goals'],
+}

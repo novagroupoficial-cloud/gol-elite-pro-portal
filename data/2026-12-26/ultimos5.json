@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-26",
+ "nota": "Fase de medición Kaizen: no entra al modelo. Últimos 5 partidos oficiales de liga (Premier League) según la previa de Squawka; Tottenham coincide con 101 Great Goals. Bournemouth jugó además la Copa de la Liga (Liverpool 4-2 Bournemouth, 16-dic) y la Europa League (Bournemouth 2-3 Viktoria Plzen, 10-dic), según 101 Great Goals y Sports Mole.",
+ "partidos": {
+  "Tottenham|Bournemouth": {
+   "local": [
+    "2026-12-19 Liverpool 2-1 Tottenham (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-12-14 Hull City 2-0 Tottenham (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-12-06 Tottenham 1-1 Arsenal (casa, E) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-12-03 Tottenham 1-1 Fulham (casa, E) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-11-29 Sunderland 0-2 Tottenham (fuera, V) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/"
+   ],
+   "visita": [
+    "2026-12-19 Bournemouth 1-1 Coventry City (casa, E) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-12-13 Arsenal 4-1 Bournemouth (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-12-05 Bournemouth 0-2 Hull City (casa, D) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-12-02 Bournemouth 0-0 Brighton (casa, E) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+    "2026-11-29 Fulham 1-2 Bournemouth (fuera, V) · https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/"
+   ],
+   "fuente": "https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/",
+   "cuotas": {
+    "over25": "sin dato",
+    "under25": 2.0,
+    "casa": "bet365 (Under 2.5 a +100 americano = 2,00 decimal, según Squawka; Over 2.5 no mostrada)",
+    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/"
+   }
+  }
+ }
+}

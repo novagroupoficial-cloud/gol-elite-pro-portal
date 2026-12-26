@@ -1,32 +1,25 @@
 {
- "modo": "sin_partidos",
- "fecha_larga": "Viernes 25 de diciembre de 2026",
+ "local": "Tottenham",
+ "fecha_larga": "Sábado 26 de diciembre de 2026",
  "desde": "05:31",
- "sin_partidos": {
-  "titular": "HOY: SIN LIGAS",
-  "bajada": "Viernes 25, Navidad: no juega ninguna de nuestras ligas. No inventamos números: hoy no hay pronósticos. Mañana vuelve la Premier. ¡Feliz Navidad!",
-  "titulo_historia": "Último partido del día",
-  "partidos_del_dia": [
-   {
-    "dia": "Martes 22 · Liga Portugal",
-    "pct": "81",
-    "local": "Sporting CP",
-    "resultado": "3-1",
-    "visita": "Estoril",
-    "goles": "4"
-   }
-  ],
-  "resumen_corto": "Última jornada (martes 22): 2 de 2 en Over 1.5 · 9 goles en 2 partidos",
-  "titulo_tiles": "Última jornada: martes 22",
+ "contexto": [
+  "Tottenham (12.º, 20 pts) lleva 4 partidos de liga sin ganar: perdió 2-0 en Hull y 2-1 en Anfield.",
+  "Bournemouth (23 pts) recibió 15 goles en sus 7 partidos fuera de casa.",
+  "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Adarabioyo y Savio. Fuentes: Squawka y Sports Mole."
+ ],
+ "sin_otros": "Hoy ningún otro partido llega a 80 %.",
+ "auditoria": {
+  "encabezado": "Así nos fue (martes 22)",
+  "titulo": "Ayer (Navidad) no jugaron nuestras ligas · Liga Portugal",
   "tiles": [
    [
     "2/2",
-    "Over 1.5 (Liga Portugal)",
+    "Over 1.5 de 70 % o más",
     "verde"
    ],
    [
     "✔ 4 goles",
-    "Partido del día (Sporting 3-1 Estoril)",
+    "Partido del día (Sporting 3-1 Estoril, 81 %)",
     "verde"
    ],
    [
@@ -40,82 +33,6 @@
     "oro"
    ]
   ],
-  "desliza": "Desliza: los últimos aciertos, nuestros números y la auditoría →",
-  "titulo_aciertos": "Últimos aciertos",
-  "sub_aciertos": "Martes 22 de diciembre",
-  "aciertos": [
-   [
-    "Sporting CP",
-    "Estoril",
-    "3-1",
-    "81",
-    "4",
-    "Partido del día · Liga Portugal (jornada 15)"
-   ],
-   [
-    "Sporting Braga",
-    "Académico de Viseu",
-    "3-2",
-    "77",
-    "5",
-    "Liga Portugal (jornada 15)"
-   ]
-  ],
-  "auditorias": [
-   {
-    "encabezado": "Nuestros números",
-    "titulo": "50 días en la galería · 947 partidos, cada uno con su fuente",
-    "tiles": [
-     [
-      "5/5",
-      "GOL ÉLITE (95 % o más)",
-      "verde"
-     ],
-     [
-      "57/68",
-      "GOLES PLATINO (90 a 94 %)",
-      "verde"
-     ],
-     [
-      "62/73",
-      "Over 1.5 de 90 % o más",
-      "verde"
-     ],
-     [
-      "37/49",
-      "Partidos del día cumplidos",
-      "verde"
-     ]
-    ],
-    "nota": "Lo decimos tal cual: GOLES PLATINO cumple 84 % (meta 90 %) y GOLES ESTÁNDAR 80 % (meta 80 %). Over 2.5 con señal: 117 de 189. Publicamos aciertos y fallos, y seguimos mejorando el modelo."
-   },
-   {
-    "encabezado": "Última jornada: martes 22",
-    "titulo": "Martes 22 · Liga Portugal · 2 partidos con fuente",
-    "tiles": [
-     [
-      "2/2",
-      "Over 1.5 de 70 % o más",
-      "verde"
-     ],
-     [
-      "✔ 4 goles",
-      "Partido del día (Sporting 3-1 Estoril)",
-      "verde"
-     ],
-     [
-      "0/0",
-      "Over 2.5 con señal (ninguno llegó a 65 %)",
-      "oro"
-     ],
-     [
-      "0/2",
-      "Marcadores exactos",
-      "oro"
-     ]
-    ],
-    "nota": "Cumplieron Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles) y Sporting Braga 3-2 Académico de Viseu (77 % · hubo 5 goles). Sin fallos en Over 1.5. Over 2.5 sin señal (58 % y 52 %), aunque hubo 3 goles o más en los dos. Marcadores exactos: 0/2 (dimos 1-1)."
-   }
-  ]
+  "nota": "Martes 22: Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles) y Sporting Braga 3-2 Académico de Viseu (77 % · 5 goles). Sin fallos en Over 1.5; ninguno tenía señal de Over 2.5 y el 1-1 no salió. Galería: 50 jornadas con aciertos y fallos."
  }
 }

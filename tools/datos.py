@@ -1270,6 +1270,23 @@ for _lg,_a,_ga,_gb,_b in MIE23:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# DOM27 (rutina 27-dic-2026): partidos de liga del sábado 26-dic (los 7 pronosticados, Premier J17; ver data/2026-12-26/auditoria.json)
+# + POR Santa Clara 1-1 Guimarães (J15, dom 20-dic; no se había sumado). Tras sumarlo, Santa Clara total 15 PJ 21-13 = tabla general
+# de footballwebpages (actualizada 22-dic-2026); Estrela Amadora 15 PJ 22-27 = tabla general (ya cuadraba).
+DOM27=[
+ ('ENG','Aston Villa',2,0,'Leeds United'),  # https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal/
+ ('ENG','Everton',0,2,'Sunderland'),  # https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/ · https://maineventtimes.com/football/boxing-day/
+ ('ENG','Fulham',0,4,'Brighton'),  # naijanews · maineventtimes
+ ('ENG','Ipswich Town',0,0,'Brentford'),  # naijanews · maineventtimes
+ ('ENG','Tottenham',1,0,'Bournemouth'),  # naijanews · maineventtimes
+ ('ENG','Hull City',1,1,'Liverpool'),  # https://www.thescore.com/epl/event/98428 · https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153643/hull-city_liverpool-fc/info
+ ('ENG','Newcastle',1,2,'Manchester City'),  # maineventtimes · https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-peru-domingo-27-de-diciembre-del-2026-horarios-y-canales-tv-ver-futbol-en-vivo-noticia-1724492 (titular)
+ ('POR','Santa Clara',1,1,'Guimaraes'),  # https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december
+]
+for _lg,_a,_ga,_gb,_b in DOM27:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

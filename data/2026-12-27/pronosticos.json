@@ -1,0 +1,130 @@
+[
+ {
+  "hora": "09:00",
+  "liga": "ENG",
+  "local": "Coventry City",
+  "visita": "Chelsea",
+  "casa": [
+   8,
+   12,
+   17
+  ],
+  "fuera": [
+   7,
+   11,
+   14
+  ],
+  "HG": 1.54,
+  "AG": 1.25,
+  "lambda_local": 1.67,
+  "lambda_visita": 1.63,
+  "goles_esperados": 3.3,
+  "over15": 85.0,
+  "over25": 64.1,
+  "under25": 35.9,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-27 05:32 ECU (UTC-5)",
+  "fuente_calendario": "El Espectador 25-dic-2026 (hora colombiana UTC-5) · RPP y Libero 26-dic-2026 (hora Perú UTC-5) · maineventtimes/101greatgoals (GMT) · sport-flash y footballwebpages (Liga Portugal, hora Portugal UTC+0). SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League hasta la jornada 17 parcial, 167 PJ, con los 7 partidos del 26-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ },
+ {
+  "hora": "10:30",
+  "liga": "POR",
+  "local": "Santa Clara",
+  "visita": "Estrela Amadora",
+  "casa": [
+   8,
+   12,
+   9
+  ],
+  "fuera": [
+   7,
+   12,
+   14
+  ],
+  "HG": 1.39,
+  "AG": 1.41,
+  "lambda_local": 1.61,
+  "lambda_visita": 1.4,
+  "goles_esperados": 3.0,
+  "over15": 81.1,
+  "over25": 57.9,
+  "under25": 42.1,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-27 05:32 ECU (UTC-5)",
+  "fuente_calendario": "El Espectador 25-dic-2026 (hora colombiana UTC-5) · RPP y Libero 26-dic-2026 (hora Perú UTC-5) · maineventtimes/101greatgoals (GMT) · sport-flash y footballwebpages (Liga Portugal, hora Portugal UTC+0). SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Liga Portugal; Santa Clara 1-1 Guimarães de la J15 sumado; totales de Santa Clara 15 PJ 21-13 y Estrela 15 PJ 22-27 = tabla general de footballwebpages, actualizada 22-dic-2026; control de sumas OK). Dashboard Gol 4.0 sin /api/dia."
+ },
+ {
+  "hora": "11:30",
+  "liga": "ENG",
+  "local": "Manchester United",
+  "visita": "Nottingham Forest",
+  "casa": [
+   7,
+   13,
+   16
+  ],
+  "fuera": [
+   8,
+   9,
+   14
+  ],
+  "HG": 1.54,
+  "AG": 1.25,
+  "lambda_local": 1.71,
+  "lambda_visita": 1.49,
+  "goles_esperados": 3.2,
+  "over15": 83.8,
+  "over25": 62.1,
+  "under25": 37.9,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-27 05:32 ECU (UTC-5)",
+  "fuente_calendario": "El Espectador 25-dic-2026 (hora colombiana UTC-5) · RPP y Libero 26-dic-2026 (hora Perú UTC-5) · maineventtimes/101greatgoals (GMT) · sport-flash y footballwebpages (Liga Portugal, hora Portugal UTC+0). SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League hasta la jornada 17 parcial, 167 PJ, con los 7 partidos del 26-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ },
+ {
+  "hora": "14:00",
+  "liga": "ENG",
+  "local": "Crystal Palace",
+  "visita": "Arsenal",
+  "casa": [
+   7,
+   11,
+   17
+  ],
+  "fuera": [
+   8,
+   9,
+   7
+  ],
+  "HG": 1.54,
+  "AG": 1.25,
+  "lambda_local": 1.31,
+  "lambda_visita": 1.53,
+  "goles_esperados": 2.8,
+  "over15": 78.5,
+  "over25": 53.9,
+  "under25": 46.1,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-27 05:32 ECU (UTC-5)",
+  "fuente_calendario": "El Espectador 25-dic-2026 (hora colombiana UTC-5) · RPP y Libero 26-dic-2026 (hora Perú UTC-5) · maineventtimes/101greatgoals (GMT) · sport-flash y footballwebpages (Liga Portugal, hora Portugal UTC+0). SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League hasta la jornada 17 parcial, 167 PJ, con los 7 partidos del 26-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ }
+]

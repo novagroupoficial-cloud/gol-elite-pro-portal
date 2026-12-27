@@ -2330,3 +2330,25 @@ ACIERTOS=[
 LLEGAN={
  'Tottenham|Bournemouth': ['Tottenham es 12.º con 20 puntos (17 goles a favor y 17 en contra en 16 partidos) y lleva 4 partidos de liga sin ganar', 'Bournemouth suma 23 puntos (22 a favor y 22 en contra) y ha recibido 15 goles en 7 partidos fuera', 'Evanilson lleva 6 goles y 5 asistencias; a Tottenham le faltan Xavi Simons, Odobert, Mudryk, Adarabioyo y Savio', 'Fuentes: Squawka, Sports Mole y 101 Great Goals'],
 }
+
+# ---- Domingo 27-dic-2026 (rutina diaria, sellado 05:32 ECU): 3 partidos de la Premier League (cierre de la jornada 17) y Santa Clara–Estrela (Liga Portugal, J16).
+# 3 con Over 1.5 de 80 % o más (Coventry–Chelsea, partido del día; Man United–Forest; Santa Clara–Estrela). ACIERTOS = sábado 26 (Premier, Boxing Day).
+LINK={
+ 'Coventry City|Chelsea':('Coventry vs Chelsea: el regreso de Palmer y João Pedro, y una defensa local que recibe 17 goles en casa','Football365','https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points'),
+ 'Santa Clara|Estrela Amadora':('Santa Clara – Estrela da Amadora: previa y pronóstico de la jornada 16 de la Liga Portugal','Sport.ua','https://sport.ua/uk/news/937304-santa-klara-eshtrela-amadora-prognoz-i-anons-na-match-16-go-turu-primeyri'),
+ 'Manchester United|Nottingham Forest':('Manchester United vs Nottingham Forest: pronóstico, bajas y alineaciones (jornada 17)','Sports Mole','https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html'),
+ 'Crystal Palace|Arsenal':('Crystal Palace vs Arsenal: pronóstico, bajas y alineaciones en Selhurst Park','Sports Mole','https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Coventry City|Chelsea','Crystal Palace|Arsenal','Manchester United|Nottingham Forest']
+COL.update({'Estrela Amadora':'#1a7f3c'})
+ACIERTOS=[
+ ('Fulham vs Brighton', '0-4', '76 % · sáb 26', 'Naija News', 'https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/'),
+ ('Newcastle vs Manchester City', '1-2', '79 % · sáb 26', 'Main Event Times', 'https://maineventtimes.com/football/boxing-day/'),
+ ('Everton vs Sunderland', '0-2', '78 % · sáb 26', 'Naija News', 'https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/'),
+ ('Hull City vs Liverpool', '1-1', '74 % · marcador exacto · sáb 26', 'theScore', 'https://www.thescore.com/epl/event/98428'),
+ ('Aston Villa vs Leeds United', '2-0', '72 % · sáb 26', '101 Great Goals', 'https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal/'),
+]
+LLEGAN={
+ 'Coventry City|Chelsea': ['Coventry es 15.º con 16 puntos: 17 goles a favor y 34 en contra; en casa recibió 17 goles en 8 partidos', 'Chelsea es 10.º con 23 puntos y 30 goles a favor; fuera recibió 14 goles en 7 partidos', 'Vuelven Cole Palmer y João Pedro (5 goles en 6 titularidades); Colwill, suspendido', 'Fuentes: Football365 y Squawka'],
+}

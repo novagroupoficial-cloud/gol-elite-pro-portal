@@ -1,38 +1,38 @@
 {
- "local": "Tottenham",
- "fecha_larga": "Sábado 26 de diciembre de 2026",
- "desde": "05:31",
+ "local": "Coventry City",
+ "fecha_larga": "Domingo 27 de diciembre de 2026",
+ "desde": "05:32",
  "contexto": [
-  "Tottenham (12.º, 20 pts) lleva 4 partidos de liga sin ganar: perdió 2-0 en Hull y 2-1 en Anfield.",
-  "Bournemouth (23 pts) recibió 15 goles en sus 7 partidos fuera de casa.",
-  "Bajas de Tottenham: Xavi Simons, Odobert, Mudryk, Adarabioyo y Savio. Fuentes: Squawka y Sports Mole."
+  "Coventry (15.º) recibió 17 goles en 8 partidos de casa.",
+  "Chelsea (10.º) marcó 30 goles, pero recibió 14 en 7 salidas.",
+  "Vuelven Palmer y João Pedro (Football365, Squawka)."
  ],
- "sin_otros": "Hoy ningún otro partido llega a 80 %.",
+ "sin_otros": "",
  "auditoria": {
-  "encabezado": "Así nos fue (martes 22)",
-  "titulo": "Ayer (Navidad) no jugaron nuestras ligas · Liga Portugal",
+  "encabezado": "Así nos fue ayer (sábado 26)",
+  "titulo": "Boxing Day · Premier League, jornada 17",
   "tiles": [
    [
-    "2/2",
+    "5/7",
     "Over 1.5 de 70 % o más",
     "verde"
    ],
    [
-    "✔ 4 goles",
-    "Partido del día (Sporting 3-1 Estoril, 81 %)",
-    "verde"
+    "✘ 1 gol",
+    "Partido del día (Tottenham 1-0 Bournemouth, 81 %)",
+    "dor"
    ],
    [
-    "1/1",
-    "GOLES ESTÁNDAR (80 a 89 %)",
-    "verde"
-   ],
-   [
-    "0/2",
-    "Marcadores exactos (dimos 1-1)",
+    "1/7",
+    "Marcador exacto (Hull 1-1 Liverpool)",
     "oro"
+   ],
+   [
+    "✔ 4 goles",
+    "Fulham 0-4 Brighton (dimos 76 %)",
+    "verde"
    ]
   ],
-  "nota": "Martes 22: Sporting CP 3-1 Estoril (dimos Over 1.5 al 81 % · hubo 4 goles) y Sporting Braga 3-2 Académico de Viseu (77 % · 5 goles). Sin fallos en Over 1.5; ninguno tenía señal de Over 2.5 y el 1-1 no salió. Galería: 50 jornadas con aciertos y fallos."
+  "nota": "Fallos: Tottenham 1-0 Bournemouth (dimos Over 1.5 al 81 % · hubo 1 gol) e Ipswich 0-0 Brentford (79 % · 0 goles). Aciertos: Fulham 0-4 Brighton (76 % · 4 goles), Newcastle 1-2 Man City (79 % · 3), Everton 0-2 Sunderland (78 % · 2), Hull 1-1 Liverpool (74 % · 2, marcador exacto) y Aston Villa 2-0 Leeds (72 % · 2). Galería: 51 jornadas con aciertos y fallos."
  }
 }

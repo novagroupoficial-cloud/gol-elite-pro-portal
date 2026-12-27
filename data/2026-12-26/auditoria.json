@@ -1,0 +1,230 @@
+{
+ "fecha": "2026-12-26",
+ "auditado": "2026-12-27 ~05:45 ECU (rutina diaria)",
+ "partidos": 7,
+ "terminados": 7,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   5,
+   6
+  ],
+  "Total >=70": [
+   5,
+   7
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   1,
+   7
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   5,
+   6
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Tottenham vs Bournemouth",
+  "over15": 80.5,
+  "resultado": "1-0",
+  "goles": 1,
+  "acierto": false,
+  "estado": "terminado",
+  "fuente": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/ · https://maineventtimes.com/football/boxing-day/"
+ },
+ "fallos_over15_70": [
+  "Ipswich Town 0-0 Brentford (Over 1.5 al 78,6 % · hubo 0 goles)",
+  "Tottenham 1-0 Bournemouth (Over 1.5 al 80,5 % · hubo 1 gol)"
+ ],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "07:30",
+   "liga": "ENG",
+   "local": "Aston Villa",
+   "visita": "Leeds United",
+   "resultado": "2-0",
+   "estado": "terminado",
+   "over15": 71.6,
+   "over25": 44.8,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal/ · https://maineventtimes.com/football/boxing-day/"
+  },
+  {
+   "hora": "10:00",
+   "liga": "ENG",
+   "local": "Everton",
+   "visita": "Sunderland",
+   "resultado": "0-2",
+   "estado": "terminado",
+   "over15": 77.9,
+   "over25": 53.2,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/ · https://maineventtimes.com/football/boxing-day/"
+  },
+  {
+   "hora": "10:00",
+   "liga": "ENG",
+   "local": "Fulham",
+   "visita": "Brighton",
+   "resultado": "0-4",
+   "estado": "terminado",
+   "over15": 75.8,
+   "over25": 50.2,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/ · https://maineventtimes.com/football/boxing-day/"
+  },
+  {
+   "hora": "10:00",
+   "liga": "ENG",
+   "local": "Ipswich Town",
+   "visita": "Brentford",
+   "resultado": "0-0",
+   "estado": "terminado",
+   "over15": 78.6,
+   "over25": 54.2,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 0,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/ · https://maineventtimes.com/football/boxing-day/"
+  },
+  {
+   "hora": "10:00",
+   "liga": "ENG",
+   "local": "Tottenham",
+   "visita": "Bournemouth",
+   "resultado": "1-0",
+   "estado": "terminado",
+   "over15": 80.5,
+   "over25": 56.9,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 1,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/ · https://maineventtimes.com/football/boxing-day/"
+  },
+  {
+   "hora": "12:30",
+   "liga": "ENG",
+   "local": "Hull City",
+   "visita": "Liverpool",
+   "resultado": "1-1",
+   "estado": "terminado",
+   "over15": 73.6,
+   "over25": 47.3,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": true,
+   "fuente": "https://www.thescore.com/epl/event/98428 · https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153643/hull-city_liverpool-fc/info"
+  },
+  {
+   "hora": "15:00",
+   "liga": "ENG",
+   "local": "Newcastle",
+   "visita": "Manchester City",
+   "resultado": "1-2",
+   "estado": "terminado",
+   "over15": 78.7,
+   "over25": 54.3,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-26 05:31 ECU (UTC-5)",
+   "goles": 3,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://maineventtimes.com/football/boxing-day/ · https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-peru-domingo-27-de-diciembre-del-2026-horarios-y-canales-tv-ver-futbol-en-vivo-noticia-1724492"
+  }
+ ],
+ "nota": "7 partidos del sábado 26-dic (Premier League J17, Boxing Day), todos terminados. Resultados: Aston Villa 2-0 Leeds (101greatgoals, Jackson 16' y autogol de Gruev), Everton 0-2 Sunderland (Angulo, Sadiki), Fulham 0-4 Brighton (Hinshelwood x2, Kostoulas, Ayari), Ipswich 0-0 Brentford, Tottenham 1-0 Bournemouth (Maddison 12'), Hull City 1-1 Liverpool (Mac Allister 45+2', Egan 60'; theScore y Sportschau) y Newcastle 1-2 Manchester City (maineventtimes y titular de RPP). Pronósticos sellados el 26-dic a las 05:31 ECU, sin modificar. No había data/2026-12-26/resultados-en-vivo.json y el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles, Over 2.5 con 3+. Fallaron Ipswich 0-0 Brentford y el partido del día Tottenham 1-0 Bournemouth (Over 1.5 al 80,5 %, 1 gol). Acertamos el marcador exacto 1-1 de Hull City–Liverpool. Ninguno tenía señal de Over 2.5 (≥65 %).",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   0.0,
+   79.3
+  ],
+  "GOLES OPTIMISTAS": [
+   43.6,
+   97.0
+  ],
+  "Total >=70": [
+   35.9,
+   91.8
+  ],
+  "Marcadores exactos": [
+   2.6,
+   51.3
+  ]
+ }
+}

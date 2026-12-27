@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 05:33 ECU",
+ "actualizado": "2026-12-27 05:35 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -50,9 +50,10 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-26"
  ],
- "partidos": 947,
+ "partidos": 954,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -65,11 +66,11 @@
   },
   "GOLES ESTÁNDAR": {
    "aciertos": 301,
-   "partidos": 377
+   "partidos": 378
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 383,
-   "partidos": 497
+   "aciertos": 388,
+   "partidos": 503
   }
  },
  "over90": {
@@ -80,7 +81,7 @@
  },
  "over80": {
   "aciertos": 363,
-  "partidos": 450
+  "partidos": 451
  },
  "over25_senal": {
   "aciertos": 117,
@@ -88,8 +89,8 @@
  },
  "partido_del_dia": {
   "aciertos": 37,
-  "dias": 49,
-  "racha_actual": 3,
+  "dias": 50,
+  "racha_actual": 0,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -482,6 +483,14 @@
     "goles": 4,
     "acierto": true,
     "over15": 81.2
+   },
+   {
+    "fecha": "2026-12-26",
+    "partido": "Tottenham vs Bournemouth",
+    "resultado": "1-0",
+    "goles": 1,
+    "acierto": false,
+    "over15": 80.5
    }
   ]
  },
@@ -512,14 +521,14 @@
   },
   {
    "franja": "80 a 89 %",
-   "partidos": 377,
+   "partidos": 378,
    "aciertos": 301,
-   "prometido": 83.8
+   "prometido": 83.7
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 347,
-   "aciertos": 261,
+   "partidos": 353,
+   "aciertos": 266,
    "prometido": 74.8
   },
   {
@@ -530,24 +539,69 @@
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-26",
   "partidos": [
    {
-    "hora": "15:45",
-    "local": "Sporting CP",
-    "visita": "Estoril",
-    "over15": 81.2,
-    "resultado": "3-1",
+    "hora": "10:00",
+    "local": "Tottenham",
+    "visita": "Bournemouth",
+    "over15": 80.5,
+    "resultado": "1-0",
+    "goles": 1,
+    "acierto": false
+   },
+   {
+    "hora": "15:00",
+    "local": "Newcastle",
+    "visita": "Manchester City",
+    "over15": 78.7,
+    "resultado": "1-2",
+    "goles": 3,
+    "acierto": true
+   },
+   {
+    "hora": "10:00",
+    "local": "Ipswich Town",
+    "visita": "Brentford",
+    "over15": 78.6,
+    "resultado": "0-0",
+    "goles": 0,
+    "acierto": false
+   },
+   {
+    "hora": "10:00",
+    "local": "Everton",
+    "visita": "Sunderland",
+    "over15": 77.9,
+    "resultado": "0-2",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "10:00",
+    "local": "Fulham",
+    "visita": "Brighton",
+    "over15": 75.8,
+    "resultado": "0-4",
     "goles": 4,
     "acierto": true
    },
    {
-    "hora": "13:45",
-    "local": "Sporting Braga",
-    "visita": "Academico Viseu",
-    "over15": 77.3,
-    "resultado": "3-2",
-    "goles": 5,
+    "hora": "12:30",
+    "local": "Hull City",
+    "visita": "Liverpool",
+    "over15": 73.6,
+    "resultado": "1-1",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "07:30",
+    "local": "Aston Villa",
+    "visita": "Leeds United",
+    "over15": 71.6,
+    "resultado": "2-0",
+    "goles": 2,
     "acierto": true
    }
   ]

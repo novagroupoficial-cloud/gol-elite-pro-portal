@@ -1,0 +1,63 @@
+{
+ "fecha": "2026-12-27",
+ "nota": "Fase de medición Kaizen: no entra al modelo. Últimos 5 partidos oficiales de liga según las previas de Squawka (Premier). Santa Clara–Estrela: ninguna previa abierta trae la lista con fechas y marcadores → sin dato (Sport.ua solo narra: Santa Clara 2-2 en Oporto, derrota con Estoril y 1-1 con Guimarães; Estrela derrota en Oporto, triunfo ante Gil Vicente y empates con Guimarães y Marítimo).",
+ "partidos": {
+  "Coventry City|Chelsea": {
+   "local": [
+    "2026-12-19 Bournemouth 1-1 Coventry City (fuera, E) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-12-13 Coventry City 0-6 Aston Villa (casa, D) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-12-05 Manchester United 3-1 Coventry City (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-12-01 Coventry City 2-0 Ipswich Town (casa, V) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-11-28 Leeds 3-0 Coventry City (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
+   ],
+   "visita": [
+    "2026-12-21 Chelsea 0-2 Aston Villa (casa, D) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-12-12 Manchester City 3-3 Chelsea (fuera, E) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-12-05 Chelsea 3-0 Liverpool (casa, V) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-12-02 Chelsea 2-1 Crystal Palace (casa, V) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+    "2026-11-27 Nottingham Forest 3-2 Chelsea (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/"
+   ],
+   "fuente": "https://www.squawka.com/ca/news/premier-league/match-preview-coventry-city-vs-chelsea-27-12-26-premier-league/",
+   "cuotas": {
+    "over25": 1.53,
+    "under25": "sin dato",
+    "casa": "bet365 (Over 2.5 a 8/15 fraccional = 1,53 decimal, según Squawka EN)",
+    "url": "https://www.squawka.com/en/news/previews/coventry-vs-chelsea-predictions-betting-tips-27-12-26/"
+   }
+  },
+  "Manchester United|Nottingham Forest": {
+   "local": [
+    "2026-12-20 Arsenal 3-2 Manchester United (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-12-13 Crystal Palace 2-1 Manchester United (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-12-05 Manchester United 3-1 Coventry City (casa, V) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-12-02 Newcastle 2-1 Manchester United (fuera, D) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-11-28 Manchester United 0-4 Brentford (casa, D) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/"
+   ],
+   "visita": [
+    "2026-12-20 Nottingham Forest 2-1 Everton (casa, V) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-12-13 Sunderland 2-2 Nottingham Forest (fuera, E) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-12-05 Nottingham Forest 0-0 Brighton (casa, E) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-12-02 Hull City 1-1 Nottingham Forest (fuera, E) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+    "2026-11-27 Nottingham Forest 3-2 Chelsea (casa, V) · https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/"
+   ],
+   "fuente": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+   "cuotas": {
+    "over25": 1.72,
+    "under25": "sin dato",
+    "casa": "bet365 (Over 2.5 a -138 americano = 1,72 decimal, según Squawka CA)",
+    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/"
+   }
+  },
+  "Santa Clara|Estrela Amadora": {
+   "local": "sin dato",
+   "visita": "sin dato",
+   "fuente": "https://sport.ua/uk/news/937304-santa-klara-eshtrela-amadora-prognoz-i-anons-na-match-16-go-turu-primeyri",
+   "cuotas": {
+    "over25": "sin dato",
+    "under25": "sin dato",
+    "casa": "sin dato (solo 1X2: Santa Clara 1,98 en Betano según LiveTipsPortal)",
+    "url": "https://www.livetipsportal.com/de/sportwetten-tipps/cd-santa-clara-estrela-amadora-2026-12-27/"
+   }
+  }
+ }
+}

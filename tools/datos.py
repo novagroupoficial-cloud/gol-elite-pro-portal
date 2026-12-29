@@ -1287,6 +1287,18 @@ for _lg,_a,_ga,_gb,_b in DOM27:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# MAR29 (rutina 29-dic-2026; la rutina del 28-dic no corrió): partidos de liga del domingo 27-dic (los 4 pronosticados; ver data/2026-12-27/auditoria.json).
+# Con esto ENG = J17 completa (170 PJ, 17 por equipo). POR: no se suman los partidos del lun 28-dic (Marítimo–Braga, Gil Vicente–Arouca, FC Porto–Nacional): sin resultado verificado en la rutina y no afectan a Benfica casa ni a Sporting fuera.
+MAR29=[
+ ('ENG','Coventry City',1,3,'Chelsea'),  # https://www.101greatgoals.com/match-reports/coventry-1-3-chelsea-report-result-goals-joao-pedro/ · https://sport.sky.it/calcio/premier-league/partite/2026/giornata-17/coventry-city-chelsea/video-highlights
+ ('ENG','Manchester United',2,0,'Nottingham Forest'),  # https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals/ · https://www.extra.ec/noticia/deportes/manchester-united-sale-descenso-cuatro-minutos-inspiracion-nottingham-forest-172034.html
+ ('ENG','Crystal Palace',1,1,'Arsenal'),  # https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals/
+ ('POR','Santa Clara',4,0,'Estrela Amadora'),  # https://observador.pt/2026/12/27/santa-clara-regressa-aos-triunfos-na-i-liga-com-goleada-ao-estrela-da-amadora/
+]
+for _lg,_a,_ga,_gb,_b in MAR29:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

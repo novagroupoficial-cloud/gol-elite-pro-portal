@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-12-29",
+ "nota": "Fase de medición Kaizen: no entra al modelo. Últimos 5 partidos oficiales (todas las competiciones) según la guía de forma de Sports Mole; la página no trae fechas → se anotan sin fecha, en orden del más antiguo al más reciente (orden inferido). Cuotas Over/Under 2.5: ninguna fuente abierta leída las muestra → sin dato.",
+ "partidos": {
+  "Benfica|Sporting CP": {
+   "local": [
+    "Nacional 0-4 Benfica (fuera, V, Liga) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Benfica 6-1 OFI Creta (casa, V) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Benfica 3-2 Sporting de Braga (casa, V, Liga) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Benfica 3-1 Tondela (casa, V) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Rio Ave 2-5 Benfica (fuera, V, Liga) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
+   ],
+   "visita": [
+    "Sporting CP 3-2 Marítimo (casa, V, Liga) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Roma 0-0 Sporting CP (fuera, E) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Gil Vicente 0-4 Sporting CP (fuera, V, Liga) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Sporting CP 7-1 Atlético CP (casa, V) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+    "Sporting CP 3-1 Estoril (casa, V, Liga) · https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
+   ],
+   "fechas": "sin dato",
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  }
+ }
+}

@@ -1,11 +1,11 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — domingo 27-dic-2026 (rutina diaria 05:2x ECU). Premier League J17 (3 partidos restantes) + Liga Portugal J16 (Santa Clara–Estrela). Calendario: El Espectador (25-dic, hora colombiana UTC-5) + RPP y Libero (26-dic, hora Perú UTC-5) + sport-flash (hora Portugal UTC+0) + footballwebpages. SportyTrader pronósticos no accesible desde la rutina. ECU = UTC-5.
- ('09:00','ENG','Coventry City','Chelsea'),
- ('10:30','POR','Santa Clara','Estrela Amadora'),
- ('11:30','ENG','Manchester United','Nottingham Forest'),
- ('14:00','ENG','Crystal Palace','Arsenal'),
+P=[ # hora (Ecuador), liga, local, visita — martes 29-dic-2026 (rutina diaria 05:2x ECU). Premier League J18 (3 partidos del martes) + Liga Portugal J16 (Benfica–Sporting). Calendario: footballwebpages 20261229 + SI (horas GMT, UK = UTC+0 → ECU −5 h) + futboltotal 2026-12-29 + T13; Liga Portugal: dnoticias/Lusa 26-dic (hora de Portugal UTC+0). SportyTrader no accesible desde la rutina. ECU = UTC-5.
+ ('14:30','ENG','Hull City','Leeds United'),
+ ('14:30','ENG','Tottenham','Brighton'),
+ ('15:15','ENG','Everton','Manchester City'),
+ ('15:45','POR','Benfica','Sporting CP'),
 ]
 out=[]
 for h,lg,a,b in P:

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 05:35 ECU",
+ "actualizado": "2026-12-29 05:37 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -51,9 +51,10 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
- "partidos": 954,
+ "partidos": 958,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -65,12 +66,12 @@
    "partidos": 68
   },
   "GOLES ESTÁNDAR": {
-   "aciertos": 301,
-   "partidos": 378
+   "aciertos": 304,
+   "partidos": 381
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 388,
-   "partidos": 503
+   "aciertos": 389,
+   "partidos": 504
   }
  },
  "over90": {
@@ -80,17 +81,17 @@
   "racha_max": 17
  },
  "over80": {
-  "aciertos": 363,
-  "partidos": 451
+  "aciertos": 366,
+  "partidos": 454
  },
  "over25_senal": {
   "aciertos": 117,
   "partidos": 189
  },
  "partido_del_dia": {
-  "aciertos": 37,
-  "dias": 50,
-  "racha_actual": 0,
+  "aciertos": 38,
+  "dias": 51,
+  "racha_actual": 1,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -491,6 +492,14 @@
     "goles": 1,
     "acierto": false,
     "over15": 80.5
+   },
+   {
+    "fecha": "2026-12-27",
+    "partido": "Coventry City vs Chelsea",
+    "resultado": "1-3",
+    "goles": 4,
+    "acierto": true,
+    "over15": 85.0
    }
   ]
  },
@@ -521,14 +530,14 @@
   },
   {
    "franja": "80 a 89 %",
-   "partidos": 378,
-   "aciertos": 301,
+   "partidos": 381,
+   "aciertos": 304,
    "prometido": 83.7
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 353,
-   "aciertos": 266,
+   "partidos": 354,
+   "aciertos": 267,
    "prometido": 74.8
   },
   {
@@ -539,68 +548,41 @@
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "partidos": [
    {
-    "hora": "10:00",
-    "local": "Tottenham",
-    "visita": "Bournemouth",
-    "over15": 80.5,
-    "resultado": "1-0",
-    "goles": 1,
-    "acierto": false
-   },
-   {
-    "hora": "15:00",
-    "local": "Newcastle",
-    "visita": "Manchester City",
-    "over15": 78.7,
-    "resultado": "1-2",
-    "goles": 3,
-    "acierto": true
-   },
-   {
-    "hora": "10:00",
-    "local": "Ipswich Town",
-    "visita": "Brentford",
-    "over15": 78.6,
-    "resultado": "0-0",
-    "goles": 0,
-    "acierto": false
-   },
-   {
-    "hora": "10:00",
-    "local": "Everton",
-    "visita": "Sunderland",
-    "over15": 77.9,
-    "resultado": "0-2",
-    "goles": 2,
-    "acierto": true
-   },
-   {
-    "hora": "10:00",
-    "local": "Fulham",
-    "visita": "Brighton",
-    "over15": 75.8,
-    "resultado": "0-4",
+    "hora": "09:00",
+    "local": "Coventry City",
+    "visita": "Chelsea",
+    "over15": 85.0,
+    "resultado": "1-3",
     "goles": 4,
     "acierto": true
    },
    {
-    "hora": "12:30",
-    "local": "Hull City",
-    "visita": "Liverpool",
-    "over15": 73.6,
-    "resultado": "1-1",
+    "hora": "11:30",
+    "local": "Manchester United",
+    "visita": "Nottingham Forest",
+    "over15": 83.8,
+    "resultado": "2-0",
     "goles": 2,
     "acierto": true
    },
    {
-    "hora": "07:30",
-    "local": "Aston Villa",
-    "visita": "Leeds United",
-    "over15": 71.6,
-    "resultado": "2-0",
+    "hora": "10:30",
+    "local": "Santa Clara",
+    "visita": "Estrela Amadora",
+    "over15": 81.1,
+    "resultado": "4-0",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "14:00",
+    "local": "Crystal Palace",
+    "visita": "Arsenal",
+    "over15": 78.5,
+    "resultado": "1-1",
     "goles": 2,
     "acierto": true
    }

@@ -1,0 +1,130 @@
+{
+ "fecha": "2026-12-29",
+ "actualizado": "2026-12-29 05:37 ECU (UTC-5)",
+ "zona_horaria": "America/Guayaquil (UTC-5)",
+ "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
+ "fuente_sellada": "data/2026-12-29/pronosticos.json",
+ "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
+ "orden": "de mayor a menor Over 1.5",
+ "resumen_del_dia": {
+  "terminados": 0,
+  "total": 4,
+  "over15_70": [
+   0,
+   0
+  ],
+  "over25_senal": [
+   0,
+   0
+  ],
+  "marcadores_exactos": 0
+ },
+ "rango_80_90": [],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "15:45",
+   "liga": "Liga Portugal",
+   "local": "Benfica",
+   "visitante": "Sporting CP",
+   "over15": 79.7,
+   "over25": 55.7,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 17,
+    "gc": 6
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 16,
+    "gc": 6
+   },
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "15:15",
+   "liga": "Premier League",
+   "local": "Everton",
+   "visitante": "Manchester City",
+   "over15": 78.4,
+   "over25": 53.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 15,
+    "gc": 10
+   },
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "14:30",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visitante": "Brighton",
+   "over15": 71.8,
+   "over25": 45.0,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 9,
+    "gf": 12,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 15,
+    "gc": 8
+   },
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "14:30",
+   "liga": "Premier League",
+   "local": "Hull City",
+   "visitante": "Leeds United",
+   "over15": 67.4,
+   "over25": 39.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.3,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 9,
+    "gf": 13,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 7,
+    "gc": 10
+   },
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
+ "sin_pronostico": []
+}

@@ -1,38 +1,49 @@
 {
- "local": "Coventry City",
- "fecha_larga": "Domingo 27 de diciembre de 2026",
- "desde": "05:32",
+ "local": "Benfica",
+ "fecha_larga": "Martes 29 de diciembre de 2026",
+ "desde": "05:34",
  "contexto": [
-  "Coventry (15.º) recibió 17 goles en 8 partidos de casa.",
-  "Chelsea (10.º) marcó 30 goles, pero recibió 14 en 7 salidas.",
-  "Vuelven Palmer y João Pedro (Football365, Squawka)."
+  "Benfica: 8 triunfos seguidos en la Liga y 46 goles, el mejor ataque.",
+  "Sporting ganó sus 3 últimas jornadas; perdió 1 de 7 fuera.",
+  "Pavlidis, 18 goles (Sports Mole, Observador)."
  ],
  "sin_otros": "",
  "auditoria": {
-  "encabezado": "Así nos fue ayer (sábado 26)",
-  "titulo": "Boxing Day · Premier League, jornada 17",
+  "encabezado": "Así nos fue el domingo 27",
+  "titulo": "Premier League J17 y Liga Portugal J16",
   "tiles": [
    [
-    "5/7",
+    "4/4",
     "Over 1.5 de 70 % o más",
     "verde"
    ],
    [
-    "✘ 1 gol",
-    "Partido del día (Tottenham 1-0 Bournemouth, 81 %)",
-    "dor"
+    "✔ 4 goles",
+    "Partido del día (Coventry 1-3 Chelsea, 85 %)",
+    "verde"
    ],
    [
-    "1/7",
-    "Marcador exacto (Hull 1-1 Liverpool)",
+    "1/4",
+    "Marcador exacto (Palace 1-1 Arsenal)",
     "oro"
    ],
    [
     "✔ 4 goles",
-    "Fulham 0-4 Brighton (dimos 76 %)",
+    "Santa Clara 4-0 Estrela (dimos 81 %)",
     "verde"
    ]
   ],
-  "nota": "Fallos: Tottenham 1-0 Bournemouth (dimos Over 1.5 al 81 % · hubo 1 gol) e Ipswich 0-0 Brentford (79 % · 0 goles). Aciertos: Fulham 0-4 Brighton (76 % · 4 goles), Newcastle 1-2 Man City (79 % · 3), Everton 0-2 Sunderland (78 % · 2), Hull 1-1 Liverpool (74 % · 2, marcador exacto) y Aston Villa 2-0 Leeds (72 % · 2). Galería: 51 jornadas con aciertos y fallos."
+  "nota": "Sin fallos en Over 1.5: Coventry 1-3 Chelsea (dimos Over 1.5 al 85 % · hubo 4 goles), Santa Clara 4-0 Estrela (81 % · 4), Man United 2-0 Forest (84 % · 2) y Crystal Palace 1-1 Arsenal (79 % · 2, marcador exacto). El lunes 28 no publicamos. Galería: 52 jornadas con aciertos y fallos."
+ },
+ "acierto": {
+  "encabezado": "Partido del día",
+  "fecha": "domingo 27-dic",
+  "local": "Coventry City",
+  "visita": "Chelsea",
+  "liga": "Premier League · jornada 17",
+  "resultado": "1-3",
+  "over15": 85.0,
+  "goles": "4",
+  "sellado": "05:32 ECU del 27-dic"
  }
 }

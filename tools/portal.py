@@ -20,13 +20,16 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("101 Great Goals · horarios del Boxing Day de la Premier League (25-dic-2026)","https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"),
- ("SportyTrader · ligas que siguen en competencia los últimos días del 2026","https://www.sportytrader.com/es/actualidad/cuales-son-las-ligas-que-siguen-en-competencia-los-ultimos-dias-del-2026/"),
- ("Sports Mole · previa Tottenham vs Bournemouth","https://sportsmole.co.uk/football/spurs/preview/spurs-vs-bournemouth-prediction-team-news-lineups_611718.html"),
- ("Squawka · previa Tottenham vs Bournemouth (tabla y últimos 5)","https://www.squawka.com/ca/news/premier-league/match-preview-tottenham-vs-bournemouth-26-12-26-premier-league/"),
- ("101 Great Goals · previa Tottenham vs Bournemouth","https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch/"),
- ("Sport.ua · Sporting Braga 3-2 Académico de Viseu (mar 22)","https://sport.ua/online/110137-braga-akademiku-de-vizeu-2026-12-22"),
- ("Golo FM · Sporting 3-1 Estoril (mar 22)","https://golo.fm/destaque/i-liga-sporting-vira-resultado-e-mantem-distancias-para-benfica-e-fc-porto/"),
+ ("Football Web Pages · Premier League, martes 29-dic-2026","https://www.footballwebpages.co.uk/premier-league/20261229"),
+ ("Sports Illustrated · calendario navideño de la Premier League 2026-27","https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"),
+ ("dnoticias.pt (Lusa) · programa de la jornada 16 de la I Liga","https://www.dnoticias.pt/2026/12/26/517450-despedida-de-2026-com-um-benfica-sporting-e-o-fc-porto-atento-a-luz/"),
+ ("Sports Mole · previa Benfica vs Sporting","https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"),
+ ("Observador · prognóstico Benfica vs Sporting","https://observador.pt/prognosticos/prognostico-benfica-vs-sporting-liga-portugal-betclic-29-12-2026/"),
+ ("Notícias ao Minuto · Benfica-Sporting: favoritismo encarnado","https://www.noticiasaominuto.com/desporto/3105316/benfica-sporting-favoritismo-encarnado-na-despedida-a-2026"),
+ ("101 Great Goals · Coventry 1-3 Chelsea (dom 27)","https://www.101greatgoals.com/match-reports/coventry-1-3-chelsea-report-result-goals-joao-pedro/"),
+ ("Observador · Santa Clara 4-0 Estrela da Amadora (dom 27)","https://observador.pt/2026/12/27/santa-clara-regressa-aos-triunfos-na-i-liga-com-goleada-ao-estrela-da-amadora/"),
+ ("101 Great Goals · Manchester United 2-0 Nottingham Forest (dom 27)","https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals/"),
+ ("101 Great Goals · Crystal Palace 1-1 Arsenal (dom 27)","https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals/"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -182,7 +185,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=[]  # domingo 27: los 4 partidos de liga del día (3 de Premier League y Santa Clara–Estrela de Liga Portugal) tienen datos verificados. LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie en pausa; Sudamérica, Liga MX y MLS terminaron su temporada.
+SIN=['Casa Pia vs Famalicão (Liga Portugal, 13:45 ECU): tablas de local y visitante incompletas tras la jornada 15 y sin fuente casa/fuera accesible hoy para verificarlas.']  # martes 29: LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie en pausa; Sudamérica, Liga MX y MLS terminaron su temporada; Championship y League One fuera del modelo.
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -303,30 +306,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Domingo 27 de diciembre de 2026 · cierre de la jornada 17 de la Premier League (3 partidos) y Santa Clara–Estrela en Liga Portugal · pronósticos sellados a las 05:32 (hora de Ecuador), antes del primer partido. Ayer, Boxing Day: 5 de 7 partidos con 2 goles o más y acertamos el marcador exacto de Hull City 1-1 Liverpool; el partido del día, Tottenham 1-0 Bournemouth, falló (1 gol).</div>
+<div class="preview">Martes 29 de diciembre de 2026 · jornada 18 de la Premier League (3 partidos) y el derbi Benfica–Sporting en Liga Portugal · pronósticos sellados a las 05:34 (hora de Ecuador), antes del primer partido. Última jornada auditada (domingo 27): 4 de 4 partidos con 2 goles o más, incluido el partido del día Coventry 1-3 Chelsea (dimos Over 1.5 al 85 % · hubo 4 goles), y el marcador exacto de Crystal Palace 1-1 Arsenal.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Domingo 27 de diciembre de 2026 · sellado 05:32 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Martes 29 de diciembre de 2026 · sellado 05:34 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Sábado 26, Boxing Day (Premier League): 5 de 7 partidos con 2 goles o más. Fulham 0-4 Brighton (dimos Over 1.5 al 76 % · hubo 4 goles), Newcastle 1-2 Manchester City (79 % · 3 goles) y el marcador exacto de Hull City 1-1 Liverpool (dimos 1-1). Lo decimos tal cual: fallamos el partido del día, Tottenham 1-0 Bournemouth (dimos Over 1.5 al 81 % · hubo 1 gol), e Ipswich 0-0 Brentford (79 % · 0 goles) · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Domingo 27 (última jornada con pronósticos; el lunes 28 no publicamos): 4 de 4 partidos con 2 goles o más. Coventry 1-3 Chelsea, el partido del día (dimos Over 1.5 al 85 % · hubo 4 goles), Santa Clara 4-0 Estrela da Amadora (81 % · 4 goles), Manchester United 2-0 Nottingham Forest (84 % · 2 goles) y el marcador exacto de Crystal Palace 1-1 Arsenal (dimos 1-1; 79 % · 2 goles) · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del domingo</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del martes</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Domingo 27 de diciembre de 2026 · sellado 05:32 ECU · Premier League (jornada 17) y Liga Portugal (jornada 16) · solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Martes 29 de diciembre de 2026 · sellado 05:34 ECU · Premier League (jornada 18) y Liga Portugal (jornada 16) · solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: sábado 26 de diciembre</h3><p class="legal">7 partidos terminados (Premier League, jornada 17, Boxing Day); resultados de 101 Great Goals, Naija News, Main Event Times, theScore, Sportschau y RPP.</p>
-<div class="kpis"><div class="kpi"><b>✘ 1 gol</b><span>Partido del día: Tottenham 1-0 Bournemouth (81 %)</span></div><div class="kpi"><b>0/1</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>5/6</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>5/7</b><span>Over 1.5 de 70 % o más (71 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi g"><b>1/7</b><span>Marcadores exactos (Hull 1-1 Liverpool)</span></div></div>
-<p class="legal">Por categoría: GOLES ESTÁNDAR 0/1 y GOLES OPTIMISTAS 5/6 (no hubo GOL ÉLITE ni GOLES PLATINO). Aciertos: Fulham 0-4 Brighton (dimos Over 1.5 al 76 % · hubo 4 goles), Newcastle 1-2 Manchester City (79 % · 3 goles), Everton 0-2 Sunderland (78 % · 2 goles), Hull City 1-1 Liverpool (74 % · 2 goles, marcador exacto) y Aston Villa 2-0 Leeds (72 % · 2 goles). Fallos: Tottenham 1-0 Bournemouth (81 % · 1 gol), el partido del día, e Ipswich 0-0 Brentford (79 % · 0 goles). Over 2.5: ninguno llegó a 65 %. Acumulado de la galería (51 jornadas publicadas): 32/33 GOL ÉLITE y 636/812 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: domingo 27 de diciembre</h3><p class="legal">4 partidos terminados (Premier League, jornada 17, y Liga Portugal, jornada 16); resultados de 101 Great Goals, Sky Sport Italia, Observador/Lusa y Extra. El lunes 28 no hubo pronósticos.</p>
+<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Coventry 1-3 Chelsea (85 %)</span></div><div class="kpi g"><b>3/3</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>4/4</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi g"><b>1/4</b><span>Marcadores exactos (Palace 1-1 Arsenal)</span></div></div>
+<p class="legal">Por categoría: GOLES ESTÁNDAR 3/3 y GOLES OPTIMISTAS 1/1 (no hubo GOL ÉLITE ni GOLES PLATINO). Aciertos: Coventry 1-3 Chelsea (dimos Over 1.5 al 85 % · hubo 4 goles), Santa Clara 4-0 Estrela da Amadora (81 % · 4 goles), Manchester United 2-0 Nottingham Forest (84 % · 2 goles) y Crystal Palace 1-1 Arsenal (79 % · 2 goles, marcador exacto). Sin fallos en Over 1.5. Over 2.5: ninguno llegó a 65 %. Acumulado de la galería (52 jornadas publicadas): 32/33 GOL ÉLITE y 640/816 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -337,7 +340,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-27"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-29"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

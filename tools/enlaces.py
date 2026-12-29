@@ -2352,3 +2352,23 @@ ACIERTOS=[
 LLEGAN={
  'Coventry City|Chelsea': ['Coventry es 15.º con 16 puntos: 17 goles a favor y 34 en contra; en casa recibió 17 goles en 8 partidos', 'Chelsea es 10.º con 23 puntos y 30 goles a favor; fuera recibió 14 goles en 7 partidos', 'Vuelven Cole Palmer y João Pedro (5 goles en 6 titularidades); Colwill, suspendido', 'Fuentes: Football365 y Squawka'],
 }
+
+# ---- Martes 29-dic-2026 (rutina diaria, sellado 05:34 ECU): 3 partidos de la Premier League (jornada 18) y Benfica–Sporting (Liga Portugal, J16).
+# 1 con Over 1.5 de 80 % o más (Benfica–Sporting, 79,7 → 80 %, partido del día). La rutina del 28 no corrió y el lunes 28 no hubo pronósticos: ACIERTOS = domingo 27.
+LINK={
+ 'Hull City|Leeds United':('Hull City vs Leeds: pronóstico, bajas y alineaciones (jornada 18)','Sports Mole','https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html'),
+ 'Tottenham|Brighton':('Tottenham vs Brighton: la mejor defensa y el ataque más goleador de la Premier visitan a los Spurs','Sports Mole','https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html'),
+ 'Everton|Manchester City':('Everton vs Manchester City: pronóstico, bajas y alineaciones (jornada 18)','Sports Mole','https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html'),
+ 'Benfica|Sporting CP':('Benfica – Sporting: ocho triunfos seguidos de las águilas ante el último derbi de 2026','Sports Mole','https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Everton|Manchester City','Tottenham|Brighton','Hull City|Leeds United']
+ACIERTOS=[
+ ('Coventry City vs Chelsea', '1-3', '85 % · partido del día · dom 27', '101 Great Goals', 'https://www.101greatgoals.com/match-reports/coventry-1-3-chelsea-report-result-goals-joao-pedro/'),
+ ('Santa Clara vs Estrela Amadora', '4-0', '81 % · dom 27', 'Observador', 'https://observador.pt/2026/12/27/santa-clara-regressa-aos-triunfos-na-i-liga-com-goleada-ao-estrela-da-amadora/'),
+ ('Manchester United vs Nottingham Forest', '2-0', '84 % · dom 27', '101 Great Goals', 'https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals/'),
+ ('Crystal Palace vs Arsenal', '1-1', '79 % · marcador exacto · dom 27', '101 Great Goals', 'https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals/'),
+]
+LLEGAN={
+ 'Benfica|Sporting CP': ['Benfica es segundo con 40 puntos, el ataque más goleador (46 goles) y 8 victorias seguidas en la Liga; 12 triunfos seguidos en la Luz', 'Sporting es tercero, a 7 puntos: ganó sus 3 últimas jornadas y perdió solo 1 de 7 partidos de liga fuera', 'Pavlidis lleva 18 goles (8 en los últimos 5 partidos); Benfica no deja su arco en cero hace 4 partidos', 'Fuentes: Sports Mole, Observador y Notícias ao Minuto'],
+}

@@ -1,0 +1,130 @@
+[
+ {
+  "hora": "14:30",
+  "liga": "ENG",
+  "local": "Hull City",
+  "visita": "Leeds United",
+  "casa": [
+   9,
+   13,
+   7
+  ],
+  "fuera": [
+   9,
+   7,
+   10
+  ],
+  "HG": 1.54,
+  "AG": 1.25,
+  "lambda_local": 1.35,
+  "lambda_visita": 0.92,
+  "goles_esperados": 2.3,
+  "over15": 67.4,
+  "over25": 39.8,
+  "under25": 60.2,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+  "fuente_calendario": "footballwebpages.co.uk/premier-league/20261229 + SI (calendario navideño Premier 2026-27, horas GMT) + futboltotal 2026-12-29 + T13 (27-dic-2026); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League J17 completa, 170 PJ, 17 por equipo, con los 3 partidos del 27-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ },
+ {
+  "hora": "14:30",
+  "liga": "ENG",
+  "local": "Tottenham",
+  "visita": "Brighton",
+  "casa": [
+   9,
+   12,
+   8
+  ],
+  "fuera": [
+   9,
+   15,
+   8
+  ],
+  "HG": 1.54,
+  "AG": 1.25,
+  "lambda_local": 1.23,
+  "lambda_visita": 1.24,
+  "goles_esperados": 2.5,
+  "over15": 71.8,
+  "over25": 45.0,
+  "under25": 55.0,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+  "fuente_calendario": "footballwebpages.co.uk/premier-league/20261229 + SI (calendario navideño Premier 2026-27, horas GMT) + futboltotal 2026-12-29 + T13 (27-dic-2026); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League J17 completa, 170 PJ, 17 por equipo, con los 3 partidos del 27-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ },
+ {
+  "hora": "15:15",
+  "liga": "ENG",
+  "local": "Everton",
+  "visita": "Manchester City",
+  "casa": [
+   8,
+   11,
+   10
+  ],
+  "fuera": [
+   8,
+   15,
+   10
+  ],
+  "HG": 1.54,
+  "AG": 1.25,
+  "lambda_local": 1.39,
+  "lambda_visita": 1.44,
+  "goles_esperados": 2.8,
+  "over15": 78.4,
+  "over25": 53.8,
+  "under25": 46.2,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+  "fuente_calendario": "footballwebpages.co.uk/premier-league/20261229 + SI (calendario navideño Premier 2026-27, horas GMT) + futboltotal 2026-12-29 + T13 (27-dic-2026); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League J17 completa, 170 PJ, 17 por equipo, con los 3 partidos del 27-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ },
+ {
+  "hora": "15:45",
+  "liga": "POR",
+  "local": "Benfica",
+  "visita": "Sporting CP",
+  "casa": [
+   7,
+   17,
+   6
+  ],
+  "fuera": [
+   7,
+   16,
+   6
+  ],
+  "HG": 1.41,
+  "AG": 1.4,
+  "lambda_local": 1.47,
+  "lambda_visita": 1.44,
+  "goles_esperados": 2.9,
+  "over15": 79.7,
+  "over25": 55.7,
+  "under25": 44.3,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+  "fuente_calendario": "dnoticias.pt/Lusa 26-dic-2026 (programa de la J16: Benfica–Sporting martes 29, 20:45 hora de Portugal UTC+0 → 15:45 ECU) + futboltotal 2026-12-29 + T13. SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Liga Portugal 2026/27, 128 PJ, con Santa Clara 4-0 Estrela del 27-dic sumado; Benfica y Sporting con 15 PJ = J15 completa; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+ }
+]

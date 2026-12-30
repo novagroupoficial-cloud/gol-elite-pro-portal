@@ -1,11 +1,14 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — martes 29-dic-2026 (rutina diaria 05:2x ECU). Premier League J18 (3 partidos del martes) + Liga Portugal J16 (Benfica–Sporting). Calendario: footballwebpages 20261229 + SI (horas GMT, UK = UTC+0 → ECU −5 h) + futboltotal 2026-12-29 + T13; Liga Portugal: dnoticias/Lusa 26-dic (hora de Portugal UTC+0). SportyTrader no accesible desde la rutina. ECU = UTC-5.
- ('14:30','ENG','Hull City','Leeds United'),
- ('14:30','ENG','Tottenham','Brighton'),
- ('15:15','ENG','Everton','Manchester City'),
- ('15:45','POR','Benfica','Sporting CP'),
+P=[ # hora (Ecuador), liga, local, visita — miércoles 30-dic-2026 (rutina diaria 05:2x ECU). Premier League J18 (7 partidos del miércoles) + Liga Portugal J16 (Estoril–Alverca, sin pronóstico: Alverca fuera incompleto en la base). Calendario: footballwebpages premier-league/20261230 + Betfred fixtures 30-12-2026 + SI (horas GMT, UK = UTC+0 → ECU −5 h) + web oficial del Newcastle (19:30). SportyTrader no accesible desde la rutina. ECU = UTC-5.
+ ('14:30','ENG','Coventry City','Brentford'),
+ ('14:30','ENG','Crystal Palace','Bournemouth'),
+ ('14:30','ENG','Fulham','Arsenal'),
+ ('14:30','ENG','Manchester United','Sunderland'),
+ ('14:30','ENG','Newcastle','Nottingham Forest'),
+ ('15:15','ENG','Aston Villa','Liverpool'),
+ ('15:15','ENG','Ipswich Town','Chelsea'),
 ]
 out=[]
 for h,lg,a,b in P:

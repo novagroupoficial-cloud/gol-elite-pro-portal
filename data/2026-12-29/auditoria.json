@@ -1,0 +1,175 @@
+{
+ "fecha": "2026-12-29",
+ "auditado": "2026-12-30 ~05:45 ECU (rutina diaria)",
+ "partidos": 4,
+ "terminados": 4,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   2,
+   3
+  ],
+  "Total >=70": [
+   2,
+   3
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   1,
+   4
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   1,
+   1
+  ],
+  "GOLES OPTIMISTAS": [
+   2,
+   3
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Benfica vs Sporting CP",
+  "over15": 79.7,
+  "resultado": "3-1",
+  "goles": 4,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.zerozero.pt/noticias/2026-12-29-benfica-sporting-cronica/1297329 · https://sapo.pt/artigo/benfica-sporting-3-1-aguias-vencem-o-derbi-e-ficam-a-tres-pontos-do-porto-6b3438c08a37cc8e25b4e5cc"
+ },
+ "fallos_over15_70": [
+  "Everton 0-0 Manchester City (Over 1.5 al 78,4 % · hubo 0 goles)"
+ ],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "14:30",
+   "liga": "ENG",
+   "local": "Hull City",
+   "visita": "Leeds United",
+   "resultado": "0-5",
+   "estado": "terminado",
+   "over15": 67.4,
+   "over25": 39.8,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "goles": 5,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619 · https://www.thescore.com/epl/event/98438 · https://www.wsls.com/sports/2026/12/29/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull/"
+  },
+  {
+   "hora": "14:30",
+   "liga": "ENG",
+   "local": "Tottenham",
+   "visita": "Brighton",
+   "resultado": "1-1",
+   "estado": "terminado",
+   "over15": 71.8,
+   "over25": 45.0,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "goles": 2,
+   "acierto_over15": true,
+   "acierto_over25": false,
+   "marcador_exacto": true,
+   "fuente": "https://www.espn.co.uk/football/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur · https://www.espn.com/soccer/report/_/gameId/401879186"
+  },
+  {
+   "hora": "15:15",
+   "liga": "ENG",
+   "local": "Everton",
+   "visita": "Manchester City",
+   "resultado": "0-0",
+   "estado": "terminado",
+   "over15": 78.4,
+   "over25": 53.8,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "goles": 0,
+   "acierto_over15": false,
+   "acierto_over25": false,
+   "marcador_exacto": false,
+   "fuente": "https://www.espn.co.uk/football/match/_/gameId/401879192 · https://www.skysports.com/football/everton-vs-manchester-city/report/559617 · https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169"
+  },
+  {
+   "hora": "15:45",
+   "liga": "POR",
+   "local": "Benfica",
+   "visita": "Sporting CP",
+   "resultado": "3-1",
+   "estado": "terminado",
+   "over15": 79.7,
+   "over25": 55.7,
+   "marcador": "1-1",
+   "categoria": "GOLES ESTÁNDAR",
+   "sellado": "2026-12-29 05:34 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.zerozero.pt/noticias/2026-12-29-benfica-sporting-cronica/1297329 · https://sapo.pt/artigo/benfica-sporting-3-1-aguias-vencem-o-derbi-e-ficam-a-tres-pontos-do-porto-6b3438c08a37cc8e25b4e5cc"
+  }
+ ],
+ "nota": "4 partidos del martes 29-dic (Premier League J18: 3; Liga Portugal J16: 1), todos terminados. Resultados: Hull City 0-5 Leeds United (Sky Sports, theScore, AP/WSLS), Tottenham 1-1 Brighton (ESPN), Everton 0-0 Manchester City (ESPN, Sky Sports, web oficial del City) y Benfica 3-1 Sporting CP (zerozero, SAPO). Pronósticos sellados el 29-dic a las 05:34 ECU, sin modificar. No había data/2026-12-29/resultados-en-vivo.json y el Dashboard Gol 4.0 no tiene URL pública para /api/dia: auditoría manual con medios. Over 1.5 acierta con 2+ goles, Over 2.5 con 3+. 3/4 en Over 1.5: falló Everton 0-0 Manchester City (78,4 %). El partido del día, Benfica–Sporting (Over 1.5 al 79,7 %), se cumplió con 4 goles. Marcador exacto 1-1 de Tottenham–Brighton. Ninguno tenía señal de Over 2.5 (≥65 %); Benfica–Sporting (55,7 %) y Hull–Leeds (39,8 %) tuvieron 3+ goles. Casa Pia–Famalicão no tenía pronóstico.",
+ "intervalo_wilson_95": {
+  "GOLES ESTÁNDAR": [
+   20.7,
+   100.0
+  ],
+  "GOLES OPTIMISTAS": [
+   20.8,
+   93.9
+  ],
+  "Total >=70": [
+   20.8,
+   93.9
+  ],
+  "Marcadores exactos": [
+   4.6,
+   69.9
+  ]
+ }
+}

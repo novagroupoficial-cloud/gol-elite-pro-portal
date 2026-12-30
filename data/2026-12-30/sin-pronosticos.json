@@ -1,0 +1,14 @@
+{
+ "fecha": "2026-12-30",
+ "revisado": "2026-12-30 05:37 ECU (UTC-5)",
+ "sin_pronostico": [
+  {
+   "hora": "15:15",
+   "liga": "POR",
+   "local": "Estoril",
+   "visita": "Alverca",
+   "motivo": "Alverca fuera tiene 6 PJ en la base y Sports Mole (28-dic) le cuenta 7 partidos de visita; además falta sumar Alverca 0-1 Gil Vicente. Sin tabla casa/fuera verificable accesible en la rutina (SoccerSTATS/footballwebpages bloqueadas). No se inventan datos."
+  }
+ ],
+ "otros": "Scottish Premiership, Liga Portugal 2, NI Premiership y ligas de Asia/África (30-dic) fuera del modelo. LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie en pausa; Liga MX, MLS y ligas sudamericanas sin partidos (footballwebpages 20261230, Betfred 30-12-2026)."
+}

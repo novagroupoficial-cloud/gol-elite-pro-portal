@@ -1299,6 +1299,18 @@ for _lg,_a,_ga,_gb,_b in MAR29:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# MIE30 (rutina 30-dic-2026): partidos de liga del martes 29-dic (los 4 pronosticados; ver data/2026-12-29/auditoria.json).
+# No se suma: Casa Pia–Famalicão (no pronosticado; tablas de ambos incompletas y sin resultado verificado en la rutina).
+MIE30=[
+ ('ENG','Hull City',0,5,'Leeds United'),  # https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619 · https://www.thescore.com/epl/event/98438
+ ('ENG','Tottenham',1,1,'Brighton'),  # https://www.espn.co.uk/football/match/_/gameId/401879186/brighton-hove-albion-tottenham-hotspur
+ ('ENG','Everton',0,0,'Manchester City'),  # https://www.espn.co.uk/football/match/_/gameId/401879192 · https://www.skysports.com/football/everton-vs-manchester-city/report/559617
+ ('POR','Benfica',3,1,'Sporting CP'),  # https://www.zerozero.pt/noticias/2026-12-29-benfica-sporting-cronica/1297329 · https://sapo.pt/artigo/benfica-sporting-3-1-aguias-vencem-o-derbi-e-ficam-a-tres-pontos-do-porto-6b3438c08a37cc8e25b4e5cc
+]
+for _lg,_a,_ga,_gb,_b in MIE30:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

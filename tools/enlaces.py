@@ -2372,3 +2372,28 @@ ACIERTOS=[
 LLEGAN={
  'Benfica|Sporting CP': ['Benfica es segundo con 40 puntos, el ataque más goleador (46 goles) y 8 victorias seguidas en la Liga; 12 triunfos seguidos en la Luz', 'Sporting es tercero, a 7 puntos: ganó sus 3 últimas jornadas y perdió solo 1 de 7 partidos de liga fuera', 'Pavlidis lleva 18 goles (8 en los últimos 5 partidos); Benfica no deja su arco en cero hace 4 partidos', 'Fuentes: Sports Mole, Observador y Notícias ao Minuto'],
 }
+
+# ---- Miércoles 30-dic-2026 (rutina diaria, sellado 05:37 ECU): 7 partidos de la Premier League (jornada 18). Estoril–Alverca (Liga Portugal) sin pronóstico.
+# 4 con Over 1.5 de 80 % o más (Crystal Palace–Bournemouth, partido del día; Man United–Sunderland; Coventry–Brentford; Ipswich–Chelsea). ACIERTOS = martes 29.
+LINK={
+ 'Coventry City|Brentford':('Coventry vs Brentford: pronóstico, bajas y alineaciones, primer duelo de ambos en la Premier','Sports Mole','https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html'),
+ 'Crystal Palace|Bournemouth':('Crystal Palace vs Bournemouth: pronóstico, estadísticas y alineaciones (jornada 18)','Squawka','https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/'),
+ 'Fulham|Arsenal':('Fulham vs Arsenal: el líder visita a un Fulham que lleva tres derrotas sin marcar','Sports Mole','https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html'),
+ 'Manchester United|Sunderland':('Manchester United vs Sunderland: pronóstico, bajas y alineaciones en Old Trafford','Sports Mole','https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html'),
+ 'Newcastle|Nottingham Forest':('Newcastle vs Nottingham Forest: pronóstico, bajas y alineaciones (jornada 18)','Sports Mole','https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html'),
+ 'Aston Villa|Liverpool':('Aston Villa vs Liverpool: 13 partidos invicto ante el cuarto de la tabla','Sports Mole','https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html'),
+ 'Ipswich Town|Chelsea':('Ipswich vs Chelsea: el colista recibe a un Chelsea pendiente de João Pedro','Sports Mole','https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Aston Villa|Liverpool','Fulham|Arsenal','Crystal Palace|Bournemouth','Ipswich Town|Chelsea']
+ACIERTOS=[
+ ('Benfica vs Sporting CP', '3-1', '80 % · partido del día · mar 29', 'zerozero', 'https://www.zerozero.pt/noticias/2026-12-29-benfica-sporting-cronica/1297329'),
+ ('Tottenham vs Brighton', '1-1', '72 % · marcador exacto · mar 29', 'ESPN', 'https://www.espn.com/soccer/report/_/gameId/401879186'),
+ ('Hull City vs Leeds United', '0-5', '67 % · mar 29', 'Sky Sports', 'https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619'),
+]
+LLEGAN={
+ 'Crystal Palace|Bournemouth': ['Crystal Palace es 19.º con 13 puntos: 23 goles a favor y 39 en contra; en casa recibió 18 en 8 partidos', 'Bournemouth es 12.º con 23 puntos (22 a favor y 23 en contra) y recibió 16 goles en 8 partidos fuera', 'Palace pierde a Mateta (5 goles); Evanilson y Tavernier llevan 6 goles cada uno', 'Fuentes: Squawka, Sportsgambler y The Football Faithful'],
+ 'Manchester United|Sunderland': ['Man United es 17.º, a 1 punto del descenso, y viene de dos triunfos seguidos en casa (2-0 a Forest)', 'Sunderland perdió sus 4 últimas visitas de liga con 10-1 en contra', 'Bruno Fernandes igualó las 19 asistencias de Henry en 2003; United sin Ugarte, Sesko, Baleba ni Yoro', 'Fuente: Sports Mole'],
+ 'Coventry City|Brentford': ['Coventry perdió 11 de 17 partidos y recibió 37 goles, la segunda peor defensa', 'Coventry lleva 4 partidos sin ganar (13 goles en contra en ese tramo)', 'Brentford es 7.º; Lewis-Potter lleva 5 goles y Rudoni (Coventry) 4 goles y 3 asistencias', 'Fuentes: Sports Mole y SoccerNews'],
+ 'Ipswich Town|Chelsea': ['Ipswich es último con 13 puntos y lleva 11 partidos de liga sin ganar; no marcó en 4 de sus últimos 5', 'Chelsea: 33 goles a favor; João Pedro lleva 8 goles en 8 partidos de liga, en duda por la rodilla', 'Chelsea tiene solo 1 arco en cero en sus últimos 8 partidos de liga', 'Fuente: Sports Mole'],
+}

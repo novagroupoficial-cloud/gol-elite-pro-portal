@@ -20,16 +20,18 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("Football Web Pages · Premier League, martes 29-dic-2026","https://www.footballwebpages.co.uk/premier-league/20261229"),
+ ("Football Web Pages · Premier League, miércoles 30-dic-2026","https://www.footballwebpages.co.uk/premier-league/20261230"),
+ ("Betfred Insights · partidos del 30-12-2026","https://insights.betfred.com/football/fixtures/30-12-2026/"),
  ("Sports Illustrated · calendario navideño de la Premier League 2026-27","https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"),
- ("dnoticias.pt (Lusa) · programa de la jornada 16 de la I Liga","https://www.dnoticias.pt/2026/12/26/517450-despedida-de-2026-com-um-benfica-sporting-e-o-fc-porto-atento-a-luz/"),
- ("Sports Mole · previa Benfica vs Sporting","https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"),
- ("Observador · prognóstico Benfica vs Sporting","https://observador.pt/prognosticos/prognostico-benfica-vs-sporting-liga-portugal-betclic-29-12-2026/"),
- ("Notícias ao Minuto · Benfica-Sporting: favoritismo encarnado","https://www.noticiasaominuto.com/desporto/3105316/benfica-sporting-favoritismo-encarnado-na-despedida-a-2026"),
- ("101 Great Goals · Coventry 1-3 Chelsea (dom 27)","https://www.101greatgoals.com/match-reports/coventry-1-3-chelsea-report-result-goals-joao-pedro/"),
- ("Observador · Santa Clara 4-0 Estrela da Amadora (dom 27)","https://observador.pt/2026/12/27/santa-clara-regressa-aos-triunfos-na-i-liga-com-goleada-ao-estrela-da-amadora/"),
- ("101 Great Goals · Manchester United 2-0 Nottingham Forest (dom 27)","https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals/"),
- ("101 Great Goals · Crystal Palace 1-1 Arsenal (dom 27)","https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals/"),
+ ("Squawka · previa Crystal Palace vs Bournemouth","https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/"),
+ ("The Football Faithful · Crystal Palace vs Bournemouth, pronóstico y cuotas","https://thefootballfaithful.com/crystal-palace-vs-afc-bournemouth-prediction-odds-30-12-2026/"),
+ ("Sports Mole · previa Manchester United vs Sunderland","https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"),
+ ("Sports Mole · previa Coventry vs Brentford","https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html"),
+ ("Sports Mole · previa Ipswich vs Chelsea","https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"),
+ ("zerozero · Benfica 3-1 Sporting (mar 29)","https://www.zerozero.pt/noticias/2026-12-29-benfica-sporting-cronica/1297329"),
+ ("Sky Sports · Hull City 0-5 Leeds (mar 29)","https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619"),
+ ("ESPN · Tottenham 1-1 Brighton (mar 29)","https://www.espn.com/soccer/report/_/gameId/401879186"),
+ ("ESPN · Everton 0-0 Manchester City (mar 29)","https://www.espn.co.uk/football/match/_/gameId/401879192"),
 ]
 
 ES.update({'U. Catolica': 'U. Católica', 'Nublense': 'Ñublense', 'OHiggins': "O'Higgins", 'U. Concepcion': 'U. de Concepción', 'Union La Calera': 'Unión La Calera', 'Freiburg': 'Friburgo', 'Napoli': 'Nápoles', 'Roma': 'Roma', 'Hoffenheim': 'Hoffenheim', 'Borussia Dortmund': 'Dortmund', 'Gimnasia LP': 'Gimnasia LP', 'Bragantino': 'Bragantino'})
@@ -185,7 +187,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=['Casa Pia vs Famalicão (Liga Portugal, 13:45 ECU): tablas de local y visitante incompletas tras la jornada 15 y sin fuente casa/fuera accesible hoy para verificarlas.']  # martes 29: LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie en pausa; Sudamérica, Liga MX y MLS terminaron su temporada; Championship y League One fuera del modelo.
+SIN=['Estoril vs Alverca (Liga Portugal, 15:15 ECU): a la tabla de visitante de Alverca le falta un partido y no hubo fuente casa/fuera accesible hoy para verificarla.']  # miércoles 30: LaLiga, Serie A, Bundesliga, Ligue 1 y Eredivisie en pausa; Sudamérica, Liga MX y MLS terminaron su temporada; Escocia y Liga Portugal 2 fuera del modelo.
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -306,30 +308,30 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Martes 29 de diciembre de 2026 · jornada 18 de la Premier League (3 partidos) y el derbi Benfica–Sporting en Liga Portugal · pronósticos sellados a las 05:34 (hora de Ecuador), antes del primer partido. Última jornada auditada (domingo 27): 4 de 4 partidos con 2 goles o más, incluido el partido del día Coventry 1-3 Chelsea (dimos Over 1.5 al 85 % · hubo 4 goles), y el marcador exacto de Crystal Palace 1-1 Arsenal.</div>
+<div class="preview">Miércoles 30 de diciembre de 2026 · cierre de la jornada 18 de la Premier League (7 partidos) · pronósticos sellados a las 05:37 (hora de Ecuador), antes del primer partido. Última jornada auditada (martes 29): 3 de 4 partidos con 2 goles o más, incluido el partido del día Benfica 3-1 Sporting (dimos Over 1.5 al 80 % · hubo 4 goles) y el marcador exacto de Tottenham 1-1 Brighton; falló Everton 0-0 Manchester City.</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Martes 29 de diciembre de 2026 · sellado 05:34 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Miércoles 30 de diciembre de 2026 · sellado 05:37 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Domingo 27 (última jornada con pronósticos; el lunes 28 no publicamos): 4 de 4 partidos con 2 goles o más. Coventry 1-3 Chelsea, el partido del día (dimos Over 1.5 al 85 % · hubo 4 goles), Santa Clara 4-0 Estrela da Amadora (81 % · 4 goles), Manchester United 2-0 Nottingham Forest (84 % · 2 goles) y el marcador exacto de Crystal Palace 1-1 Arsenal (dimos 1-1; 79 % · 2 goles) · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Martes 29: 3 de 4 partidos con 2 goles o más. Benfica 3-1 Sporting, el partido del día (dimos Over 1.5 al 80 % · hubo 4 goles), el marcador exacto de Tottenham 1-1 Brighton (dimos 1-1; 72 % · 2 goles) y Hull City 0-5 Leeds (67 % · 5 goles). Falló Everton 0-0 Manchester City (dimos Over 1.5 al 78 % · hubo 0 goles) · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del martes</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del miércoles</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Martes 29 de diciembre de 2026 · sellado 05:34 ECU · Premier League (jornada 18) y Liga Portugal (jornada 16) · solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Miércoles 30 de diciembre de 2026 · sellado 05:37 ECU · Premier League (jornada 18) · solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
-<section class="box" id="historial"><h3>Auditoría: domingo 27 de diciembre</h3><p class="legal">4 partidos terminados (Premier League, jornada 17, y Liga Portugal, jornada 16); resultados de 101 Great Goals, Sky Sport Italia, Observador/Lusa y Extra. El lunes 28 no hubo pronósticos.</p>
-<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Coventry 1-3 Chelsea (85 %)</span></div><div class="kpi g"><b>3/3</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi g"><b>4/4</b><span>Over 1.5 de 70 % o más (100 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi g"><b>1/4</b><span>Marcadores exactos (Palace 1-1 Arsenal)</span></div></div>
-<p class="legal">Por categoría: GOLES ESTÁNDAR 3/3 y GOLES OPTIMISTAS 1/1 (no hubo GOL ÉLITE ni GOLES PLATINO). Aciertos: Coventry 1-3 Chelsea (dimos Over 1.5 al 85 % · hubo 4 goles), Santa Clara 4-0 Estrela da Amadora (81 % · 4 goles), Manchester United 2-0 Nottingham Forest (84 % · 2 goles) y Crystal Palace 1-1 Arsenal (79 % · 2 goles, marcador exacto). Sin fallos en Over 1.5. Over 2.5: ninguno llegó a 65 %. Acumulado de la galería (52 jornadas publicadas): 32/33 GOL ÉLITE y 640/816 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
+<section class="box" id="historial"><h3>Auditoría: martes 29 de diciembre</h3><p class="legal">4 partidos terminados (Premier League, jornada 18, y Liga Portugal, jornada 16); resultados de ESPN, Sky Sports, theScore, zerozero y SAPO.</p>
+<div class="kpis"><div class="kpi g"><b>✔ 4 goles</b><span>Partido del día: Benfica 3-1 Sporting (80 %)</span></div><div class="kpi g"><b>1/1</b><span>GOLES ESTÁNDAR (80 a 89 %)</span></div><div class="kpi"><b>2/3</b><span>GOLES OPTIMISTAS (menos de 80 %)</span></div><div class="kpi"><b>2/3</b><span>Over 1.5 de 70 % o más (67 %)</span></div><div class="kpi"><b>0/0</b><span>Over 2.5 con señal (ninguno llegó a 65 %)</span></div><div class="kpi g"><b>1/4</b><span>Marcadores exactos (Tottenham 1-1 Brighton)</span></div></div>
+<p class="legal">Por categoría: GOLES ESTÁNDAR 1/1 y GOLES OPTIMISTAS 2/3 (no hubo GOL ÉLITE ni GOLES PLATINO). Aciertos: Benfica 3-1 Sporting (dimos Over 1.5 al 80 % · hubo 4 goles), Tottenham 1-1 Brighton (72 % · 2 goles, marcador exacto) y Hull City 0-5 Leeds (67 % · 5 goles). Fallo: Everton 0-0 Manchester City (dimos Over 1.5 al 78 % · hubo 0 goles). Over 2.5: ninguno llegó a 65 %. Acumulado de la galería (53 jornadas publicadas): 32/33 GOL ÉLITE y 642/819 en Over 1.5 de 70 % o más (78 %). Pronósticos sellados antes de cada partido y nunca modificados.</p><a class="cta" style="margin:0;justify-self:start" href="/galeria.html">Ver galería de aciertos →</a></section>
 <section class="box"><h3>Escala Nova Gol 4.0</h3><ul><li><span class="badge elite">GOL ÉLITE</span> Over 1.5 de 95 % o más</li><li><span class="badge plat">GOLES PLATINO</span> de 90 % a 94 %</li><li><span class="badge r80">GOLES ESTÁNDAR</span> de 80 % a 89 %</li><li><span class="badge r70">GOLES OPTIMISTAS</span> menos de 80 %</li></ul><p class="legal">Porcentajes redondeados: ,5 o más sube (94,8 → 95 %); menos de ,5 se queda (94,4 → 94 %).</p></section>
 <section class="box"><h3>Sin pronóstico hoy</h3><p class="legal">Sin datos verificables de local y visitante. No inventamos números.</p>{('<ul>'+''.join(f'<li>{e(s)}</li>' for s in SIN)+'</ul>') if SIN else '<p class="legal">Hoy todos los partidos revisados tienen datos verificados de local y visitante.</p>'}</section>
 <section class="box legal" id="fundadores"><h3>Uso responsable</h3><p>Análisis estadístico informativo para mayores de 18 años. La probabilidad no garantiza resultados ni promete ganancias.</p>
@@ -340,7 +342,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-29"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2026-12-30"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

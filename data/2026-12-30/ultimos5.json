@@ -1,0 +1,81 @@
+{
+ "fecha": "2026-12-30",
+ "nota": "Fase de medición Kaizen: no entra al modelo. Últimos 5 partidos oficiales de liga según las guías de forma de las previas (Sportsgambler con fechas; Sports Mole sin fechas → se anotan sin fecha, del más antiguo al más reciente, orden inferido). Cuotas Over/Under 2.5: solo aparecen para Crystal Palace–Bournemouth.",
+ "partidos": {
+  "Crystal Palace|Bournemouth": {
+   "local": [
+    "02-12 Chelsea 2-1 Crystal Palace (fuera, D) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "05-12 Aston Villa 3-3 Crystal Palace (fuera, E) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "13-12 Crystal Palace 2-1 Manchester United (casa, V) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "20-12 Sunderland 2-2 Crystal Palace (fuera, E) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "27-12 Crystal Palace 1-1 Arsenal (casa, E) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/"
+   ],
+   "visita": [
+    "02-12 Bournemouth 0-0 Brighton (casa, E) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "05-12 Bournemouth 0-2 Hull City (casa, D) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "13-12 Arsenal 4-1 Bournemouth (fuera, D) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "19-12 Bournemouth 1-1 Coventry City (casa, E) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/",
+    "26-12 Tottenham 1-0 Bournemouth (fuera, D) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/"
+   ],
+   "cuota_over25": 1.64,
+   "cuota_under25": 2.23,
+   "casa": "Grosvenor (vía The Football Faithful)",
+   "url_cuotas": "https://thefootballfaithful.com/crystal-palace-vs-afc-bournemouth-prediction-odds-30-12-2026/",
+   "cuotas_alternativas": "BetMGM: Over 2.5 -149 (≈1,67) / Under 2.5 +117 (≈2,17) · https://www.sportsgambler.com/betting-tips/football/crystal-palace-vs-bournemouth-prediction-lineups-odds-2026-12-30/"
+  },
+  "Manchester United|Sunderland": {
+   "local": [
+    "Newcastle 2-1 Manchester United (fuera, D) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Manchester United 3-1 Coventry City (casa, V) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Crystal Palace 2-1 Manchester United (fuera, D) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Arsenal 3-2 Manchester United (fuera, D) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Manchester United 2-0 Nottingham Forest (casa, V) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+   ],
+   "visita": [
+    "Liverpool 2-1 Sunderland (fuera, D) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Newcastle 0-1 Sunderland (fuera, V) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Sunderland 2-2 Nottingham Forest (casa, E) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Sunderland 2-2 Crystal Palace (casa, E) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+    "Everton 0-2 Sunderland (fuera, V) · https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+   ],
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Coventry City|Brentford": {
+   "local": [
+    "Coventry City 2-0 Ipswich Town (casa, V) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Manchester United 3-1 Coventry City (fuera, D) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Coventry City 0-6 Aston Villa (casa, D) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Bournemouth 1-1 Coventry City (fuera, E) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Coventry City 1-3 Chelsea (casa, D) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html"
+   ],
+   "visita": [
+    "Brentford 1-1 Arsenal (casa, E) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Brentford 1-1 Manchester City (casa, E) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Fulham 0-2 Brentford (fuera, V) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Brentford 1-4 Newcastle (casa, D) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "Ipswich Town 0-0 Brentford (fuera, E) · https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html"
+   ],
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  },
+  "Ipswich Town|Chelsea": {
+   "local": [
+    "Coventry City 2-0 Ipswich Town (fuera, D) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Leeds United 2-1 Ipswich Town (fuera, D) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Ipswich Town 0-3 Newcastle (casa, D) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Brighton 4-0 Ipswich Town (fuera, D) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Ipswich Town 0-0 Brentford (casa, E) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+   ],
+   "visita": [
+    "Chelsea 2-1 Crystal Palace (casa, V) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Chelsea 3-0 Liverpool (casa, V) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Manchester City 3-3 Chelsea (fuera, E) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Chelsea 0-2 Aston Villa (casa, D) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "Coventry City 1-3 Chelsea (fuera, V) · https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+   ],
+   "cuota_over25": "sin dato",
+   "cuota_under25": "sin dato"
+  }
+ }
+}

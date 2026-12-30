@@ -2,129 +2,204 @@
  {
   "hora": "14:30",
   "liga": "ENG",
-  "local": "Hull City",
-  "visita": "Leeds United",
+  "local": "Coventry City",
+  "visita": "Brentford",
   "casa": [
    9,
    13,
-   7
+   20
   ],
   "fuera": [
-   9,
-   7,
-   10
-  ],
-  "HG": 1.54,
-  "AG": 1.25,
-  "lambda_local": 1.35,
-  "lambda_visita": 0.92,
-  "goles_esperados": 2.3,
-  "over15": 67.4,
-  "over25": 39.8,
-  "under25": 60.2,
-  "marcador": "1-1",
-  "categoria": "GOLES OPTIMISTAS",
-  "senal_o25": "sin señal",
-  "aviso_mercado": null,
-  "modelo_version": "4.1",
-  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
-  "fuente_calendario": "footballwebpages.co.uk/premier-league/20261229 + SI (calendario navideño Premier 2026-27, horas GMT) + futboltotal 2026-12-29 + T13 (27-dic-2026); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
-  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League J17 completa, 170 PJ, 17 por equipo, con los 3 partidos del 27-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
- },
- {
-  "hora": "14:30",
-  "liga": "ENG",
-  "local": "Tottenham",
-  "visita": "Brighton",
-  "casa": [
-   9,
+   8,
    12,
    8
   ],
-  "fuera": [
-   9,
-   15,
-   8
-  ],
-  "HG": 1.54,
-  "AG": 1.25,
-  "lambda_local": 1.23,
-  "lambda_visita": 1.24,
-  "goles_esperados": 2.5,
-  "over15": 71.8,
-  "over25": 45.0,
-  "under25": 55.0,
-  "marcador": "1-1",
-  "categoria": "GOLES OPTIMISTAS",
-  "senal_o25": "sin señal",
-  "aviso_mercado": null,
-  "modelo_version": "4.1",
-  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
-  "fuente_calendario": "footballwebpages.co.uk/premier-league/20261229 + SI (calendario navideño Premier 2026-27, horas GMT) + futboltotal 2026-12-29 + T13 (27-dic-2026); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
-  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League J17 completa, 170 PJ, 17 por equipo, con los 3 partidos del 27-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
- },
- {
-  "hora": "15:15",
-  "liga": "ENG",
-  "local": "Everton",
-  "visita": "Manchester City",
-  "casa": [
-   8,
-   11,
-   10
-  ],
-  "fuera": [
-   8,
-   15,
-   10
-  ],
-  "HG": 1.54,
-  "AG": 1.25,
-  "lambda_local": 1.39,
-  "lambda_visita": 1.44,
-  "goles_esperados": 2.8,
-  "over15": 78.4,
-  "over25": 53.8,
-  "under25": 46.2,
-  "marcador": "1-1",
-  "categoria": "GOLES OPTIMISTAS",
-  "senal_o25": "sin señal",
-  "aviso_mercado": null,
-  "modelo_version": "4.1",
-  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
-  "fuente_calendario": "footballwebpages.co.uk/premier-league/20261229 + SI (calendario navideño Premier 2026-27, horas GMT) + futboltotal 2026-12-29 + T13 (27-dic-2026); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
-  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League J17 completa, 170 PJ, 17 por equipo, con los 3 partidos del 27-dic sumados; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
- },
- {
-  "hora": "15:45",
-  "liga": "POR",
-  "local": "Benfica",
-  "visita": "Sporting CP",
-  "casa": [
-   7,
-   17,
-   6
-  ],
-  "fuera": [
-   7,
-   16,
-   6
-  ],
-  "HG": 1.41,
-  "AG": 1.4,
-  "lambda_local": 1.47,
-  "lambda_visita": 1.44,
-  "goles_esperados": 2.9,
-  "over15": 79.7,
-  "over25": 55.7,
-  "under25": 44.3,
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.31,
+  "lambda_visita": 1.66,
+  "goles_esperados": 3.0,
+  "over15": 80.5,
+  "over25": 57.0,
+  "under25": 43.0,
   "marcador": "1-1",
   "categoria": "GOLES ESTÁNDAR",
   "senal_o25": "informativa",
   "aviso_mercado": null,
-  "modelo_version": "4.1",
-  "sellado": "2026-12-29 05:34 ECU (UTC-5)",
-  "fuente_calendario": "dnoticias.pt/Lusa 26-dic-2026 (programa de la J16: Benfica–Sporting martes 29, 20:45 hora de Portugal UTC+0 → 15:45 ECU) + futboltotal 2026-12-29 + T13. SportyTrader no accesible desde la rutina.",
-  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Liga Portugal 2026/27, 128 PJ, con Santa Clara 4-0 Estrela del 27-dic sumado; Benfica y Sporting con 15 PJ = J15 completa; control GF casa = GC fuera y PJ casa = PJ fuera OK). Dashboard Gol 4.0 sin /api/dia."
+  "modelo_version": "4.1"
+ },
+ {
+  "hora": "14:30",
+  "liga": "ENG",
+  "local": "Crystal Palace",
+  "visita": "Bournemouth",
+  "casa": [
+   8,
+   12,
+   18
+  ],
+  "fuera": [
+   8,
+   12,
+   16
+  ],
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.67,
+  "lambda_visita": 1.65,
+  "goles_esperados": 3.3,
+  "over15": 85.2,
+  "over25": 64.4,
+  "under25": 35.6,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1"
+ },
+ {
+  "hora": "14:30",
+  "liga": "ENG",
+  "local": "Fulham",
+  "visita": "Arsenal",
+  "casa": [
+   8,
+   8,
+   16
+  ],
+  "fuera": [
+   9,
+   10,
+   8
+  ],
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.13,
+  "lambda_visita": 1.43,
+  "goles_esperados": 2.6,
+  "over15": 73.4,
+  "over25": 47.0,
+  "under25": 53.0,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1"
+ },
+ {
+  "hora": "14:30",
+  "liga": "ENG",
+  "local": "Manchester United",
+  "visita": "Sunderland",
+  "casa": [
+   8,
+   15,
+   16
+  ],
+  "fuera": [
+   9,
+   10,
+   15
+  ],
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.69,
+  "lambda_visita": 1.43,
+  "goles_esperados": 3.1,
+  "over15": 82.6,
+  "over25": 60.2,
+  "under25": 39.8,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1"
+ },
+ {
+  "hora": "14:30",
+  "liga": "ENG",
+  "local": "Newcastle",
+  "visita": "Nottingham Forest",
+  "casa": [
+   9,
+   11,
+   13
+  ],
+  "fuera": [
+   9,
+   9,
+   16
+  ],
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.49,
+  "lambda_visita": 1.23,
+  "goles_esperados": 2.7,
+  "over15": 76.5,
+  "over25": 51.1,
+  "under25": 48.9,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1"
+ },
+ {
+  "hora": "15:15",
+  "liga": "ENG",
+  "local": "Aston Villa",
+  "visita": "Liverpool",
+  "casa": [
+   9,
+   13,
+   11
+  ],
+  "fuera": [
+   8,
+   12,
+   9
+  ],
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.36,
+  "lambda_visita": 1.33,
+  "goles_esperados": 2.7,
+  "over15": 75.8,
+  "over25": 50.2,
+  "under25": 49.8,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1"
+ },
+ {
+  "hora": "15:15",
+  "liga": "ENG",
+  "local": "Ipswich Town",
+  "visita": "Chelsea",
+  "casa": [
+   8,
+   8,
+   12
+  ],
+  "fuera": [
+   8,
+   14,
+   15
+  ],
+  "HG": 1.52,
+  "AG": 1.27,
+  "lambda_local": 1.44,
+  "lambda_visita": 1.5,
+  "goles_esperados": 2.9,
+  "over15": 80.1,
+  "over25": 56.3,
+  "under25": 43.7,
+  "marcador": "1-1",
+  "categoria": "GOLES ESTÁNDAR",
+  "senal_o25": "informativa",
+  "aviso_mercado": null,
+  "modelo_version": "4.1"
  }
 ]

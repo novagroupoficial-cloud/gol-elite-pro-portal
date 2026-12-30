@@ -1,0 +1,28 @@
+{
+ "partidos": {
+  "Crystal Palace|Bournemouth": {
+   "titular": "Palace, penúltimo y sin Mateta, recibe a un Bournemouth que no pierde con él hace seis partidos",
+   "texto": "Crystal Palace es 19.º con 13 puntos y la peor defensa de la Premier: 39 goles en contra en 17 partidos (18 en sus 8 partidos en casa). Pierde a su goleador Jean-Philippe Mateta (5 goles) por lesión de muslo. Bournemouth es 12.º con 23 puntos, lleva 6 partidos sin perder ante Palace (el último, 3-0 en mayo de 2026) y tiene a Evanilson y Tavernier con 6 goles cada uno, aunque llega con una sola victoria en sus últimos 5 y sin Truffert (sanción). El mercado ve goles: Over 2.5 a 1,64 (Grosvenor) y ambos marcan Sí a 1,57. Conclusión: dos defensas que reciben mucho y dos ataques con gol; nuestro modelo da 85 % de Over 1.5.",
+   "fuente": "Squawka / Sportsgambler / The Football Faithful",
+   "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/"
+  },
+  "Manchester United|Sunderland": {
+   "titular": "Man United busca su tercer triunfo seguido en Old Trafford ante un Sunderland que perdió sus cuatro últimas visitas",
+   "texto": "Manchester United es 17.º, a un punto del descenso, pero ganó sus dos últimos partidos en casa por primera vez en la temporada (2-0 a Nottingham Forest); Bruno Fernandes igualó las 19 asistencias de Thierry Henry en 2003. Le faltan Ugarte, Sesko, Baleba y Yoro, con Cunha en duda. Sunderland es 15.º, perdió sus cuatro últimas visitas de liga con un global de 10-1, no gana en Old Trafford desde mayo de 2014 y no tendrá a Angulo (sanción), Xhaka ni Brobbey. Conclusión: United recibe 2 goles por partido en casa (16 en 8) y marca casi 2; nuestro modelo da 83 % de Over 1.5.",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+  },
+  "Coventry City|Brentford": {
+   "titular": "Coventry, con la segunda peor defensa de la Premier, recibe a Brentford en su primer duelo en la máxima categoría",
+   "texto": "Coventry perdió 11 de sus 17 partidos (la cifra más alta de la liga), recibió 37 goles y lleva cuatro partidos sin ganar; en casa recibe 20 goles en 9 partidos. No tendrá a Awoniyi, Eccles, Haji Wright ni a Yirenkyi (sanción); Jack Rudoni lleva 4 goles y 3 asistencias. Brentford es 7.º, perdió una sola vez en sus últimos siete de Premier y Keane Lewis-Potter suma 5 goles, aunque solo marcó un gol en sus últimos 180 minutos y le faltan Schuster, Collins, Hickey, Callum Wilson y Rico Henry. Conclusión: una defensa local muy goleada ante un visitante ordenado; nuestro modelo da 80 % de Over 1.5.",
+   "fuente": "Sports Mole / SoccerNews",
+   "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html"
+  },
+  "Ipswich Town|Chelsea": {
+   "titular": "Ipswich, colista y sin ganar en 11 partidos, recibe a un Chelsea pendiente de la rodilla de João Pedro",
+   "texto": "Ipswich es último con 13 puntos, lleva 11 partidos de liga sin ganar, no marcó en 4 de sus últimos 5 y sigue sin entrenador fijo (lo dirige Sone Aluko). Chelsea llega con 33 goles a favor y João Pedro suma 8 goles en 8 partidos de liga (triplete en Coventry), pero tiene una prueba física por la rodilla; tampoco estarán Reece James, Hato, Anselmino ni Emegha, y vuelve Colwill. Chelsea solo dejó su arco en cero una vez en sus últimos 8 partidos de liga. Conclusión: el ataque visitante sostiene la probabilidad; nuestro modelo da 80 % de Over 1.5.",
+   "fuente": "Sports Mole",
+   "url": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+  }
+ }
+}

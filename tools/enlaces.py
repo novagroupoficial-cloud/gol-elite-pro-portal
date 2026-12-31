@@ -2397,3 +2397,19 @@ LLEGAN={
  'Coventry City|Brentford': ['Coventry perdió 11 de 17 partidos y recibió 37 goles, la segunda peor defensa', 'Coventry lleva 4 partidos sin ganar (13 goles en contra en ese tramo)', 'Brentford es 7.º; Lewis-Potter lleva 5 goles y Rudoni (Coventry) 4 goles y 3 asistencias', 'Fuentes: Sports Mole y SoccerNews'],
  'Ipswich Town|Chelsea': ['Ipswich es último con 13 puntos y lleva 11 partidos de liga sin ganar; no marcó en 4 de sus últimos 5', 'Chelsea: 33 goles a favor; João Pedro lleva 8 goles en 8 partidos de liga, en duda por la rodilla', 'Chelsea tiene solo 1 arco en cero en sus últimos 8 partidos de liga', 'Fuente: Sports Mole'],
 }
+
+# ---- Jueves 31-dic-2026 (rutina diaria, revisado 05:35 ECU): Nochevieja sin partidos de las ligas del portal (solo Saudi Pro League, A-League, Liga de Gales, Taça de Portugal y amistosos de México, fuera del modelo). Sin pronósticos.
+# ACIERTOS = miércoles 30 (Premier League, cierre de la jornada 18): 7 de 7 en Over 1.5.
+LINK={}
+PRED=[]
+DEST=[]
+ACIERTOS=[
+ ('Crystal Palace vs Bournemouth', '0-2', '85 % · partido del día · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-crystal-palace-vs-bournemouth-2026-12-30/'),
+ ('Manchester United vs Sunderland', '2-0', '83 % · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-man-utd-vs-sunderland-2026-12-30/'),
+ ('Coventry City vs Brentford', '1-3', '81 % · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-coventry-city-vs-brentford-2026-12-30/'),
+ ('Ipswich Town vs Chelsea', '0-4', '80 % · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-ipswich-town-vs-chelsea-2026-12-30/'),
+ ('Aston Villa vs Liverpool', '2-5', '76 % · mié 30', '3news', 'https://3news.com/sports/football/premier-league-results-30-december-2026'),
+ ('Newcastle vs Nottingham Forest', '2-2', '77 % · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-newcastle-vs-nottingham-forest-2026-12-30/'),
+ ('Fulham vs Arsenal', '1-2', '73 % · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-fulham-vs-arsenal-2026-12-30/'),
+]
+LLEGAN={}

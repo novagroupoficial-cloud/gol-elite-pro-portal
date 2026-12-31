@@ -1,49 +1,199 @@
 {
- "local": "Crystal Palace",
- "fecha_larga": "Miércoles 30 de diciembre de 2026",
- "desde": "05:37",
- "contexto": [
-  "Palace: 39 goles en contra, la peor defensa de la Premier (18 en 8 en casa).",
-  "Bournemouth recibió 16 goles en 8 partidos fuera.",
-  "Evanilson y Tavernier, 6 goles cada uno (Squawka)."
- ],
- "sin_otros": "",
- "auditoria": {
-  "encabezado": "Así nos fue el martes 29",
-  "titulo": "Premier League J18 y Liga Portugal J16",
+ "modo": "sin_partidos",
+ "fecha_larga": "Jueves 31 de diciembre de 2026",
+ "desde": "05:35",
+ "sin_partidos": {
+  "titular": "Hoy sin ligas",
+  "bajada": "Nochevieja: no juega ninguna de nuestras ligas. No inventamos números. La Premier y la Liga Portugal vuelven el sábado 2 de enero.",
+  "titulo_historia": "Así cerramos el año",
+  "partidos_del_dia": [
+   {
+    "dia": "Partido del día · miércoles 30",
+    "pct": "85",
+    "local": "Crystal Palace",
+    "resultado": "0-2",
+    "visita": "Bournemouth",
+    "goles": "2"
+   }
+  ],
+  "resumen_corto": "Miércoles 30: 7 de 7 en Over 1.5 en la Premier League",
+  "titulo_tiles": "Así nos fue el miércoles 30",
   "tiles": [
    [
-    "3/4",
+    "7/7",
+    "Over 1.5 · Premier League",
+    "verde"
+   ],
+   [
+    "✔ 2 goles",
+    "Partido del día · Palace 0-2 Bournemouth",
+    "verde"
+   ],
+   [
+    "7 goles",
+    "Aston Villa 2-5 Liverpool (76 %)",
+    "oro"
+   ],
+   [
+    "0/7",
+    "Marcador exacto (dimos 1-1)",
+    ""
+   ]
+  ],
+  "desliza": "Desliza: los 7 aciertos, el balance de 2026 y la auditoría completa →",
+  "titulo_aciertos": "Los 7 aciertos",
+  "sub_aciertos": "Miércoles 30",
+  "aciertos": [
+   [
+    "Crystal Palace",
+    "Bournemouth",
+    "0-2",
+    "85",
+    "2",
+    "Partido del día · 14:30 ECU"
+   ],
+   [
+    "Manchester United",
+    "Sunderland",
+    "2-0",
+    "83",
+    "2",
+    "GOLES ESTÁNDAR"
+   ],
+   [
+    "Coventry City",
+    "Brentford",
+    "1-3",
+    "81",
+    "4",
+    "GOLES ESTÁNDAR"
+   ],
+   [
+    "Ipswich Town",
+    "Chelsea",
+    "0-4",
+    "80",
+    "4",
+    "GOLES ESTÁNDAR"
+   ],
+   [
+    "Newcastle",
+    "Nottingham Forest",
+    "2-2",
+    "77",
+    "4",
+    "GOLES OPTIMISTAS"
+   ],
+   [
+    "Aston Villa",
+    "Liverpool",
+    "2-5",
+    "76",
+    "7",
+    "GOLES OPTIMISTAS"
+   ],
+   [
+    "Fulham",
+    "Arsenal",
+    "1-2",
+    "73",
+    "3",
+    "GOLES OPTIMISTAS"
+   ]
+  ],
+  "auditorias": [
+   {
+    "encabezado": "Así cerramos 2026",
+    "titulo": "969 partidos auditados desde el 11 de octubre, cada uno con su fuente",
+    "tiles": [
+     [
+      "5/5",
+      "GOL ÉLITE (95 % o más)",
+      "verde"
+     ],
+     [
+      "62/73",
+      "Over 1.5 de 90 % o más",
+      "verde"
+     ],
+     [
+      "40/53",
+      "Partidos del día cumplidos",
+      ""
+     ],
+     [
+      "57/68",
+      "GOLES PLATINO (meta: 90 %)",
+      "oro"
+     ]
+    ],
+    "nota": "Lo decimos tal cual: GOLES PLATINO cumple 84 % y nuestra meta es 90 %; seguimos mejorando el modelo con el ciclo Kaizen. Over 2.5 con señal: 117 de 189. Galería: 54 jornadas con aciertos y fallos."
+   },
+   {
+    "encabezado": "Así nos fue el miércoles 30",
+    "titulo": "Premier League · cierre de la jornada 18 · 7 partidos",
+    "tiles": [
+     [
+      "7/7",
+      "Over 1.5 · 2 goles o más",
+      "verde"
+     ],
+     [
+      "✔ 2 goles",
+      "Partido del día (Palace 0-2 Bournemouth, 85 %)",
+      "verde"
+     ],
+     [
+      "4/4",
+      "GOLES ESTÁNDAR (80 a 89 %)",
+      "verde"
+     ],
+     [
+      "0/7",
+      "Marcador exacto (dimos 1-1 en todos)",
+      ""
+     ]
+    ],
+    "nota": "Sin fallos en Over 1.5. Lo decimos tal cual: el partido del día se cumplió justo (85 % · hubo 2 goles), igual que Man United 2-0 Sunderland (83 % · 2), y el marcador 1-1 no salió en ninguno. Over 2.5 sin señales (máximo 64 %). Fuentes: myfootballfacts, 3news, dave.sport."
+   }
+  ]
+ },
+ "auditoria": {
+  "encabezado": "Así nos fue el miércoles 30",
+  "titulo": "Premier League · cierre de la jornada 18 · 7 partidos",
+  "tiles": [
+   [
+    "7/7",
     "Over 1.5 · 2 goles o más",
     "verde"
    ],
    [
-    "✔ 4 goles",
-    "Partido del día (Benfica 3-1 Sporting, 80 %)",
+    "✔ 2 goles",
+    "Partido del día (Palace 0-2 Bournemouth, 85 %)",
     "verde"
    ],
    [
-    "1/4",
-    "Marcador exacto (Tottenham 1-1 Brighton)",
-    "oro"
+    "4/4",
+    "GOLES ESTÁNDAR (80 a 89 %)",
+    "verde"
    ],
    [
-    "✘ 0 goles",
-    "Everton 0-0 Man City (dimos 78 %)",
+    "0/7",
+    "Marcador exacto (dimos 1-1 en todos)",
     ""
    ]
   ],
-  "nota": "Fallo: Everton 0-0 Manchester City (dimos Over 1.5 al 78 % · hubo 0 goles). Aciertos: Benfica 3-1 Sporting (80 % · 4 goles), Tottenham 1-1 Brighton (72 % · 2, marcador exacto) y Hull 0-5 Leeds (67 % · 5). Galería: 53 jornadas con aciertos y fallos."
+  "nota": "Sin fallos en Over 1.5. Lo decimos tal cual: el partido del día se cumplió justo (85 % · hubo 2 goles), igual que Man United 2-0 Sunderland (83 % · 2), y el marcador 1-1 no salió en ninguno. Over 2.5 sin señales (máximo 64 %). Fuentes: myfootballfacts, 3news, dave.sport."
  },
  "acierto": {
   "encabezado": "Partido del día",
-  "fecha": "martes 29-dic",
-  "local": "Benfica",
-  "visita": "Sporting CP",
-  "liga": "Liga Portugal · jornada 16",
-  "resultado": "3-1",
-  "over15": 79.7,
-  "goles": "4",
-  "sellado": "05:34 ECU del 29-dic"
+  "fecha": "miércoles 30-dic",
+  "local": "Crystal Palace",
+  "visita": "Bournemouth",
+  "liga": "Premier League · jornada 18",
+  "resultado": "0-2",
+  "over15": 85.2,
+  "goles": "2",
+  "sellado": "05:37 ECU del 30-dic"
  }
 }

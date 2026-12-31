@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 05:38 ECU",
+ "actualizado": "2026-12-31 05:34 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -53,9 +53,10 @@
   "2026-12-22",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
- "partidos": 962,
+ "partidos": 969,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -67,12 +68,12 @@
    "partidos": 68
   },
   "GOLES ESTÁNDAR": {
-   "aciertos": 305,
-   "partidos": 382
+   "aciertos": 309,
+   "partidos": 386
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 391,
-   "partidos": 507
+   "aciertos": 394,
+   "partidos": 510
   }
  },
  "over90": {
@@ -82,17 +83,17 @@
   "racha_max": 17
  },
  "over80": {
-  "aciertos": 367,
-  "partidos": 455
+  "aciertos": 371,
+  "partidos": 459
  },
  "over25_senal": {
   "aciertos": 117,
   "partidos": 189
  },
  "partido_del_dia": {
-  "aciertos": 39,
-  "dias": 52,
-  "racha_actual": 2,
+  "aciertos": 40,
+  "dias": 53,
+  "racha_actual": 3,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -509,6 +510,14 @@
     "goles": 4,
     "acierto": true,
     "over15": 79.7
+   },
+   {
+    "fecha": "2026-12-30",
+    "partido": "Crystal Palace vs Bournemouth",
+    "resultado": "0-2",
+    "goles": 2,
+    "acierto": true,
+    "over15": 85.2
    }
   ]
  },
@@ -539,14 +548,14 @@
   },
   {
    "franja": "80 a 89 %",
-   "partidos": 382,
-   "aciertos": 305,
+   "partidos": 386,
+   "aciertos": 309,
    "prometido": 83.7
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 356,
-   "aciertos": 268,
+   "partidos": 359,
+   "aciertos": 271,
    "prometido": 74.8
   },
   {
@@ -557,42 +566,69 @@
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "partidos": [
    {
-    "hora": "15:45",
-    "local": "Benfica",
-    "visita": "Sporting CP",
-    "over15": 79.7,
-    "resultado": "3-1",
-    "goles": 4,
-    "acierto": true
-   },
-   {
-    "hora": "15:15",
-    "local": "Everton",
-    "visita": "Manchester City",
-    "over15": 78.4,
-    "resultado": "0-0",
-    "goles": 0,
-    "acierto": false
-   },
-   {
     "hora": "14:30",
-    "local": "Tottenham",
-    "visita": "Brighton",
-    "over15": 71.8,
-    "resultado": "1-1",
+    "local": "Crystal Palace",
+    "visita": "Bournemouth",
+    "over15": 85.2,
+    "resultado": "0-2",
     "goles": 2,
     "acierto": true
    },
    {
     "hora": "14:30",
-    "local": "Hull City",
-    "visita": "Leeds United",
-    "over15": 67.4,
-    "resultado": "0-5",
-    "goles": 5,
+    "local": "Manchester United",
+    "visita": "Sunderland",
+    "over15": 82.6,
+    "resultado": "2-0",
+    "goles": 2,
+    "acierto": true
+   },
+   {
+    "hora": "14:30",
+    "local": "Coventry City",
+    "visita": "Brentford",
+    "over15": 80.5,
+    "resultado": "1-3",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "15:15",
+    "local": "Ipswich Town",
+    "visita": "Chelsea",
+    "over15": 80.1,
+    "resultado": "0-4",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "14:30",
+    "local": "Newcastle",
+    "visita": "Nottingham Forest",
+    "over15": 76.5,
+    "resultado": "2-2",
+    "goles": 4,
+    "acierto": true
+   },
+   {
+    "hora": "15:15",
+    "local": "Aston Villa",
+    "visita": "Liverpool",
+    "over15": 75.8,
+    "resultado": "2-5",
+    "goles": 7,
+    "acierto": true
+   },
+   {
+    "hora": "14:30",
+    "local": "Fulham",
+    "visita": "Arsenal",
+    "over15": 73.4,
+    "resultado": "1-2",
+    "goles": 3,
     "acierto": true
    }
   ]

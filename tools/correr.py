@@ -1,14 +1,7 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — miércoles 30-dic-2026 (rutina diaria 05:2x ECU). Premier League J18 (7 partidos del miércoles) + Liga Portugal J16 (Estoril–Alverca, sin pronóstico: Alverca fuera incompleto en la base). Calendario: footballwebpages premier-league/20261230 + Betfred fixtures 30-12-2026 + SI (horas GMT, UK = UTC+0 → ECU −5 h) + web oficial del Newcastle (19:30). SportyTrader no accesible desde la rutina. ECU = UTC-5.
- ('14:30','ENG','Coventry City','Brentford'),
- ('14:30','ENG','Crystal Palace','Bournemouth'),
- ('14:30','ENG','Fulham','Arsenal'),
- ('14:30','ENG','Manchester United','Sunderland'),
- ('14:30','ENG','Newcastle','Nottingham Forest'),
- ('15:15','ENG','Aston Villa','Liverpool'),
- ('15:15','ENG','Ipswich Town','Chelsea'),
+P=[ # hora (Ecuador), liga, local, visita — jueves 31-dic-2026 (Nochevieja, rutina 05:35 ECU): ninguna liga del portal juega hoy (solo Saudi Pro League, A-League, Liga de Gales, Taça de Portugal y amistosos de México, fuera del modelo). Premier y Liga Portugal vuelven el sábado 2-ene. Fuentes: fifaworldcupnews 31-dic, T13, Sky Sports, footballwebpages.
 ]
 out=[]
 for h,lg,a,b in P:

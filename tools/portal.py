@@ -20,12 +20,12 @@ def key(p): return f"{p['local']}|{p['visita']}"
 NEWS_PRED={}  # (sin uso en la portada actual)
 NEWS_DEST=[]
 FUENTES=[
- ("FIFA World Cup News · partidos del jueves 31-dic-2026 (ligas fuera del modelo)","https://www.fifaworldcupnews.com/soccer-match-fixtures-31-december-2026/"),
- ("T13 · partidos de la última semana de 2026","https://www.t13.cl/noticia/deportes13/los-partidos-futbol-se-pueden-ver-vivo-ultima-semana-del-2026-27-12-2026"),
- ("Football Web Pages · Liga Portugal, enero 2027","https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/january"),
- ("Football Web Pages · Premier League, sábado 2-ene-2027","https://www.footballwebpages.co.uk/premier-league/20270102"),
+ ("Football Web Pages · Premier League, enero 2027 (viernes 1: Leeds United v Everton)","https://www.footballwebpages.co.uk/premier-league/fixtures-results/january"),
+ ("Extra.ec · calendario de la Premier League en los primeros días de 2027","https://www.extra.ec/noticia/deportes/premier-league-calendario-partidos-primeros-dias-2027-172314.html"),
+ ("Sports Mole · previa Leeds United vs Everton","https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"),
+ ("AfricaSoccer · Leeds busca su quinto triunfo seguido en casa ante Everton","https://africasoccer.com/leeds-united-seek-fifth-straight-home-league-win-against-struggling-everton/"),
+ ("Fútbol Total · ficha Leeds vs Everton (tabla al 30-dic-2026 y últimos partidos)","https://futboltotal.futbol/partido/leeds-vs-everton-premier-league-2027-01-01"),
  ("3news · resultados de la Premier League del 30-dic-2026","https://3news.com/sports/football/premier-league-results-30-december-2026"),
- ("dave.sport · Premier League, 30-dic-2026","https://dave.sport/news/premier-league-news-today-30-december-2026/"),
  ("myfootballfacts · resultados del 30-dic-2026","https://www.myfootballfacts.com/live-scores/yesterday/"),
 ]
 
@@ -182,7 +182,7 @@ for p in sorted(P,key=lambda p:(p['hora'],-p['over15'])):
 <div class="ev-o"><div class="odd {'hot' if entero(p['over15'])>=80 else ''}"><span>Over 1.5</span><b>{pc(p['over15'])}%</b></div><div class="odd {'hot' if p['over25']>=65 else ''}"><span>Over 2.5</span><b>{pc(p['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{p['marcador']}</b></div></div>
 <div class="ev-c">{chips(p)}</div></summary>{stats(p)}</details>'''
 
-SIN=[]  # jueves 31 (Nochevieja): ninguna liga del portal juega; Saudi Pro League, A-League, Liga de Gales, Taça de Portugal y amistosos de México quedan fuera del modelo.
+SIN=[]  # viernes 1-ene (Año Nuevo): de las ligas del portal solo juega la Premier (Leeds–Everton); el resto de la J19 y la Liga Portugal vuelven el sábado 2. Demás ligas en pausa o fin de temporada.
 
 fu=''.join(f'<li id="f{i+1}"><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for i,(t,u) in enumerate(FUENTES))
 
@@ -303,24 +303,24 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 <a class="cta" href="#fundadores">Miembro Fundador</a></div></header>
 <div class="tabs"><div class="tabs-in" role="tablist"><a class="tabl" href="/galeria.html">★ Galería de aciertos</a>{tabs}</div></div>
 <div class="wrap"><main>
-<div class="preview">Jueves 31 de diciembre de 2026 (Nochevieja) · hoy no juega ninguna de las ligas que seguimos: no hay pronósticos. Última jornada auditada (miércoles 30, Premier League): 7 de 7 partidos con 2 goles o más, incluido el partido del día Crystal Palace 0-2 Bournemouth (dimos Over 1.5 al 85 % · hubo 2 goles).</div>
+<div class="preview">Viernes 1 de enero de 2027 · ¡Feliz Año Nuevo! · hoy solo juega la Premier League: Leeds United vs Everton (jornada 19, 15:00 ECU) · pronóstico sellado a las 05:27 (hora de Ecuador), antes del partido. Ayer, Nochevieja, no jugó ninguna de nuestras ligas. Última jornada auditada (miércoles 30, Premier League): 7 de 7 partidos con 2 goles o más, incluido el partido del día Crystal Palace 0-2 Bournemouth (dimos Over 1.5 al 85 % · hubo 2 goles).</div>
 <section class="hero" aria-label="Partido del día"><img src="data:image/jpeg;base64,{FOTO}" alt="Presentadora de Gol Élite Pro">
-<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Miércoles 30 de diciembre de 2026 · sellado 05:37 ECU · el de mayor Over 1.5 que aún no empieza</div>
+<div class="hero-b"><div class="hero-k">Partido con mayor probabilidad del día</div><div class="src">Viernes 1 de enero de 2027 · sellado 05:27 ECU · el de mayor Over 1.5 que aún no empieza</div>
 <h2>{e(n(top['local']))} vs {e(n(top['visita']))}</h2>
 <div class="vsx">{NOM[top['liga']]} · <span class="hk">{top['hora']} ECU</span> {chips(top)}</div>
 <div class="odds"><div class="odd hot"><span>Over 1.5</span><b>{pc(top['over15'])}%</b></div><div class="odd hot"><span>Over 2.5</span><b>{pc(top['over25'])}%</b></div><div class="odd"><span>Marcador</span><b>{top['marcador']}</b></div></div>
 <p>Probabilidades del modelo Nova Gol 4.1 (mejora Kaizen del 26-oct), calculadas con datos de local y visitante. Referencia estadística, no garantía.</p><div class="src">{e(LINK.get(key(top),('','','#'))[1])} · <a href="{LINK.get(key(top),('','','#'))[2]}" target="_blank" rel="noopener">Leer la noticia del partido ↗</a></div></div></section>
 <p class="nota-over"><b>¿Qué es Over 1.5?</b> Que en el partido haya <b>2 goles o más</b>, sin importar quién gane. Over 2.5 = 3 goles o más.</p>
 {RANK}
-<section id="aciertos"><div class="sh"><h2>¡Acertamos ayer!</h2><p>Miércoles 30: 7 de 7 partidos de la Premier League con 2 goles o más. Crystal Palace 0-2 Bournemouth, el partido del día (dimos Over 1.5 al 85 % · hubo 2 goles), Man United 2-0 Sunderland (83 % · 2 goles), Coventry 1-3 Brentford (81 % · 4), Ipswich 0-4 Chelsea (80 % · 4) y Aston Villa 2-5 Liverpool (76 % · 7). El marcador sugerido 1-1 no salió en ninguno · toca para ver el resultado en su medio</p></div>
+<section id="aciertos"><div class="sh"><h2>¡Acertamos en la última jornada!</h2><p>Ayer (jueves 31) no jugaron nuestras ligas. Miércoles 30: 7 de 7 partidos de la Premier League con 2 goles o más. Crystal Palace 0-2 Bournemouth, el partido del día (dimos Over 1.5 al 85 % · hubo 2 goles), Man United 2-0 Sunderland (83 % · 2 goles), Coventry 1-3 Brentford (81 % · 4), Ipswich 0-4 Chelsea (80 % · 4) y Aston Villa 2-5 Liverpool (76 % · 7). El marcador sugerido 1-1 no salió en ninguno · toca para ver el resultado en su medio</p></div>
 {resumen}{champ}{estrella}{recs}{ayer}{calib}<div class="acg">{acier}</div><p class="legal" style="margin-top:8px"><a href="/galeria.html">Ver todos los aciertos en la Galería →</a></p></section>
 <section id="predicciones"><div class="sh"><h2>Nuestras principales predicciones</h2><p>Over 1.5 de 80 % o más · toca una noticia para leerla en su medio</p></div>
 <div class="grid">{sec1 or ('<p class="legal">Hoy solo el partido del día (arriba) llega a 80 % en Over 1.5; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>' if entero(top['over15'])>=80 else '<p class="legal">Hoy ningún partido llega a 80 % en Over 1.5. El más alto está arriba, como partido del día; todos los demás están en «Partidos del día». Preferimos decirlo antes que inflar números.</p>')}</div></section>
-<section id="destacados"><div class="sh"><h2>Lo más importante del miércoles</h2><p>Los partidos que más se miran hoy</p></div>
+<section id="destacados"><div class="sh"><h2>Lo más importante del viernes</h2><p>Los partidos que más se miran hoy</p></div>
 <div class="grid">{sec2}</div></section>
 <section id="llegan"><div class="sh"><h2>Cómo llegan los favoritos de hoy</h2><p>Estadísticas que respaldan nuestras mayores probabilidades</p></div>
 <div class="llg">{secll}</div></section>
-<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Miércoles 30 de diciembre de 2026 · sellado 05:37 ECU · Premier League (jornada 18) · solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
+<section id="partidos"><div class="sh"><h2>Partidos del día</h2><p>Viernes 1 de enero de 2027 · sellado 05:27 ECU · Premier League (jornada 19) · solo partidos aún no empezados · toca un partido para ver sus datos</p></div>
 <div class="book">{rows}</div></section>
 </main>
 <aside>
@@ -337,7 +337,7 @@ aside{{display:grid;gap:16px;align-content:start;min-width:0}}
 (function(){{
   // hora actual en Ecuador (UTC-5) para marcar partidos ya iniciados
   var now=new Date(Date.now()-5*3600e3), hm=now.getUTCHours()*60+now.getUTCMinutes(), dia=now.toISOString().slice(0,10);
-  if(dia==="2026-12-31"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
+  if(dia==="2027-01-01"){{document.querySelectorAll('[data-ko]').forEach(function(el){{var t=el.getAttribute('data-ko').split(':');if(hm>=(+t[0])*60+(+t[1])){{var l=el.querySelector('.live');if(l)l.hidden=false;}}}});}}
   var tabs=document.querySelectorAll('.tab');
   tabs.forEach(function(b){{b.addEventListener('click',function(){{tabs.forEach(function(x){{x.classList.remove('on')}});b.classList.add('on');var l=b.getAttribute('data-l');
     document.querySelectorAll('.ev').forEach(function(ev){{ev.classList.toggle('hide',l!=='all'&&ev.getAttribute('data-l')!==l)}});

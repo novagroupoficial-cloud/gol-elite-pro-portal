@@ -1,0 +1,34 @@
+[
+ {
+  "hora": "15:00",
+  "liga": "ENG",
+  "local": "Leeds United",
+  "visita": "Everton",
+  "casa": [
+   8,
+   15,
+   4
+  ],
+  "fuera": [
+   9,
+   7,
+   15
+  ],
+  "HG": 1.51,
+  "AG": 1.32,
+  "lambda_local": 1.68,
+  "lambda_visita": 0.86,
+  "goles_esperados": 2.5,
+  "over15": 73.1,
+  "over25": 46.8,
+  "under25": 53.2,
+  "marcador": "1-1",
+  "categoria": "GOLES OPTIMISTAS",
+  "senal_o25": "sin señal",
+  "aviso_mercado": null,
+  "modelo_version": "4.1",
+  "sellado": "2027-01-01 05:27 ECU (UTC-5)",
+  "fuente_calendario": "footballwebpages.co.uk/premier-league/fixtures-results/january (1/1/2027 8pm UK) + extra.ec (15:00 Ecuador) + futboltotal.futbol (14:00 UTC-6 = 20:00 UTC); UK = UTC+0 → Ecuador −5 h. SportyTrader no accesible desde la rutina.",
+  "fuente_datos": "Tablas casa/fuera de la base manual tools/datos.py (Premier League: J18 completa, 180 PJ, 18 por equipo; control GF casa = GC fuera y PJ casa = PJ fuera OK; totales de Leeds 27-14 y Everton 18-25 cuadran con la tabla de futboltotal al 30-12-2026; Leeds en casa recibe 4 goles en 8 partidos según Sports Mole/AfricaSoccer = tabla). Dashboard Gol 4.0 sin /api/dia."
+ }
+]

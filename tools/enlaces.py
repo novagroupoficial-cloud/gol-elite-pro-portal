@@ -2413,3 +2413,14 @@ ACIERTOS=[
  ('Fulham vs Arsenal', '1-2', '73 % · mié 30', 'myfootballfacts', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-fulham-vs-arsenal-2026-12-30/'),
 ]
 LLEGAN={}
+
+# ---- Viernes 1-ene-2027 (rutina diaria, sellado 05:27 ECU): Año Nuevo, solo juega la Premier League (J19: Leeds United–Everton, 15:00 ECU).
+# Over 1.5 73 % (GOLES OPTIMISTAS): no hay partidos de 80 % o más. Ayer (jueves 31) no jugó ninguna liga del portal: ACIERTOS = miércoles 30 (última jornada auditada, 7 de 7).
+LINK={
+ 'Leeds United|Everton':('Leeds busca su quinto triunfo seguido en casa ante un Everton que no gana desde noviembre','AfricaSoccer','https://africasoccer.com/leeds-united-seek-fifth-straight-home-league-win-against-struggling-everton/'),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Leeds United|Everton']
+LLEGAN={
+ 'Leeds United|Everton': ['Leeds es 5.º con 30 puntos (27 goles a favor y 14 en contra) y sigue invicto en Elland Road: solo 4 goles recibidos en 8 partidos en casa', 'Everton es 14.º con 19 puntos (18 a favor y 25 en contra), ganó 1 de sus 9 visitas y lleva 8 partidos de liga sin ganar', 'Calvert-Lewin lleva 11 goles en la Premier; Leeds viene de golear 0-5 en Hull; Everton recupera a Grealish', 'Fuentes: Sports Mole, AfricaSoccer y Fútbol Total'],
+}

@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-31",
- "actualizado": "2026-12-31 05:33 ECU (UTC-5)",
+ "fecha": "2027-01-01",
+ "actualizado": "2027-01-01 05:27 ECU (UTC-5)",
  "zona_horaria": "America/Guayaquil (UTC-5)",
  "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
- "fuente_sellada": "data/2026-12-31/pronosticos.json",
+ "fuente_sellada": "data/2027-01-01/pronosticos.json",
  "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
  "orden": "de mayor a menor Over 1.5",
  "resumen_del_dia": {
   "terminados": 0,
-  "total": 0,
+  "total": 1,
   "over15_70": [
    0,
    0
@@ -20,6 +20,33 @@
   "marcadores_exactos": 0
  },
  "rango_80_90": [],
- "todos": [],
+ "todos": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "15:00",
+   "liga": "Premier League",
+   "local": "Leeds United",
+   "visitante": "Everton",
+   "over15": 73.1,
+   "over25": 46.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.5,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 15,
+    "gc": 4
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 7,
+    "gc": 15
+   },
+   "sellado": "2027-01-01 05:27 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
  "sin_pronostico": []
 }

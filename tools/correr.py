@@ -1,7 +1,8 @@
 import json,sys
 from nova_gol_4 import Equipo, pronostico
 from datos import L
-P=[ # hora (Ecuador), liga, local, visita — jueves 31-dic-2026 (Nochevieja, rutina 05:35 ECU): ninguna liga del portal juega hoy (solo Saudi Pro League, A-League, Liga de Gales, Taça de Portugal y amistosos de México, fuera del modelo). Premier y Liga Portugal vuelven el sábado 2-ene. Fuentes: fifaworldcupnews 31-dic, T13, Sky Sports, footballwebpages.
+P=[ # hora (Ecuador), liga, local, visita — viernes 1-ene-2027 (rutina 05:xx ECU): solo juega la Premier (J19, Leeds–Everton 20:00 UK = 15:00 ECU; footballwebpages + extra.ec). Resto de la J19 sáb 2 y dom 3. Demás ligas del portal en pausa o fin de temporada.
+ ("15:00","ENG","Leeds United","Everton"),
 ]
 out=[]
 for h,lg,a,b in P:

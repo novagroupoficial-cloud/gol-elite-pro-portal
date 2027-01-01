@@ -1311,6 +1311,21 @@ for _lg,_a,_ga,_gb,_b in MIE30:
     _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
     _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
 
+# VIE01 (rutina 01-ene-2027): partidos de liga del miércoles 30-dic (los 7 pronosticados, Premier J18; ver data/2026-12-30/auditoria.json).
+# Con esto ENG = J18 completa (180 PJ, 18 por equipo). El jueves 31-dic no jugó ninguna liga del portal.
+VIE01=[
+ ('ENG','Coventry City',1,3,'Brentford'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-coventry-city-vs-brentford-2026-12-30/ · https://3news.com/sports/football/premier-league-results-30-december-2026
+ ('ENG','Crystal Palace',0,2,'Bournemouth'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-crystal-palace-vs-bournemouth-2026-12-30/ · 3news
+ ('ENG','Fulham',1,2,'Arsenal'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-fulham-vs-arsenal-2026-12-30/ · 3news
+ ('ENG','Manchester United',2,0,'Sunderland'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-man-utd-vs-sunderland-2026-12-30/ · 3news
+ ('ENG','Newcastle',2,2,'Nottingham Forest'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-newcastle-vs-nottingham-forest-2026-12-30/ · 3news
+ ('ENG','Aston Villa',2,5,'Liverpool'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-aston-villa-vs-liverpool-2026-12-30/ · 3news
+ ('ENG','Ipswich Town',0,4,'Chelsea'),  # https://www.myfootballfacts.com/match/english-premier-league-2026-2027-ipswich-town-vs-chelsea-2026-12-30/ · 3news
+]
+for _lg,_a,_ga,_gb,_b in VIE01:
+    _c=L[_lg]['casa'][_a]; L[_lg]['casa'][_a]=(_c[0]+1,_c[1]+_ga,_c[2]+_gb)
+    _f=L[_lg]['fuera'][_b]; L[_lg]['fuera'][_b]=(_f[0]+1,_f[1]+_gb,_f[2]+_ga)
+
 # Verificación obligatoria y medias de liga (calculadas, no escritas a mano)
 for _k,_d in L.items():
     c,f=_d['casa'],_d['fuera']

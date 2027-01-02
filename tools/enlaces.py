@@ -2424,3 +2424,41 @@ DEST=['Leeds United|Everton']
 LLEGAN={
  'Leeds United|Everton': ['Leeds es 5.º con 30 puntos (27 goles a favor y 14 en contra) y sigue invicto en Elland Road: solo 4 goles recibidos en 8 partidos en casa', 'Everton es 14.º con 19 puntos (18 a favor y 25 en contra), ganó 1 de sus 9 visitas y lleva 8 partidos de liga sin ganar', 'Calvert-Lewin lleva 11 goles en la Premier; Leeds viene de golear 0-5 en Hull; Everton recupera a Grealish', 'Fuentes: Sports Mole, AfricaSoccer y Fútbol Total'],
 }
+
+# ---- Sábado 2-ene-2027 (rutina diaria, sellado 05:33 ECU): 22 partidos — Premier League J19 (7), LaLiga J18 (4), Serie A J17 (5), Ligue 1 J15 (5) y Liga Portugal (Sporting CP–Santa Clara).
+# 10 con Over 1.5 de 80 % o más; partido del día Roma–Frosinone (87,5 → 88 %). ACIERTOS = viernes 1 (Leeds 3-1 Everton, partido del día).
+_SM='https://www.sportsmole.co.uk/football/'
+LINK={
+ 'Cagliari|Genoa':("Osmajic, de 9 titular en el Genoa de De Rossi; el Cagliari con 4-4-2 y duda de Ostigard","TuttoMercatoWeb","https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623"),
+ 'Brighton|Manchester United':("Brighton, tercero e invicto en seis jornadas, recibe a un United que busca su tercer triunfo seguido","Sports Mole",_SM+"man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html"),
+ 'Rayo Vallecano|Atlético de Madrid':("El Atlético, tercero, abre 2027 en Vallecas con Julián Álvarez de vuelta","Sports Mole","https://sportsmole.co.uk/football/atletico-madrid/preview/rayo-vallecano-vs-atletico-prediction-team-news-lineups_612211.html"),
+ 'Torino|Venezia':("El Torino recibe a un Venezia penúltimo que suma solo 1 punto fuera de casa","Sports Mole",_SM+"torino/preview/torino-vs-venezia-prediction-team-news-lineups_612190.html"),
+ 'Fiorentina|Lazio':("La líder Lazio, 17 partidos invicta, visita a una Fiorentina que no ha dejado el arco en cero","Sports Mole","https://sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-lazio-prediction-team-news-lineups_612159.html"),
+ 'Arsenal|Ipswich Town':("El líder Arsenal, 13 partidos invicto, recibe al colista Ipswich, que suma 12 sin ganar","Sports Mole",_SM+"arsenal/preview/arsenal-vs-ipswich-prediction-team-news-lineups_612161.html"),
+ 'Brentford|Crystal Palace':("Brentford, sexto, ante un Palace en zona de descenso y sin Mateta","Sports Mole",_SM+"brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html"),
+ 'Liverpool|Coventry City':("Liverpool, con bajas, parte como favorito ante un Coventry que perdió 4 de sus últimos 5","ToffeeWeb","https://www.toffeeweb.com/liverpool-v-coventry-city-betting-tips-premier-league-02-01-2027/"),
+ 'Nottingham Forest|Fulham':("Forest, sin Chris Wood, recibe a un Fulham que perdió 4 de sus últimos 5","ToffeeWeb","https://www.toffeeweb.com/nottingham-forest-v-fulham-betting-tips-premier-league-02-01-2027/"),
+ 'Sunderland|Hull City':("Sunderland, sin Brobbey ni Alderete, ante un Hull con dos sancionados","ToffeeWeb","https://www.toffeeweb.com/sunderland-v-hull-city-betting-tips-premier-league-02-01-2027/"),
+ 'Levante|Valencia':("Derbi valenciano de urgencia: el Levante, 18.º y sin ganar desde octubre, recibe al Valencia","Sports Mole",_SM+"valencia/preview/levante-vs-valencia-prediction-team-news-lineups_612216.html"),
+ 'Brest|Marseille':("El sólido Brest recibe a un Marsella segundo y goleador fuera de casa","Sports Mole",_SM+"brest/preview/brest-vs-marseille-prediction-team-news-lineups_612137.html"),
+ 'Roma|Frosinone':("La Roma, sin Gasperini en el banquillo y con tres derrotas seguidas, recibe a la sorpresa Frosinone","Sports Mole",_SM+"roma/preview/roma-vs-frosinone-prediction-team-news-lineups_612120.html"),
+ 'Bournemouth|Aston Villa':("Villa busca reaccionar tras el 2-5 ante Liverpool y sin Mings, en casa de un Bournemouth que volvió a ganar","Sports Mole","https://sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-aston-villa-prediction-team-news-lineups_612193.html"),
+ 'Real Sociedad|Osasuna':("Una Real irregular recibe a un Osasuna sin Boyomo ni Moncayola y con tres derrotas seguidas","Sports Mole",_SM+"real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html"),
+ 'Monza|AC Milan':("El Milan arranca 2027 en Monza sin Loftus-Cheek y con Rabiot entre algodones","TuttoMercatoWeb","https://www.tuttomercatoweb.com/probabili-formazioni/monza-milan-probabili-formazioni-rabiot-verra-rischiato-corsa-sostituirlo-2308644"),
+ 'Espanyol|Barcelona':("El líder Barça, 12 triunfos seguidos, visita a un Espanyol invicto en 7 jornadas","Sports Mole",_SM+"barcelona/barcelona-derby/preview/espanyol-vs-barcelona-prediction-team-news-lineups_612204.html"),
+ 'Monaco|Nice':("Derbi de la Costa Azul: Mónaco, invicto en casa, recibe a un Niza a tres puntos","Sports Mole",_SM+"as-monaco/preview/monaco-vs-nice-prediction-team-news-lineups_612134.html"),
+ 'Troyes|Rennes':("Troyes, cerca del descenso, recibe al Rennes más goleador de la liga y con 4 triunfos seguidos","Sports Mole",_SM+"troyes/preview/troyes-vs-rennes-prediction-team-news-lineups_612133.html"),
+ 'Toulouse|Angers':("Toulouse, favorito ante un Angers que perdió sus últimas 4 salidas y estrena técnico","The Stats Zone","https://www.thestatszone.com/toulouse-vs-angers-preview-team-news-prediction-258096"),
+ 'Lorient|Auxerre':("El Lorient de la mejor defensa recibe a un Auxerre sin ganar en 7 jornadas","Sports Mole",_SM+"lorient/preview/lorient-vs-auxerre-prediction-team-news-lineups_612138.html"),
+ 'Sporting CP|Santa Clara':("Sporting, tercero y tras caer 3-1 ante Benfica, recibe a un Santa Clara con dos sancionados","ToffeeWeb","https://www.toffeeweb.com/sporting-cp-v-santa-clara-betting-tips-liga-portugal-02-01-2027/"),
+}
+PRED=[f"{p['local']}|{p['visita']}" for p in sorted(_P,key=lambda p:-p['over15']) if not p.get('sin') and round(p['over15'],1)>=79.5]
+DEST=['Espanyol|Barcelona','Fiorentina|Lazio','Brighton|Manchester United','Rayo Vallecano|Atlético de Madrid']
+ACIERTOS=[
+ ('Leeds United vs Everton', '3-1', '73 % · partido del día · vie 1', 'Sports Mole', 'https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-everton_game_264938.html'),
+]
+LLEGAN={
+ 'Roma|Frosinone': ['Roma es 4.ª con 33 puntos (41 goles a favor y 17 en contra) y ganó los 6 duelos de Serie A ante el Frosinone', 'Frosinone, 7.º con 27 puntos, marcó 37 goles (16 en los primeros 30 minutos) y tuvo Over 2.5 en sus últimos 5 partidos', 'Roma llega con 3 derrotas seguidas y sin Gasperini en el banquillo (sancionado); Malen, goleador de la liga', 'Fuentes: Sports Mole y Goal Italia'],
+ 'Troyes|Rennes': ['Rennes es 6.º con 23 puntos y el ataque más goleador de la Ligue 1 (32 goles), con 4 victorias seguidas', 'Troyes es 14.º con 14 puntos (13 a favor y 24 en contra) y tiene el 3.er peor registro como local', 'Lepaul lleva 12 goles en la temporada', 'Fuentes: Sports Mole y footballpredictions.com'],
+ 'Fiorentina|Lazio': ['Lazio lidera la Serie A con 5 puntos de ventaja y 17 partidos invicta; ganó 6-2 en Frosinone', 'Fiorentina tiene 12 puntos en 16 jornadas, 34 goles en contra y ningún arco en cero en la temporada', 'Zaccagni busca marcar en su cuarto partido de liga seguido', 'Fuente: Sports Mole'],
+}

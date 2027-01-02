@@ -1,14 +1,14 @@
 {
- "fecha": "2027-01-01",
- "actualizado": "2027-01-01 05:27 ECU (UTC-5)",
+ "fecha": "2027-01-02",
+ "actualizado": "2027-01-02 05:44 ECU (UTC-5)",
  "zona_horaria": "America/Guayaquil (UTC-5)",
  "modelo": "Nova Gol 4.0 (Poisson + Dixon-Coles)",
- "fuente_sellada": "data/2027-01-01/pronosticos.json",
+ "fuente_sellada": "data/2027-01-02/pronosticos.json",
  "aviso": "+18 · Probabilidades estadísticas, no garantías. Resultados provisionales hasta la auditoría oficial.",
  "orden": "de mayor a menor Over 1.5",
  "resumen_del_dia": {
   "terminados": 0,
-  "total": 1,
+  "total": 22,
   "over15_70": [
    0,
    0
@@ -19,31 +19,838 @@
   ],
   "marcadores_exactos": 0
  },
- "rango_80_90": [],
+ "rango_80_90": [
+  {
+   "puesto": 1,
+   "hora_ecuador": "12:00",
+   "liga": "Serie A",
+   "local": "Roma",
+   "visitante": "Frosinone",
+   "over15": 87.5,
+   "over25": 68.7,
+   "marcador": "2-1",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 8,
+    "gf": 21,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 12,
+    "gc": 16
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
+   "hora_ecuador": "15:00",
+   "liga": "Ligue 1",
+   "local": "Troyes",
+   "visitante": "Rennes",
+   "over15": 87.0,
+   "over25": 67.6,
+   "marcador": "1-1",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 7,
+    "gf": 9,
+    "gc": 14
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 10,
+    "gc": 18
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "09:00",
+   "liga": "Serie A",
+   "local": "Fiorentina",
+   "visitante": "Lazio",
+   "over15": 86.0,
+   "over25": 65.9,
+   "marcador": "1-1",
+   "goles_esperados": 3.4,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 17
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 23,
+    "gc": 7
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "12:30",
+   "liga": "LaLiga",
+   "local": "Real Sociedad",
+   "visitante": "Osasuna",
+   "over15": 84.6,
+   "over25": 63.4,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 12,
+    "gc": 15
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 8,
+    "gc": 25
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 5,
+   "hora_ecuador": "10:15",
+   "liga": "LaLiga",
+   "local": "Levante",
+   "visitante": "Valencia",
+   "over15": 84.5,
+   "over25": 63.3,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 18,
+    "gc": 19
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 8
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 6,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Arsenal",
+   "visitante": "Ipswich Town",
+   "over15": 84.3,
+   "over25": 63.2,
+   "marcador": "2-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 19,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 10,
+    "gc": 23
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 7,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Brentford",
+   "visitante": "Crystal Palace",
+   "over15": 82.2,
+   "over25": 59.7,
+   "marcador": "1-1",
+   "goles_esperados": 3.1,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 17,
+    "gc": 9
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 11,
+    "gc": 21
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 8,
+   "hora_ecuador": "08:00",
+   "liga": "LaLiga",
+   "local": "Rayo Vallecano",
+   "visitante": "Atlético de Madrid",
+   "over15": 82.0,
+   "over25": 59.2,
+   "marcador": "1-1",
+   "goles_esperados": 3.1,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 14,
+    "gc": 16
+   },
+   "fuera_visitante": {
+    "pj": 10,
+    "gf": 20,
+    "gc": 9
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 9,
+   "hora_ecuador": "15:00",
+   "liga": "Ligue 1",
+   "local": "Lorient",
+   "visitante": "Auxerre",
+   "over15": 81.2,
+   "over25": 58.1,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 10,
+    "gc": 20
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 10,
+   "hora_ecuador": "07:30",
+   "liga": "Premier League",
+   "local": "Brighton",
+   "visitante": "Manchester United",
+   "over15": 80.6,
+   "over25": 57.3,
+   "marcador": "2-0",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 21,
+    "gc": 3
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 8,
+    "gc": 19
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  }
+ ],
  "todos": [
   {
    "puesto": 1,
+   "hora_ecuador": "12:00",
+   "liga": "Serie A",
+   "local": "Roma",
+   "visitante": "Frosinone",
+   "over15": 87.5,
+   "over25": 68.7,
+   "marcador": "2-1",
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 8,
+    "gf": 21,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 12,
+    "gc": 16
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 2,
    "hora_ecuador": "15:00",
-   "liga": "Premier League",
-   "local": "Leeds United",
-   "visitante": "Everton",
-   "over15": 73.1,
-   "over25": 46.8,
+   "liga": "Ligue 1",
+   "local": "Troyes",
+   "visitante": "Rennes",
+   "over15": 87.0,
+   "over25": 67.6,
    "marcador": "1-1",
-   "goles_esperados": 2.5,
+   "goles_esperados": 3.5,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 7,
+    "gf": 9,
+    "gc": 14
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 10,
+    "gc": 18
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 3,
+   "hora_ecuador": "09:00",
+   "liga": "Serie A",
+   "local": "Fiorentina",
+   "visitante": "Lazio",
+   "over15": 86.0,
+   "over25": 65.9,
+   "marcador": "1-1",
+   "goles_esperados": 3.4,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "moderada",
+   "casa_local": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 17
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 23,
+    "gc": 7
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 4,
+   "hora_ecuador": "12:30",
+   "liga": "LaLiga",
+   "local": "Real Sociedad",
+   "visitante": "Osasuna",
+   "over15": 84.6,
+   "over25": 63.4,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 12,
+    "gc": 15
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 8,
+    "gc": 25
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 5,
+   "hora_ecuador": "10:15",
+   "liga": "LaLiga",
+   "local": "Levante",
+   "visitante": "Valencia",
+   "over15": 84.5,
+   "over25": 63.3,
+   "marcador": "1-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 18,
+    "gc": 19
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 11,
+    "gc": 8
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 6,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Arsenal",
+   "visitante": "Ipswich Town",
+   "over15": 84.3,
+   "over25": 63.2,
+   "marcador": "2-1",
+   "goles_esperados": 3.3,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 19,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 10,
+    "gc": 23
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 7,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Brentford",
+   "visitante": "Crystal Palace",
+   "over15": 82.2,
+   "over25": 59.7,
+   "marcador": "1-1",
+   "goles_esperados": 3.1,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 17,
+    "gc": 9
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 11,
+    "gc": 21
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 8,
+   "hora_ecuador": "08:00",
+   "liga": "LaLiga",
+   "local": "Rayo Vallecano",
+   "visitante": "Atlético de Madrid",
+   "over15": 82.0,
+   "over25": 59.2,
+   "marcador": "1-1",
+   "goles_esperados": 3.1,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 9,
+    "gf": 14,
+    "gc": 16
+   },
+   "fuera_visitante": {
+    "pj": 10,
+    "gf": 20,
+    "gc": 9
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 9,
+   "hora_ecuador": "15:00",
+   "liga": "Ligue 1",
+   "local": "Lorient",
+   "visitante": "Auxerre",
+   "over15": 81.2,
+   "over25": 58.1,
+   "marcador": "1-1",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 8,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 10,
+    "gc": 20
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 10,
+   "hora_ecuador": "07:30",
+   "liga": "Premier League",
+   "local": "Brighton",
+   "visitante": "Manchester United",
+   "over15": 80.6,
+   "over25": 57.3,
+   "marcador": "2-0",
+   "goles_esperados": 3.0,
+   "categoria": "GOLES ESTÁNDAR",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 8,
+    "gf": 21,
+    "gc": 3
+   },
+   "fuera_visitante": {
+    "pj": 9,
+    "gf": 8,
+    "gc": 19
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 11,
+   "hora_ecuador": "15:00",
+   "liga": "Ligue 1",
+   "local": "Toulouse",
+   "visitante": "Angers",
+   "over15": 79.2,
+   "over25": 55.1,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "informativa",
+   "casa_local": {
+    "pj": 7,
+    "gf": 9,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 5,
+    "gc": 14
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 12,
+   "hora_ecuador": "14:45",
+   "liga": "Serie A",
+   "local": "Monza",
+   "visitante": "AC Milan",
+   "over15": 79.1,
+   "over25": 54.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.9,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 14,
+    "gc": 9
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 12,
+    "gc": 7
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 13,
+   "hora_ecuador": "09:00",
+   "liga": "Serie A",
+   "local": "Torino",
+   "visitante": "Venezia",
+   "over15": 77.5,
+   "over25": 52.6,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
    "categoria": "GOLES OPTIMISTAS",
    "senal_over25": "sin señal",
    "casa_local": {
     "pj": 8,
-    "gf": 15,
+    "gf": 10,
+    "gc": 13
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 3,
+    "gc": 14
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 14,
+   "hora_ecuador": "11:00",
+   "liga": "Ligue 1",
+   "local": "Brest",
+   "visitante": "Marseille",
+   "over15": 77.0,
+   "over25": 51.9,
+   "marcador": "1-1",
+   "goles_esperados": 2.8,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 11,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 13,
+    "gc": 7
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 15,
+   "hora_ecuador": "15:00",
+   "liga": "LaLiga",
+   "local": "Espanyol",
+   "visitante": "Barcelona",
+   "over15": 76.7,
+   "over25": 51.5,
+   "marcador": "1-1",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 7,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 35,
+    "gc": 7
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 16,
+   "hora_ecuador": "12:30",
+   "liga": "Premier League",
+   "local": "Bournemouth",
+   "visitante": "Aston Villa",
+   "over15": 76.4,
+   "over25": 51.0,
+   "marcador": "1-1",
+   "goles_esperados": 2.7,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 9,
+    "gf": 10,
+    "gc": 7
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 18,
+    "gc": 12
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 17,
+   "hora_ecuador": "15:30",
+   "liga": "Liga Portugal",
+   "local": "Sporting CP",
+   "visitante": "Santa Clara",
+   "over15": 74.8,
+   "over25": 48.9,
+   "marcador": "1-1",
+   "goles_esperados": 2.6,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 18,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 9,
     "gc": 4
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 18,
+   "hora_ecuador": "15:00",
+   "liga": "Ligue 1",
+   "local": "Monaco",
+   "visitante": "Nice",
+   "over15": 74.5,
+   "over25": 48.5,
+   "marcador": "1-1",
+   "goles_esperados": 2.6,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 6,
+    "gf": 10,
+    "gc": 6
+   },
+   "fuera_visitante": {
+    "pj": 6,
+    "gf": 5,
+    "gc": 8
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 19,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Liverpool",
+   "visitante": "Coventry City",
+   "over15": 73.6,
+   "over25": 47.3,
+   "marcador": "1-1",
+   "goles_esperados": 2.6,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 9,
+    "gf": 12,
+    "gc": 8
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 5,
+    "gc": 17
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 20,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Sunderland",
+   "visitante": "Hull City",
+   "over15": 70.9,
+   "over25": 43.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.4,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 6,
+    "gc": 10
+   },
+   "fuera_visitante": {
+    "pj": 8,
+    "gf": 10,
+    "gc": 10
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 21,
+   "hora_ecuador": "06:30",
+   "liga": "Serie A",
+   "local": "Cagliari",
+   "visitante": "Genoa",
+   "over15": 68.3,
+   "over25": 40.8,
+   "marcador": "1-1",
+   "goles_esperados": 2.3,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 7,
+    "gf": 3,
+    "gc": 5
+   },
+   "fuera_visitante": {
+    "pj": 7,
+    "gf": 5,
+    "gc": 13
+   },
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
+   "estado": "por jugar",
+   "resultado": null
+  },
+  {
+   "puesto": 22,
+   "hora_ecuador": "10:00",
+   "liga": "Premier League",
+   "local": "Nottingham Forest",
+   "visitante": "Fulham",
+   "over15": 66.1,
+   "over25": 38.3,
+   "marcador": "1-1",
+   "goles_esperados": 2.2,
+   "categoria": "GOLES OPTIMISTAS",
+   "senal_over25": "sin señal",
+   "casa_local": {
+    "pj": 8,
+    "gf": 8,
+    "gc": 7
    },
    "fuera_visitante": {
     "pj": 9,
     "gf": 7,
-    "gc": 15
+    "gc": 11
    },
-   "sellado": "2027-01-01 05:27 ECU (UTC-5)",
+   "sellado": "2027-01-02 05:33 ECU (UTC-5)",
    "estado": "por jugar",
    "resultado": null
   }

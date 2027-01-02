@@ -11,7 +11,7 @@ import nova_gol_4 as M
 
 def partidos():
     out = []
-    for f in sorted(glob.glob(os.path.join(RAIZ, 'data', '2026-*', 'auditoria.json'))):
+    for f in sorted(glob.glob(os.path.join(RAIZ, 'data', '20[0-9][0-9]-*', 'auditoria.json'))):
         d = os.path.dirname(f); fecha = os.path.basename(d)
         pf = os.path.join(d, 'pronosticos.json')
         if not os.path.exists(pf): continue

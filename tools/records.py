@@ -7,7 +7,7 @@ import json, os, glob, datetime as dt
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 from nova_gol_4 import entero, categoria_o15
 DIAS = {}
-for d in sorted(glob.glob('../data/2026-*')):
+for d in sorted(glob.glob('../data/20[0-9][0-9]-*')):
     f = os.path.basename(d); filas = []
     a = f'{d}/auditoria.json'
     if os.path.exists(a):

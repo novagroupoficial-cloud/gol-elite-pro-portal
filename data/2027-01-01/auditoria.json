@@ -1,0 +1,105 @@
+{
+ "fecha": "2027-01-01",
+ "auditado": "2027-01-02 05:40 ECU (rutina diaria)",
+ "partidos": 1,
+ "terminados": 1,
+ "anulados": 0,
+ "pendientes": 0,
+ "resumen": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   0
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ],
+  "Total >=70": [
+   1,
+   1
+  ],
+  "Over 2.5 con señal >=65": [
+   0,
+   0
+  ],
+  "Marcadores exactos": [
+   0,
+   1
+  ]
+ },
+ "resumen_escala_17oct": {
+  "GOL ÉLITE": [
+   0,
+   0
+  ],
+  "GOLES PLATINO": [
+   0,
+   0
+  ],
+  "GOLES ESTÁNDAR": [
+   0,
+   0
+  ],
+  "GOLES OPTIMISTAS": [
+   1,
+   1
+  ]
+ },
+ "over25_por_senal": {
+  "fuerte": [
+   0,
+   0
+  ],
+  "moderada": [
+   0,
+   0
+  ]
+ },
+ "partido_del_dia": {
+  "partido": "Leeds United vs Everton",
+  "over15": 73.1,
+  "resultado": "3-1",
+  "goles": 4,
+  "acierto": true,
+  "estado": "terminado",
+  "fuente": "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-everton_game_264938.html · https://www.thescore.com/epl/event/98448"
+ },
+ "fallos_over15_70": [],
+ "fallos_over25_senal": [],
+ "informativo_menos_70": [],
+ "anulados_lista": [],
+ "pendientes_lista": [],
+ "resultados": [
+  {
+   "hora": "15:00",
+   "liga": "ENG",
+   "local": "Leeds United",
+   "visita": "Everton",
+   "resultado": "3-1",
+   "estado": "terminado",
+   "over15": 73.1,
+   "over25": 46.8,
+   "marcador": "1-1",
+   "categoria": "GOLES OPTIMISTAS",
+   "sellado": "2027-01-01 05:27 ECU (UTC-5)",
+   "goles": 4,
+   "acierto_over15": true,
+   "acierto_over25": true,
+   "marcador_exacto": false,
+   "fuente": "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-everton_game_264938.html · https://www.thescore.com/epl/event/98448"
+  }
+ ],
+ "nota_fuentes": "Marcador confirmado en 2 fuentes (Sports Mole: FT 3-1, descanso 3-0, goles de Okafor 9', Longstaff 24', Calvert-Lewin 45' y Alcaraz 80'; theScore: mismo orden de goles). Sin data/2027-01-01/resultados-en-vivo.json ni /api/dia del Dashboard. Over 2.5 informativo (46,8 %, sin señal): hubo 4 goles.",
+ "fuentes": [
+  "https://www.sportsmole.co.uk/football/premier-league/leeds-united-vs-everton_game_264938.html",
+  "https://www.thescore.com/epl/event/98448"
+ ]
+}

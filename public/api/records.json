@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 05:27 ECU",
+ "actualizado": "2027-01-02 05:44 ECU",
  "dias": [
   "2026-10-11",
   "2026-10-12",
@@ -54,9 +54,10 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2027-01-01"
  ],
- "partidos": 969,
+ "partidos": 970,
  "nota": "Recalculado con la escala actual (porcentaje redondeado: ,5 sube). Over 1.5 = 2 goles o más.",
  "categorias": {
   "GOL ÉLITE": {
@@ -72,8 +73,8 @@
    "partidos": 386
   },
   "GOLES OPTIMISTAS": {
-   "aciertos": 394,
-   "partidos": 510
+   "aciertos": 395,
+   "partidos": 511
   }
  },
  "over90": {
@@ -91,9 +92,9 @@
   "partidos": 189
  },
  "partido_del_dia": {
-  "aciertos": 40,
-  "dias": 53,
-  "racha_actual": 3,
+  "aciertos": 41,
+  "dias": 54,
+  "racha_actual": 4,
   "detalle": [
    {
     "fecha": "2026-10-11",
@@ -518,6 +519,14 @@
     "goles": 2,
     "acierto": true,
     "over15": 85.2
+   },
+   {
+    "fecha": "2027-01-01",
+    "partido": "Leeds United vs Everton",
+    "resultado": "3-1",
+    "goles": 4,
+    "acierto": true,
+    "over15": 73.1
    }
   ]
  },
@@ -554,8 +563,8 @@
   },
   {
    "franja": "70 a 79 %",
-   "partidos": 359,
-   "aciertos": 271,
+   "partidos": 360,
+   "aciertos": 272,
    "prometido": 74.8
   },
   {
@@ -566,69 +575,15 @@
   }
  ],
  "ultima_jornada": {
-  "fecha": "2026-12-30",
+  "fecha": "2027-01-01",
   "partidos": [
    {
-    "hora": "14:30",
-    "local": "Crystal Palace",
-    "visita": "Bournemouth",
-    "over15": 85.2,
-    "resultado": "0-2",
-    "goles": 2,
-    "acierto": true
-   },
-   {
-    "hora": "14:30",
-    "local": "Manchester United",
-    "visita": "Sunderland",
-    "over15": 82.6,
-    "resultado": "2-0",
-    "goles": 2,
-    "acierto": true
-   },
-   {
-    "hora": "14:30",
-    "local": "Coventry City",
-    "visita": "Brentford",
-    "over15": 80.5,
-    "resultado": "1-3",
+    "hora": "15:00",
+    "local": "Leeds United",
+    "visita": "Everton",
+    "over15": 73.1,
+    "resultado": "3-1",
     "goles": 4,
-    "acierto": true
-   },
-   {
-    "hora": "15:15",
-    "local": "Ipswich Town",
-    "visita": "Chelsea",
-    "over15": 80.1,
-    "resultado": "0-4",
-    "goles": 4,
-    "acierto": true
-   },
-   {
-    "hora": "14:30",
-    "local": "Newcastle",
-    "visita": "Nottingham Forest",
-    "over15": 76.5,
-    "resultado": "2-2",
-    "goles": 4,
-    "acierto": true
-   },
-   {
-    "hora": "15:15",
-    "local": "Aston Villa",
-    "visita": "Liverpool",
-    "over15": 75.8,
-    "resultado": "2-5",
-    "goles": 7,
-    "acierto": true
-   },
-   {
-    "hora": "14:30",
-    "local": "Fulham",
-    "visita": "Arsenal",
-    "over15": 73.4,
-    "resultado": "1-2",
-    "goles": 3,
     "acierto": true
    }
   ]

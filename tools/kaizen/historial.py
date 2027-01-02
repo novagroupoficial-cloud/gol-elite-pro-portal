@@ -22,7 +22,7 @@ ETQ = {  # etiqueta: palabras clave (en minúsculas) que aparecen en la noticia
  'duelo_de_arriba': r'\b[1-4][º.]?\b.{0,40}\b[1-5][º.]?\b.{0,20}(pts|puntos)',
 }
 filas = []
-for d in sorted(glob.glob(os.path.join(RAIZ, 'data', '2026-*'))):
+for d in sorted(glob.glob(os.path.join(RAIZ, 'data', '20[0-9][0-9]-*'))):
     f = os.path.basename(d); pf = os.path.join(d, 'pronosticos.json')
     if not os.path.exists(pf): continue
     P = [p for p in json.load(open(pf, encoding='utf-8')) if not p.get('sin')]

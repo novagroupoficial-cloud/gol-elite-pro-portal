@@ -1,0 +1,201 @@
+{
+ "fecha": "2027-01-02",
+ "nota": "Fase de medición Kaizen: no entra al modelo. Últimos 5 partidos oficiales (de más antiguo a más reciente) según las guías de forma de las previas y fichas citadas. Cuotas Over/Under 2.5 solo donde la fuente las muestra; si no, 'sin dato'.",
+ "partidos": {
+  "Roma|Frosinone": {
+   "local": [
+    "21-11 Parma 1-5 Roma (fuera, V) · https://www.footballwebpages.co.uk/roma/fixtures-results",
+    "29-11 Roma 4-0 Monza (casa, V) · https://www.footballwebpages.co.uk/roma/fixtures-results",
+    "04-12 Bologna 1-0 Roma (fuera, D) · https://www.footballwebpages.co.uk/roma/fixtures-results",
+    "13-12 Lazio 2-1 Roma (fuera, D) · https://www.footballwebpages.co.uk/roma/fixtures-results",
+    "19-12 Roma 0-3 Juventus (casa, D) · https://www.footballwebpages.co.uk/roma/fixtures-results"
+   ],
+   "visita": [
+    "22-11 Milan 5-1 Frosinone (fuera, D) · https://www.acmilan.com/it/news/articoli/serie-a/2026-11-22/milan-forza-cinque-frosinone-battuto-a-san-siro",
+    "28-11 Frosinone 3-0 Parma (casa, V) · https://www.corrieredellosport.it/live/partita/frosinone-parma-2638244",
+    "05-12 Frosinone 4-4 Inter (casa, E) · https://www.footballwebpages.co.uk/frosinone",
+    "11-12 Udinese 2-3 Frosinone (fuera, V) · https://www.footballwebpages.co.uk/frosinone",
+    "18-12 Frosinone 2-6 Lazio (casa, D) · https://www.footballwebpages.co.uk/frosinone"
+   ],
+   "cuotas": "sin dato"
+  },
+  "Troyes|Rennes": {
+   "local": [
+    "20-11 Troyes 3-1 Le Havre (casa, V) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "28-11 Nice 4-1 Troyes (fuera, D) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "06-12 Troyes 1-2 Lyon (casa, D) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "12-12 Brest 0-1 Troyes (fuera, V) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "19-12 Saint-Paul-en-Jarez 0-7 Troyes (fuera, Copa de Francia, V) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction"
+   ],
+   "visita": [
+    "29-11 Toulouse 3-2 Rennes (fuera, D) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "~06-12 Rennes 4-3 Brest (casa, V; fecha dudosa en la fuente) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "10-12 Rennes 2-1 Dinamo Zagreb (casa, Europa League, V) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "13-12 Rennes 4-2 Monaco (casa, V) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction",
+    "20-12 Sablé 0-6 Rennes (fuera, Copa de Francia, V) · https://scores24.live/en/soccer/m-02-01-2027-troyes-stade-rennes-prediction"
+   ],
+   "cuotas": {
+    "cuota_over25": 1.57,
+    "cuota_under25": 2.38,
+    "casa": "bet365 (4/7 y 11/8)",
+    "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/troyes-vs-rennes-prediction-02-01-2027/"
+   }
+  },
+  "Fiorentina|Lazio": {
+   "local": [
+    "23-11 Monza 3-0 Fiorentina (fuera, D) · https://www.footballwebpages.co.uk/fiorentina/fixtures-results",
+    "29-11 Udinese 1-0 Fiorentina (fuera, D) · https://www.footballwebpages.co.uk/fiorentina/fixtures-results",
+    "07-12 Fiorentina 3-1 Cagliari (casa, V) · https://www.footballwebpages.co.uk/fiorentina/fixtures-results",
+    "13-12 Parma 1-0 Fiorentina (fuera, D) · https://www.footballwebpages.co.uk/fiorentina/fixtures-results",
+    "20-12 Fiorentina 1-3 Bologna (casa, D) · https://www.footballwebpages.co.uk/fiorentina/fixtures-results"
+   ],
+   "visita": [
+    "21-11 Lazio 3-0 Lecce (casa, V) · https://www.footballwebpages.co.uk/lazio/fixtures-results",
+    "28-11 Torino 1-2 Lazio (fuera, V) · https://www.footballwebpages.co.uk/lazio/fixtures-results",
+    "06-12 Lazio 2-2 Atalanta (casa, E) · https://www.footballwebpages.co.uk/lazio/fixtures-results",
+    "13-12 Lazio 2-1 Roma (casa, V) · https://www.footballwebpages.co.uk/lazio/fixtures-results",
+    "18-12 Frosinone 2-6 Lazio (fuera, V) · https://www.footballwebpages.co.uk/lazio/fixtures-results"
+   ],
+   "cuotas": "sin dato"
+  },
+  "Real Sociedad|Osasuna": {
+   "local": [
+    "29-11 Real Sociedad 2-4 Sevilla (casa, D) · https://www.espn.com/soccer/team/results/_/id/89",
+    "02-12 Real Sociedad 0-4 Real Madrid (casa, D) · https://www.espn.com/soccer/team/results/_/id/89",
+    "05-12 Villarreal 3-1 Real Sociedad (fuera, D) · https://www.espn.com/soccer/team/results/_/id/89",
+    "13-12 Real Sociedad 2-0 Getafe (casa, V) · https://www.espn.com/soccer/team/results/_/id/89",
+    "19-12 Barcelona 3-0 Real Sociedad (fuera, D) · https://www.espn.com/soccer/team/results/_/id/89"
+   ],
+   "visita": [
+    "22-11 Osasuna 1-0 Málaga (casa, V) · https://www.footballwebpages.co.uk/osasuna",
+    "29-11 Valencia 1-1 Osasuna (fuera, E) · https://www.footballwebpages.co.uk/osasuna",
+    "06-12 Osasuna 2-0 Elche (casa, V) · https://www.footballwebpages.co.uk/osasuna",
+    "13-12 Real Madrid 5-0 Osasuna (fuera, D) · https://www.footballwebpages.co.uk/osasuna",
+    "19-12 Osasuna 1-3 Villarreal (casa, D) · https://www.footballwebpages.co.uk/osasuna"
+   ],
+   "cuotas": "sin dato"
+  },
+  "Levante|Valencia": {
+   "local": [
+    "23-11 Levante 1-1 Elche (casa, E) · https://www.footballwebpages.co.uk/levante/fixtures-results",
+    "27-11 Levante 1-3 Racing (casa, D) · https://www.footballwebpages.co.uk/levante/fixtures-results",
+    "05-12 Rayo 2-1 Levante (fuera, D) · https://www.footballwebpages.co.uk/levante/fixtures-results",
+    "12-12 Levante 3-3 Alavés (casa, E) · https://www.footballwebpages.co.uk/levante/fixtures-results",
+    "20-12 Getafe 1-0 Levante (fuera, D) · https://www.footballwebpages.co.uk/levante/fixtures-results"
+   ],
+   "visita": [
+    "21-11 Rayo 0-1 Valencia (fuera, V) · https://www.footballwebpages.co.uk/valencia",
+    "29-11 Valencia 1-1 Osasuna (casa, E) · https://www.footballwebpages.co.uk/valencia",
+    "06-12 Getafe 0-3 Valencia (fuera, V) · https://www.footballwebpages.co.uk/valencia",
+    "13-12 Atlético 2-2 Valencia (fuera, E) · https://www.footballwebpages.co.uk/valencia",
+    "19-12 Valencia 0-2 Espanyol (casa, D) · https://www.footballwebpages.co.uk/valencia"
+   ],
+   "cuotas": {
+    "cuota_over25": 1.88,
+    "cuota_under25": "sin dato",
+    "casa": "Codere",
+    "url": "https://www.apuestas-deportivas.es/pronostico/levante-vs-valencia-pronostico-laliga-02-01-2027/"
+   }
+  },
+  "Arsenal|Ipswich Town": {
+   "local": [
+    "06-12 Tottenham 1-1 Arsenal (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "13-12 Arsenal 4-1 Bournemouth (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "20-12 Arsenal 3-2 Manchester United (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "27-12 Crystal Palace 1-1 Arsenal (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "30-12 Fulham 1-2 Arsenal (fuera, V) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/"
+   ],
+   "visita": [
+    "05-12 Leeds 2-1 Ipswich (fuera, D) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "12-12 Ipswich 0-3 Newcastle (casa, D) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "20-12 Brighton 4-0 Ipswich (fuera, D) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "26-12 Ipswich 0-0 Brentford (casa, E) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/",
+    "30-12 Ipswich 0-4 Chelsea (casa, D) · https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/"
+   ],
+   "cuotas": {
+    "cuota_over25": 1.4,
+    "cuota_under25": "sin dato",
+    "casa": "Ladbrokes",
+    "url": "https://www.toffeeweb.com/arsenal-v-ipswich-town-betting-tips-premier-league-02-01-2027/"
+   }
+  },
+  "Brentford|Crystal Palace": {
+   "local": [
+    "05-12 Brentford 1-1 Manchester City (casa, E) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "12-12 Fulham 0-2 Brentford (fuera, V) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "19-12 Brentford 1-4 Newcastle (casa, D) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "26-12 Ipswich 0-0 Brentford (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "30-12 Coventry 1-3 Brentford (fuera, V) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+   ],
+   "visita": [
+    "05-12 Aston Villa 3-3 Crystal Palace (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "13-12 Crystal Palace 2-1 Manchester United (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "20-12 Sunderland 2-2 Crystal Palace (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "27-12 Crystal Palace 1-1 Arsenal (casa, E) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/",
+    "30-12 Crystal Palace 0-2 Bournemouth (casa, D) · https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-crystal-palace-02-01-27-premier-league/"
+   ],
+   "cuotas": {
+    "cuota_over25": 1.57,
+    "cuota_under25": "sin dato",
+    "casa": "Ladbrokes",
+    "url": "https://www.toffeeweb.com/brentford-v-crystal-palace-betting-tips-premier-league-02-01-2027/"
+   }
+  },
+  "Rayo Vallecano|Atlético de Madrid": {
+   "local": [
+    "28-11 Betis 0-1 Rayo (fuera, V) · https://www.tudn.com/futbol/la-liga/real-betis-vs-rayo-vallecano-la-liga-2026-11-28",
+    "05-12 Rayo 2-1 Levante (casa, V) · https://www.futbolfantasy.com/partidos/22596-rayo-levante",
+    "09-12 Rayo 0-5 Athletic (casa, D) · https://www.footballwebpages.co.uk/rayo-vallecano",
+    "12-12 Villarreal 2-0 Rayo (fuera, D) · https://www.footballwebpages.co.uk/rayo-vallecano",
+    "20-12 Rayo 3-2 Málaga (casa, V) · https://www.footballwebpages.co.uk/rayo-vallecano"
+   ],
+   "visita": [
+    "02-12 Barcelona 2-1 Atlético (fuera, D) · https://www.footballwebpages.co.uk/atletico-madrid/fixtures-results",
+    "06-12 Atlético 5-6 Betis (casa, D) · https://www.footballwebpages.co.uk/atletico-madrid/fixtures-results",
+    "09-12 PSV 1-1 Atlético (fuera, Champions, E) · https://www.footballwebpages.co.uk/atletico-madrid/fixtures-results",
+    "13-12 Atlético 2-2 Valencia (casa, E) · https://www.footballwebpages.co.uk/atletico-madrid/fixtures-results",
+    "20-12 Celta 0-2 Atlético (fuera, V) · https://www.footballwebpages.co.uk/atletico-madrid/fixtures-results"
+   ],
+   "cuotas": "sin dato"
+  },
+  "Lorient|Auxerre": {
+   "local": [
+    "22-11 Lorient 1-1 Rennes (casa, E) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "28-11 PSG 2-0 Lorient (fuera, D) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "05-12 Strasbourg 0-2 Lorient (fuera, V) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "13-12 Lorient 2-0 Lille (casa, V) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "18-12 Stade Bordelais 1-5 Lorient (fuera, Copa de Francia, V) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction"
+   ],
+   "visita": [
+    "21-11 Monaco 1-1 Auxerre (fuera, E) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "29-11 Auxerre 0-2 Marseille (casa, D) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "05-12 Lille 1-1 Auxerre (fuera, E) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "11-12 Auxerre 1-1 Toulouse (casa, E) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction",
+    "19-12 Union Cosnoise 0-0 Auxerre (fuera, Copa de Francia, pasa por penales) · https://scores24.live/en/soccer/m-02-01-2027-lorient-auxerre-prediction"
+   ],
+   "cuotas": {
+    "cuota_over25": 2.1,
+    "cuota_under25": 1.73,
+    "casa": "bet365 (11/10 y 8/11)",
+    "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/lorient-vs-auxerre-prediction-02-01-2027/"
+   }
+  },
+  "Brighton|Manchester United": {
+   "local": [
+    "05-12 Nottingham Forest 0-0 Brighton (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "13-12 Brighton 2-1 Everton (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "20-12 Brighton 4-0 Ipswich (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "26-12 Fulham 0-4 Brighton (fuera, V) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "29-12 Tottenham 1-1 Brighton (fuera, E) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/"
+   ],
+   "visita": [
+    "05-12 Manchester United 3-1 Coventry (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "13-12 Crystal Palace 2-1 Manchester United (fuera, D) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "20-12 Arsenal 3-2 Manchester United (fuera, D) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "27-12 Manchester United 2-0 Nottingham Forest (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/",
+    "30-12 Manchester United 2-0 Sunderland (casa, V) · https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-manchester-united-02-01-27-premier-league/"
+   ],
+   "cuotas": "sin dato"
+  }
+ }
+}

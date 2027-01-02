@@ -1,38 +1,49 @@
 {
- "local": "Leeds United",
- "fecha_larga": "Viernes 1 de enero de 2027",
- "desde": "05:27",
+ "local": "Roma",
+ "fecha_larga": "Sábado 2 de enero de 2027",
+ "desde": "05:33",
  "contexto": [
-  "Leeds, 5.º con 30 puntos, invicto en Elland Road: solo 4 goles recibidos en 8 partidos en casa.",
-  "Everton, 14.º: 1 victoria en 9 visitas y 8 partidos de liga sin ganar.",
-  "Calvert-Lewin lleva 11 goles en la Premier (Sports Mole)."
+  "Roma, 4.ª con 33 puntos, ganó los 6 duelos de Serie A ante el Frosinone.",
+  "Frosinone lleva 37 goles; sus últimos 5 partidos tuvieron 3 goles o más.",
+  "Roma, con 3 derrotas seguidas y sin Gasperini (sancionado)."
  ],
- "sin_otros": "Año Nuevo: hoy solo juega la Premier League y este es el único partido de nuestras ligas. Mañana sábado 2 vuelven 7 partidos de la Premier y la Liga Portugal. No inventamos números.",
+ "sin_otros": "Hoy no hay más partidos con pronóstico.",
  "auditoria": {
-  "encabezado": "Así nos fue el miércoles 30",
-  "titulo": "Última jornada · Premier League J18 (el 31 no jugaron nuestras ligas)",
+  "encabezado": "Así nos fue ayer",
+  "titulo": "Viernes 1 de enero · Premier League (J19) · el único partido del día",
   "tiles": [
    [
-    "7/7",
+    "1/1",
     "Over 1.5 · 2 goles o más",
     "verde"
    ],
    [
-    "✔ 2 goles",
-    "Partido del día (Palace 0-2 Bournemouth, 85 %)",
+    "3-1",
+    "Partido del día Leeds–Everton (73 %) · 4 goles",
     "verde"
    ],
    [
-    "7 goles",
-    "Villa 2-5 Liverpool (76 %)",
+    "4 goles",
+    "Over 2.5 informativo (47 %) · hubo 3+",
     "oro"
    ],
    [
-    "0/7",
+    "0/1",
     "Marcador exacto (dimos 1-1)",
     ""
    ]
   ],
-  "nota": "Sin fallos en Over 1.5: Palace 0-2 Bournemouth (85 % · 2 goles), Man United 2-0 Sunderland (83 % · 2), Coventry 1-3 Brentford (81 % · 4), Ipswich 0-4 Chelsea (80 % · 4), Newcastle 2-2 Forest (77 % · 4), Villa 2-5 Liverpool (76 % · 7) y Fulham 1-2 Arsenal (73 % · 3). El marcador 1-1 no salió en ninguno."
+  "nota": "Año Nuevo con acierto: Leeds United 3-1 Everton (dimos Over 1.5 al 73 % · hubo 4 goles; al descanso ya iba 3-0). Sin fallos en Over 1.5. El marcador sugerido (1-1) no salió y Over 2.5 no tenía señal (47 %), aunque hubo 4 goles."
+ },
+ "acierto": {
+  "encabezado": "Partido del día de ayer",
+  "fecha": "viernes 1 de enero",
+  "local": "Leeds United",
+  "visita": "Everton",
+  "liga": "Premier League · jornada 19",
+  "resultado": "3-1",
+  "over15": 73.1,
+  "goles": "4",
+  "sellado": "05:27 ECU del 1 de enero"
  }
 }

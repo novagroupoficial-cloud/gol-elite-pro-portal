@@ -1898,5 +1898,41 @@
    "Fulham 1-2 Arsenal (Over 1.5 al 73,4 % · hubo 3 goles)"
   ],
   "partidos": 7
+ },
+ {
+  "fecha": "2027-01-01",
+  "titulo": "Viernes 1 de enero de 2027 (Año Nuevo · Premier League, jornada 19)",
+  "imagen": "/historial/2027-01-01.jpg",
+  "resumen": [
+   [
+    "0/0",
+    "GOL ÉLITE · Over 1.5"
+   ],
+   [
+    "0/0",
+    "GOLES PLATINO (90 a 94 %)"
+   ],
+   [
+    "0/0",
+    "GOLES ESTÁNDAR (80 a 89 %)"
+   ],
+   [
+    "1/1",
+    "Over 1.5 de 70 % o más (100 %)"
+   ],
+   [
+    "0/0",
+    "Over 2.5 con señal (sin señales)"
+   ],
+   [
+    "0/1",
+    "Marcadores exactos"
+   ]
+  ],
+  "fallos": "Sin fallos en Over 1.5: el único partido del día de nuestras ligas, Leeds United 3-1 Everton, tuvo 4 goles (dimos Over 1.5 al 73,1 % · hubo 4 goles; al descanso ya iba 3-0). Lo decimos tal cual: el marcador sugerido (1-1) no salió y Over 2.5 no tenía señal (46,8 %), aunque hubo 4 goles. Por categoría: GOLES OPTIMISTAS 1/1. Fuentes: Sports Mole y theScore.",
+  "aciertos_destacados": [
+   "Leeds United 3-1 Everton (Over 1.5 al 73,1 % · hubo 4 goles · partido del día)"
+  ],
+  "partidos": 1
  }
 ]
